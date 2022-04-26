@@ -5,7 +5,6 @@ The tool's UI consists of a letter bar and a recipe panel that shows lists of ch
 <br>
 
 ## Features
-
 Using image recognition, this tool scans the contents of your archnemesis inventory, which enables a multitude of features not found in the game:
 - creating a user-configurable list of favorite/chase recipes
 - monitoring the progress of chase recipes by breaking them down in a tree-view schematic
@@ -18,7 +17,7 @@ Using image recognition, this tool scans the contents of your archnemesis invent
 - blacklisting certain recipes that you want to avoid running
 <br>
 
-## 'Training' the tool to recognize archnemesis icons:
+## Initial scanner setup
 ![training_new](https://user-images.githubusercontent.com/61888437/154835584-2d432a0e-82ac-4181-9d4c-73ac31a1ea7b.jpg)<br>
 Rather than using universal image recognition, the tool has to be 'trained' manually. This means it has a longer set-up time (around 5 to 8 minutes cumulatively for the whole league-period, or 7 to 10 seconds per icon), but this should provide higher scanning speeds and accuracy in the long run – think of it as 'tailored' to your system and settings.
 
@@ -26,13 +25,13 @@ The tool scans your archnemesis inventory slot by slot, starting from the top le
 <br>
 <br>
 
-## Navigating the UI:
+## Navigating the UI
 ![letter_bar](https://user-images.githubusercontent.com/61888437/157827689-ad90096f-a632-4000-adbd-cb657faeaec9.jpg)<br>
 The letter bar is used to navigate a sort of glossary of the available archnemesis mods. Clicking an entry will highlight it in yellow and add it to the priority list, right-clicking it will highlight it in red and add it to the blacklist. The - and + buttons resize all interfaces, the PREV button restores the in-game search to a previously selected recipe, and the SCAN button initiates a scan of your inventory.
 <br>
 <br>
 
-## The priority list:
+## The priority list
 ![Untitled 6](https://user-images.githubusercontent.com/61888437/156738702-80a38462-5f9e-446f-bda7-771b31eca683.png)
 The priority list is the center-piece of the tool and contains the set of archnemesis mods that you want to run as the endgame of the league-mechanic, i.e. the money-maker, the big wombo-combo. As such, this is where you set your goal for the archnemesis mechanic, and the tool accompanies you there and supplies recipe suggestions based on your inventory state and overall progression. Long-clicking the (?) icon will show UI navigation tips.
 
@@ -56,7 +55,10 @@ Clicking the 'prio-list' label gives you an overview of your surplus in archneme
 <br>
 <br>
 
-## Optimal drop locations ([data source](https://www.reddit.com/r/pathofexile/comments/srtuug/i_made_a_sheet_for_archnemesis_drop_locations/), creator: [u/Rymse](https://www.reddit.com/user/Rymse/)):
+## Optimal drop locations
+([data source](https://www.reddit.com/r/pathofexile/comments/srtuug/i_made_a_sheet_for_archnemesis_drop_locations/), creator: [u/Rymse](https://www.reddit.com/user/Rymse/))
+<br>
+
 ![optimal_maps](https://user-images.githubusercontent.com/61888437/155491602-946470ef-403e-4da4-b574-cb50e43f7959.png)<br>
 You can click the 'missing' label to open a movable window with a list of locations that commonly drop the missing mod bases. With it open, you can acces your map tab and search for these maps by clicking them in the list.
 <br>
@@ -68,7 +70,7 @@ Right-clicking the 'missing'-label opens a movable popout window with the list o
 <br>
 <br>
 
-## On-the-fly recipe suggestions:
+## On-the-fly recipe suggestions
 ![Untitled 1](https://user-images.githubusercontent.com/61888437/158548256-4d2607b3-a094-44ed-b344-ea4b22e0388d.jpg)<br>
 The lower part of the prio-list panel shows 'burn' recipes and mods, i.e. irrelevant ones that are available and do not use components from priority recipes. Clicking on an item on the list will perform an in-game search in the inventory. Clicking the 'available burn mods' label will highlight as many burn mods as possible at once (the in-game search field has a character limit) and choose the ones you have the most of.
 
@@ -76,7 +78,7 @@ You can also change the sorting settings for the available burn mods by clicking
 <br>
 <br>
 
-## Automation of the league mechanic:
+## Automation of the league mechanic
 Starting with v1.22.1, you can right-click the scan button to have the script automatically fill the slots in the current encounter. The tool will automatically check how many free slots are available and also avoid duplicates. This is primarily for convenience and a one-click solution that doesn't require any attention: you can use it to automate the whole archnemesis mechanic or to automatically fill the remaining slots in an encounter. This feature uses the current contents of the in-game search field as an orientation as to which and how many mods have already been used in the current encounter.
 <br>
 
@@ -106,7 +108,7 @@ Auto-highlighting will stop as soon as four mods are reached, and the script wil
 <br>
 <br>
 
-## Blacklisting recipes:
+## Blacklisting recipes
 ![blacklist](https://user-images.githubusercontent.com/61888437/158016417-ac80cb77-4e31-47a6-9ecd-5b022d166e6a.png)![burn mods](https://user-images.githubusercontent.com/61888437/158015460-b462ae84-d57d-405b-ba80-31dd62d93649.jpg)<br>
 Starting with v1.22.2, you can right-click mods in the letter-bar glossary to add them to the blacklist. These blacklisted recipes will then not be suggested for assembly when ready, and they will be highlighted in red on the burn-mod list in case you already have assembled versions in your inventory. Use this feature to avoid archnemesis mods that you hate or can't run with your build, which becomes even more useful if you use the automation feature described above.
 <br>
