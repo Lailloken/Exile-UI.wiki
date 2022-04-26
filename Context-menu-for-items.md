@@ -10,9 +10,9 @@ click into the first field and press CTRL-V to have the script automatically fil
 <br>
 
 ### Poedb crafting table
-- regular gear: automatically loads the appropriate table (str, str+dex, etc.), and copies the ilvl into the clipboard
+- regular gear: automatically loads the appropriate table (str, str+dex, etc.), and copies the ilvl into the clipboard<br>
 ![poe db table](https://user-images.githubusercontent.com/61888437/162464752-a0f2939f-add8-43bd-bb93-3482b25e8956.jpg)
-- cluster jewels: press F3 to automatically search for the jewel implicit and access its sub-table
+- cluster jewels: press F3 to automatically search for the jewel implicit and access its sub-table<br>
 ![cluster jewel](https://user-images.githubusercontent.com/61888437/162469074-15ae3b6c-af0b-4918-95b1-dcba2735adf1.jpg)
 
 ### Community wiki
