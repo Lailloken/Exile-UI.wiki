@@ -118,3 +118,13 @@ Starting with v1.22.2, you can right-click mods in the letter-bar glossary to ad
 Clicking the 'BL' button on the letter bar will show the current blacklist, and entries can be removed by clicking them.
 <br>
 <br>
+
+## Known issues
+### Misclicking a mod when training the scanner
+
+In case you misclick while training the scanner, right-click the help button (?) to open the tool's image folder. Delete the image file with mismatched icon and name, and re-scan your inventory to initiate training for the specific icon again.
+<br>
+
+### Scanner doesn't recognize icons after training
+
+An outdated installation of AutoHotkey on your system may cause the scanner to not work correctly, without showing any obvious signs of error. Updating AutoHotkey usually fixes this issue.
