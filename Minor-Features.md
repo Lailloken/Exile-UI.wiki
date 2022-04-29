@@ -1,4 +1,4 @@
-## Alarm-timer overlay
+## Alarm-timer Overlay
 ### Interface
 ![image](https://user-images.githubusercontent.com/61888437/165960269-4a94ffa5-e893-45bd-a5dc-290b1f4f8bf1.png) ![image](https://user-images.githubusercontent.com/61888437/165960365-8b22b50d-2128-49c1-8bc2-20e52e1c8f5a.png)
 
@@ -18,5 +18,25 @@
 - the script will not auto-exit when the PoE-client closes while a timer is running, i.e. a running timer will override the 'kill script after X minutes' setting in the settings menu
 - if the timer runs out while the PoE-client is in the background or not running, the overlay will unhide and turn into a regular window that can be closed normally in order to stop the alarm
 
-### Notes
+### Remarks
 - I included this as a quick alternative to setting a timer on the phone because I often lose track of time while playing PoE
+<br>
+
+## Notepad & Overlay
+### Interface
+![image](https://user-images.githubusercontent.com/61888437/165969218-dff53584-6fbf-4c55-bbca-ea27f918aca5.png) 
+![image](https://user-images.githubusercontent.com/61888437/165969262-fb0bdac5-39ea-4755-a0fa-8fc97b32a8d1.png)
+
+### How to Set up
+- enable notepad in the settings menu
+- click the scroll icon in the LLK UI panel
+- resize the window to your liking and type your notes
+
+### How to Hide/Toggle
+- closing the window or clicking the scroll icon will save the text and hide the window
+- right-clicking the scroll icon will toggle between edit and overlay mode if the text is not blank
+  - the overlay will auto-size to fit the text that was typed in
+  - the top-left corner of the window serves as the anchor when toggling between modes
+
+### Remarks
+- I included this as a quick alternative to writing down notes, plans, or reminders on paper or in a text file
