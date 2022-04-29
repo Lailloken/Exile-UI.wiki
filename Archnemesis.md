@@ -1,5 +1,5 @@
 ## User Interface
-![screenshot new](https://user-images.githubusercontent.com/61888437/158554065-49d2538d-0061-47e6-8386-fad075595a7c.jpg)<br>
+![Archnemesis UI](https://user-images.githubusercontent.com/61888437/165942652-07ff9ee1-3108-44ce-8291-5a1afff5720f.jpg)<br>
 The tool's UI consists of a letter bar and a recipe panel that shows lists of chase and burn recipes, as well as burn mods.
 <br>
 <br>
