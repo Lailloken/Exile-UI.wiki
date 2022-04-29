@@ -20,8 +20,7 @@
 
 ### Remarks
 - I included this as a quick alternative to setting a timer on the phone because I often lose track of time while playing PoE
-<br>
-
+***
 ## Notepad & Overlay
 ### Interface
 ![image](https://user-images.githubusercontent.com/61888437/165969218-dff53584-6fbf-4c55-bbca-ea27f918aca5.png) 
