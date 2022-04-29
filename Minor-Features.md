@@ -14,7 +14,7 @@
 - right-clicking the clock icon will always terminate the current timer, regardless of its status
 
 ### Timer & Overlay Behavior
-- once the timer runs out, the overlay will unhide if hidden, start flashing, and start counting up
+- once the timer runs out, the overlay will unhide if hidden, start flashing, and start counting up to show how much time has passed since running out
 - the script will not auto-exit when the PoE-client closes while a timer is running, i.e. a running timer will override the 'kill script after X minutes' setting in the settings menu
 - if the timer runs out while the PoE-client is in the background or not running, the overlay will unhide and turn into a regular window that can be closed normally in order to stop the alarm
 
