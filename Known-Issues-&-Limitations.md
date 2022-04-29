@@ -1,5 +1,3 @@
-work in progress
-
 ## General
 ### Clicking
 Some mouse drivers/software may cause problems with (hold-)clicking UI elements. If issues like these occur on your system, you will have to disable or close your mouse software to continue using this tool.
@@ -38,13 +36,12 @@ Uncommon resolutions (768p, 1024p, and 1050p, and maybe more) have very inconsis
    (Two Gargantuans at 1050p, only two columns apart in the inventory. The areas around the noses and eyes are visibly different, which makes the scanner recognize it as two different icons)
 
 Workaround: [custom resolution](https://github.com/Lailloken/Lailloken-UI/discussions/49)  
-<br>
-<br>
-
+***
 ## Archnemesis
 ### Misclicking a mod when training the scanner
 
 In case you misclick while training the scanner, right-click the help button (?) to open the tool's image folder. Delete the image file with mismatched icon and name, and re-scan your inventory to initiate training for the specific icon again.
+<br>
 <br>
 
 ### Scanner doesn't recognize icons after training
