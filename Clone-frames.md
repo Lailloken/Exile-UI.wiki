@@ -29,7 +29,11 @@ The clone-frames feature has its own section in the settings menu and contains t
 5. scale the clone-frame according to your needs and set the desired opacity, then click save<br>
 <br>
 
-- always choose unique frame names because using the same name will just result in overwriting previous settings saved under that specific name<br>
+things to consider:
+- always choose unique frame names because using the same name will just result in overwriting previous settings saved under that specific name
+- theoretically, you can create as many frames as you want, but that will obviously have performance implications
+- optimize your layouts in the game first before cloning stuff
+  - for example: if you only need to clone two flasks, put them next to each other in game and clone them with a single frame, instead of using two separate ones<br>
 <br>
 
 ## Management
