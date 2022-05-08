@@ -41,4 +41,17 @@ created frames are listed in the clone-frames section of the settings menu
 - this list is sorted alphabetically, so keep that in mind if you want to group certain frames together
 - long-clicking the underlined label will show a preview of the clone-frame
 - right-clicking the label will open a context-menu with options to edit or delete the frame
-- renaming a frame: click edit -> set a new name -> click save -> there are now two frames with the same settings but different names -> delete the old one
+- renaming a frame: click edit -> set a new name -> click save -> there are now two frames with the same settings but different names -> delete the old one<br>
+<br>
+
+## Triggers
+- by default, clone-frames will be on screen permanently, potentially covering full-screen menus (e.g. atlas, syndicate board, etc.)
+- there is an option to have clone-frames be triggered by a pixel-check, i.e. only showing them when certain screen-criteria are met
+  - the only way to reliably check whether the player is on the main 'game-screen' is by scanning the screen for this panel in the top-right corner of the screen:<br>
+![image](https://user-images.githubusercontent.com/61888437/167265310-bac363ea-ae00-43df-baf3-6a8fb08eda82.png)<br>
+  - as a result, this particular pixel-check is only available while playing with the mini-map in overlay-mode<br>
+<br>
+
+## Remarks
+- this feature mainly targets PoE's rigidity when it comes to UI-element placement and the fact that vital information is spread quite far across the whole screen
+- clone-frames can be used to 'move' UI elements with vital information into more favorable positions
