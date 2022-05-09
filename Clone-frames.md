@@ -16,7 +16,9 @@ The clone-frames feature has its own section in the settings menu and contains t
 ## Feature Overview
 - set up pixel-precise frames to 'project' the enclosed screen-area onto a different part of the screen
 - setting up frames can be both precise and quick (three button-presses)
-- clone-frames can be customized individually with regards to size, aspect ratio, and opacity<br>
+- clone-frames can be customized individually with regards to size, aspect ratio, and opacity
+- these frames are click-through, i.e. clicks will not be blocked
+  - this means you can also place them closer to the middle of the screen, without fear of misclicking while moving your character<br>
 <br>
 
 ## Setup
