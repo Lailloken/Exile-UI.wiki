@@ -50,7 +50,7 @@ created frames are listed in the clone-frames section of the settings menu
 * renaming a frame: click edit -> set a new name -> click save -> there are now two frames with the same settings but different names -> delete the old one<br>
 <br>
 
-## Triggers
+## Automatic Toggling
 * by default, clone-frames will be on screen permanently, potentially covering full-screen menus (e.g. atlas, syndicate board, etc.)
 * there is an option to have clone-frames be triggered by a pixel-check, i.e. only showing them when certain screen-criteria are met
   * the only way to reliably check whether the player is on the main 'game-screen' is by scanning the screen for this panel in the top-right corner of the screen:<br>
