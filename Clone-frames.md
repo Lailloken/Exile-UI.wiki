@@ -2,9 +2,9 @@
 ![image](https://user-images.githubusercontent.com/61888437/167264955-51311629-53b6-4252-be98-90a3edcdaf5d.png)<br>
 
 The clone-frames feature has its own section in the settings menu and contains the following settings/information:
-* checkbox to link the clone-frames to a pixel-check trigger:
-  * if enabled, clone-frames will only be on screen if the user is on the main 'game-screen' (where you control your character)
-  * this option prevents the overlays from covering full-screen menus (e.g. atlas, syndicate board, etc.), without having to toggle them manually
+- checkbox to link the clone-frames to a pixel-check trigger
+  - if enabled, clone-frames will only be on screen if the user is on the main 'game-screen' (where you control your character)
+  - this option prevents the overlays from covering full-screen menus (e.g. atlas, syndicate board, etc.), without having to toggle them manually
 
 * a list of configured & saved clone-frames:
   * clone-frames can be enabled/disabled individually
