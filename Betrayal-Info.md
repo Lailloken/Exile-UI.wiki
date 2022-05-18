@@ -44,6 +44,7 @@ Upon opening the betrayal-info section in the settings menu, the panels will sho
 - type in the first two letters of the first member, followed by the first letter of the division; add the first two letters of the second member, followed by the first letter of the other division
   - for the example above, you would type in airlei to get this result:  
 ![Untitled 3](https://user-images.githubusercontent.com/61888437/169038498-901e01ac-32a9-4042-968e-c91055bb6c20.png)
+  - at a glance, you can tell that Aisling's move improves her rewards, whereas Leo's move makes his rewards worse
 
 ## Remarks
 - this is my take on cheat-sheets that go around on reddit, and on how to incorporate their information into the client
