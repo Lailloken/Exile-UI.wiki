@@ -1,3 +1,4 @@
+![image](https://user-images.githubusercontent.com/61888437/169351630-d4cbb24f-e377-45c7-8a81-a9e0615a3fa0.png)  
 ## Setup
 - this feature is accessible in two ways:
   - type .lab into the in-game chat window
