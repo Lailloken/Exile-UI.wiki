@@ -18,9 +18,7 @@ The screen-check configurator has its own section in the settings menu and conta
 ## Usage
 - this is primarily a trouble-shooting feature which potentially enables the user to fix script-incompatibilities after game-updates on their own without having to wait for me to release an update
 
-- this is also where screen-checks will be calibrated the first time after being implemented
-
-  - script-users during archnemesis had to do this when starting the script for the first time (open arch-inventory and press 7)<br>
+- this is also where screen-checks will be calibrated the first time after being implemented  
 <br>
 
 ## Remarks
