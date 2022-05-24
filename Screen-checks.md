@@ -18,7 +18,9 @@ The screen-check configurator has its own section in the settings menu and conta
 ## Usage
 - this is primarily a trouble-shooting feature which potentially enables the user to fix script-incompatibilities after game-updates on their own without having to wait for me to release an update
 
-- this is also where screen-checks will be calibrated the first time after being implemented  
+- this is also where screen-checks will be calibrated the first time after being implemented
+
+- most features triggered by the omni-key require a screen-check to be set up
 <br>
 
 ## Remarks
