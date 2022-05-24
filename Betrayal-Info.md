@@ -12,8 +12,7 @@ The betrayal-info feature has its own section in the settings menu which contain
 
 Upon opening the betrayal-info section in the settings menu, the panels will show at the top of the screen  
 ![panels default](https://user-images.githubusercontent.com/61888437/169036074-12d4d0b5-a6bf-4035-a4bc-2fecf2c5a053.jpg)
-<br>
-
+***
 ## Feature Overview
 - streamlined presentation of syndicate rewards that can be accessed quickly without alt-tabbing or covering large parts of the screen  
 ![image](https://user-images.githubusercontent.com/61888437/168897293-a78b30ed-f9e6-4ba4-81fa-125407659aa6.png)
@@ -25,12 +24,10 @@ Upon opening the betrayal-info section in the settings menu, the panels will sho
 
 - advanced search: illustration of reward changes when two members swap positions  
 ![Untitled 3](https://user-images.githubusercontent.com/61888437/169038498-901e01ac-32a9-4042-968e-c91055bb6c20.png)
-<br>
-
+***
 ## Requirements
 - the 'betrayal' image-check has to be set up in the settings menu in order to use this feature
-<br>
-
+***
 ## Usage: simple search
 - the info-sheet is accessed by pressing the omni-key (default: middle mouse) when the syndicate board is up
 
@@ -38,13 +35,14 @@ Upon opening the betrayal-info section in the settings menu, the panels will sho
 
   - you can use short-forms of the names (minimum two letters), e.g. ai, ais, aisl, etc. for Aisling
 
+  - the search field will remain open until closed, so you can put it to the side while mapping, then close it when the encounters are done
+
 - four panels with reward information will appear at the top of the screen
 
 - left-clicking a reward will change its color (clicks toggle between green, yellow, red), representing its ranking
 
 - right-clicking a reward will change its color to white or teal, representing neutral and special (e.g. RNG) ranking
-<br>
-
+***
 ## Usage: advanced search
 - you can also perform advanced searches by using a different search-keyword (for encounters where two members swap positions)  
 ![image](https://user-images.githubusercontent.com/61888437/169046436-718813f3-6cc0-459a-950e-40946fd10f7f.png)
@@ -56,8 +54,7 @@ Upon opening the betrayal-info section in the settings menu, the panels will sho
   - for the example above, you would type something like "ai r le i" (without quotation marks) to get this result:  
 ![Untitled 3](https://user-images.githubusercontent.com/61888437/169038498-901e01ac-32a9-4042-968e-c91055bb6c20.png)
   - at a glance, you can tell that Aisling's move improves her rewards, whereas Leo's move makes his rewards worse
-<br>
-
+***
 ## Image recognition: setup
 - in order to use image recognition, you have to screen-cap an image for each individual syndicate member
 
@@ -76,8 +73,9 @@ Upon opening the betrayal-info section in the settings menu, the panels will sho
 ![image](https://user-images.githubusercontent.com/61888437/169764392-b38dfe29-026c-4f50-9673-a3db512c0608.png)
 
   - upon clicking a name, the screen-cap will be saved and that member should be detectable via image recognition
-<br>
 
+- [example video](https://www.youtube.com/watch?v=2PWxhFZv2Qw) of this process
+***
 ## Image recognition: usage
 - this feature can also be used with image recognition instead of text-searches, but additional setup is required
 
@@ -87,9 +85,8 @@ Upon opening the betrayal-info section in the settings menu, the panels will sho
 
   - long-pressing the omni-key will initiate screen-capping via the Windows snipping tool
 
-  - advanced searches are performed by pressing shift + omni-key, which opens the regular search box
-<br>
-
+  - advanced searches are performed by pressing shift + omni-key, which opens the regular search field (which automatically closes after each search in image-recognition mode)
+***
 ## Compatibility: older Windows versions
 - it is possible that Windows versions older than 10 don't have the snipping tool that this method of screen-capping uses
 
@@ -98,8 +95,7 @@ Upon opening the betrayal-info section in the settings menu, the panels will sho
   - the betrayal-info section in the settings menu has a button to open the image folder where the files have to be saved
 
   - the files need to contain the members' names, e.g. aisling.bmp, leo.bmp, etc.
-
-
+***
 ## Remarks
 - this is my take on cheat-sheets that go around on reddit, and on how to incorporate their information into the client
 
