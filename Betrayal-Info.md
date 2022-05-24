@@ -6,7 +6,7 @@ The betrayal-info feature has its own section in the settings menu which contain
 
 - font-size and panel opacity options
 
-- search field to access info-sheets for individual syndicate members
+- search field to access info-sheets for individual syndicate members (to be used if you want to rank the rewards in your hideout instead of during encounters)
 
 - shortcut to the betrayal image folder
 
@@ -58,18 +58,6 @@ Upon opening the betrayal-info section in the settings menu, the panels will sho
   - at a glance, you can tell that Aisling's move improves her rewards, whereas Leo's move makes his rewards worse
 <br>
 
-## Image recognition: usage
-- this feature can also be used with image recognition instead of text-searches, but additional setup is required
-
-- navigation and usage is a bit different in image-recogniton-mode:
-
-  - you can hover over a syndicate member and press the omni-key to automatically load the corresponding info-sheet
-
-  - long-pressing the omni-key will initiate screen-capping via the Windows snipping tool
-
-  - advanced searches are performed by pressing shift + omni-key, which opens the regular search box
-<br>
-
 ## Image recognition: setup
 - in order to use image recognition, you have to screen-cap an image for each individual syndicate member
 
@@ -88,6 +76,18 @@ Upon opening the betrayal-info section in the settings menu, the panels will sho
 ![image](https://user-images.githubusercontent.com/61888437/169764392-b38dfe29-026c-4f50-9673-a3db512c0608.png)
 
   - upon clicking a name, the screen-cap will be saved and that member should be detectable via image recognition
+<br>
+
+## Image recognition: usage
+- this feature can also be used with image recognition instead of text-searches, but additional setup is required
+
+- navigation and usage is a bit different in image-recogniton-mode:
+
+  - you can hover over a syndicate member and press the omni-key to automatically load the corresponding info-sheet
+
+  - long-pressing the omni-key will initiate screen-capping via the Windows snipping tool
+
+  - advanced searches are performed by pressing shift + omni-key, which opens the regular search box
 <br>
 
 ## Compatibility: older Windows versions
