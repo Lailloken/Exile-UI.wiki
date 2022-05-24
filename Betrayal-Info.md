@@ -84,7 +84,7 @@ Upon opening the betrayal-info section in the settings menu, the panels will sho
 
   - from my testing, screen-capping an area similar to the yellow box is enough for image recognition to succeed (it's set a bit lower to avoid including too much of the character's picture)
 
-- a new window will open with a preview of the screen-cap and a dropdown-menu to select the corresponding member from
+- a new window will open with a preview of the screen-cap and a dropdown-menu to select the corresponding member from  
 ![image](https://user-images.githubusercontent.com/61888437/169764392-b38dfe29-026c-4f50-9673-a3db512c0608.png)
 
   - upon clicking a name, the screen-cap will be saved and that member should be detectable via image recognition
