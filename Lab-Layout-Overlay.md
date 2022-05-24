@@ -22,4 +22,4 @@
 - when you're done running labs, type .lab to unbind tab and remove the overlay
 
 ## Remarks
-- minor QoL feature born from my hatred towards alt-tabbing and my dysfunctional sense of direction when navigating lab
+- minor QoL feature born from my hatred towards alt-tabbing, and my dysfunctional sense of direction when navigating lab
