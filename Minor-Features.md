@@ -46,9 +46,19 @@
 - Remarks
   - I included this as a quick alternative to writing down notes, plans, or reminders on paper or in a text file
 ***
-## Gwennen regex
+## Gwennen Regex
 - requires 'Gwennen' image-check to be set up
 
 - hover the cursor over Gwennen's search-field and press the omni-key (default: middle mouse) to paste a saved regex-string
 
 - with Gwennen's gamble window open, long-press the omni-key to open a window to generate a new string and save it for later use
+<br>
+
+## Orb of Horizons Tooltips
+- long-pressing the omni-key while hovering over an orb of horizons will show a small panel with a list of maps and their natural tier
+  - while holding the omni-key, press a letter to show the list of maps that start with that letter
+
+- long-pressing the omni-key while hovering over a map will show a small panel with a list of maps this one can change into
+
+- Remarks
+  - before horizon-ing a map I don't like, I use this to check if that map can change into something worse and how probable that would be
