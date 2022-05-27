@@ -21,6 +21,8 @@ The screen-check configurator has its own section in the settings menu and conta
 - this is also where screen-checks will be calibrated the first time after being implemented
 
 - most features triggered by the omni-key require a screen-check to be set up
+
+- [example video](https://www.youtube.com/watch?v=2PWxhFZv2Qw) of calibrating an image-check
 <br>
 
 ## Remarks
