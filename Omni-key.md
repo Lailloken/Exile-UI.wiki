@@ -6,6 +6,7 @@
   - orb of horizons tooltips
   - betrayal info-sheet
   - Gwennen regex
+  - improved beastcrafting search
 
 ## Requirements
 - features that are not connected to items, e.g. info-sheets, require specific screen-checks to be set up so that the script is able to contextualize the use of the omni-key
