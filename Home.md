@@ -4,11 +4,11 @@ This wiki is meant to serve as a collection of all the in-depth documentation on
 <br>
 
 ## How to use Lailloken UI
-![image](https://user-images.githubusercontent.com/61888437/165944491-82d90148-af90-4fc7-8883-51b695a349c8.png)
-![image](https://user-images.githubusercontent.com/61888437/165947028-32b457db-bf18-4941-bfa9-7f9f12124b31.png)![image](https://user-images.githubusercontent.com/61888437/165944612-49cc5c95-ad3d-4f18-a3bc-2c94a2dedacc.png)  
+![image](https://user-images.githubusercontent.com/61888437/171625550-c424255d-dd97-4750-b72e-91bd2668959e.png)  
+![image](https://user-images.githubusercontent.com/61888437/171625318-951a9bab-29ba-450a-a8ed-13c9df3274c8.png)
 - by default, a small panel used to access features and settings will be displayed in the bottom-left corner of the screen
 
-- the settings menu can be accessed by either clicking the 'LLK UI' label or by typing .LLK or .llk into the in-game chat
+- the settings menu can be accessed by either clicking the 'LLK' label or by typing .LLK or .llk into the in-game chat
 
 - use this menu to enable and configure individual features.  
 <br>
@@ -20,7 +20,7 @@ This wiki is meant to serve as a collection of all the in-depth documentation on
 ![image](https://user-images.githubusercontent.com/61888437/171606326-1b35c0b3-b537-46c3-b764-ee36d0c95d9c.png)  
   - the screen-checks label will be highlighted in red if setup by the user is required
 
-  - screen-checks have their own wiki-entry with detailed instructions and explanations  
+  - screen-checks have their own [wiki-entry](https://github.com/Lailloken/Lailloken-UI/wiki/Screen-checks) with detailed instructions and explanations  
 <br>
 
 ## How to provide feedback/ideas and report bugs
