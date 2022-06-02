@@ -1,5 +1,5 @@
 ## Feature Overview
-- context-sensitive hotkey used to access many features with a keypress:
+- context-sensitive hotkey used to access many features with a single keypress:
   - context-menus on items
 
   - map mods panel
