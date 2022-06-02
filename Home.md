@@ -4,15 +4,16 @@ This wiki is meant to serve as a collection of all the in-depth documentation on
 <br>
 
 ## How to use Lailloken UI
+- by default, a small panel used to access features and settings will be displayed in the bottom-left corner of the screen  
 ![image](https://user-images.githubusercontent.com/61888437/171625550-c424255d-dd97-4750-b72e-91bd2668959e.png)  
-![image](https://user-images.githubusercontent.com/61888437/171625318-951a9bab-29ba-450a-a8ed-13c9df3274c8.png)
-- by default, a small panel used to access features and settings will be displayed in the bottom-left corner of the screen
+<br>
 
-- the settings menu can be accessed by either clicking the 'LLK' label or by typing .LLK or .llk into the in-game chat
-
+- the settings menu can be accessed by either clicking the 'LLK' label or by typing .LLK or .llk into the in-game chat  
+![image](https://user-images.githubusercontent.com/61888437/171625318-951a9bab-29ba-450a-a8ed-13c9df3274c8.png)  
 - use this menu to enable and configure individual features.  
 <br>
 
+***
 ## Setting up Lailloken UI
 - features are accessed in different ways depending on the type of feature: refer to the corresponding wiki-entry to see how to access and use a certain feature
 
@@ -23,6 +24,7 @@ This wiki is meant to serve as a collection of all the in-depth documentation on
   - screen-checks have their own [wiki-entry](https://github.com/Lailloken/Lailloken-UI/wiki/Screen-checks) with detailed instructions and explanations  
 <br>
 
+***
 ## How to provide feedback/ideas and report bugs
 - every major release (e.g. v1.23) will have its own feedback-thread in the [discussions section](https://github.com/Lailloken/Lailloken-UI/discussions) with a list of highlighted additions and changes. These threads are for immediate feedback on these additions and changes in particular.
 - if you have feedback/ideas for features not highlighted in the latest feedback-thread, you can open a new discussion in the [ideas & feedback category](https://github.com/Lailloken/Lailloken-UI/discussions/categories/ideas-feedback)
