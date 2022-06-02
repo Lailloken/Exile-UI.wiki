@@ -8,7 +8,7 @@
 - screen-checks provide this kind of information and expand the feature-set a tool can offer, while also improving user-experience
   - the 'gamescreen' pixel-check allows Lailloken UI to automatically toggle its overlays and UI elements by adapting to what's happening on screen, removing the need for manual toggling by the user
 
-  - the integrated image-checks make a context-sensitive hotkey possible, i.e. accessing various features with a single hotkey (omni-key)
+  - the integrated image-checks make a context-sensitive hotkey possible, i.e. accessing various features with a single hotkey (see [omni-key](https://github.com/Lailloken/Lailloken-UI/wiki/Omni-key))
 
 - NOTE: users of Windows versions older than 10 have to read BOTH 'usage' sections further below  
 <br>
