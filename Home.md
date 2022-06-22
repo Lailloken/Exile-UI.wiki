@@ -22,7 +22,7 @@ This wiki is meant to serve as a collection of all the in-depth documentation on
 ![image](https://user-images.githubusercontent.com/61888437/171606326-1b35c0b3-b537-46c3-b764-ee36d0c95d9c.png)  
   - the screen-checks label will be highlighted in red if setup by the user is required
 
-  - note: calibrating the 'game-screen' pixel-check is more or less mandatory by now
+  - note: calibrating the 'gamescreen' pixel-check is more or less mandatory by now
   - screen-checks have their own [wiki-entry](https://github.com/Lailloken/Lailloken-UI/wiki/Screen-checks) with detailed instructions and explanations  
 <br>
 
