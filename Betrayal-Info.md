@@ -60,14 +60,16 @@ Upon opening the betrayal-info section in the settings menu, the panels will sho
 
 - long-press the omni-key **while hovering over a syndicate member**
 
-- the Windows snipping tool will open with which you have to screen-cap a specific part of the member's 'display card'
-![image](https://user-images.githubusercontent.com/61888437/169763476-ab3a27fb-5e9f-4200-aeda-7134f4caf644.png)
+- the Windows snipping tool will open with which you have to screen-cap a specific part of the member's 'display card'  
+![image](https://user-images.githubusercontent.com/61888437/170977692-8d649452-4934-4445-ab1a-c53bf10d3b93.png) ![image](https://user-images.githubusercontent.com/61888437/170977542-56fdaf0e-57a7-4d79-bfff-be43cfb0430f.png)  
 
   - don't screen-cap the character themselves because the background is different depending on whether they are leader or not
 
-  - don't screen-cap too far to the side-edges because item-icons may obstruct the card (use the width of the smoke cloud as reference, red lines)
+  - if a name on the 'display card' takes two lines, screen-cap (parts of) the second line
 
-  - from my testing, screen-capping an area similar to the yellow box is enough for image recognition to succeed (it's set a bit lower to avoid including too much of the character's picture)
+  - try to screen-cap parts of the name that don't overlap with the image (yellow area in picture 2), while also avoiding the side-edges (use the discoloration of the parchment as a guide and add a little more distance to be safe)
+
+  - from my testing, screen-capping parts of an area within the yellow box in the second picture is enough for image recognition to succeed
 
 - a new window will open with a preview of the screen-cap and a dropdown-menu to select the corresponding member from  
 ![image](https://user-images.githubusercontent.com/61888437/169764392-b38dfe29-026c-4f50-9673-a3db512c0608.png)
