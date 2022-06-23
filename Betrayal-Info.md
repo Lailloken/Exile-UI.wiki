@@ -1,5 +1,5 @@
 ## User Interface
-![image](https://user-images.githubusercontent.com/61888437/169817198-75f3e70e-0d15-4eb8-b4a9-5a748f67e900.png)
+![image](https://user-images.githubusercontent.com/61888437/175253367-b19040fe-e96c-4538-a8a7-13d9c09b8a3c.png)  
 
 The betrayal-info feature has its own section in the settings menu which contains the following:
 - option to enable image recognition
@@ -9,7 +9,8 @@ The betrayal-info feature has its own section in the settings menu which contain
 - shortcut to the betrayal image folder containing the screen-caps
 
 Upon opening the betrayal-info section in the settings menu, the UI will show at the top of the screen  
-![image](https://user-images.githubusercontent.com/61888437/175250339-5a088d1b-ba9e-4b6d-b8ca-bda39c90cc06.png)
+![image](https://user-images.githubusercontent.com/61888437/175250339-5a088d1b-ba9e-4b6d-b8ca-bda39c90cc06.png)  
+  - you can use this to rank rewards outside of encounters
 ***
 ## Feature Overview
 - streamlined presentation of syndicate rewards that can be accessed quickly without alt-tabbing or covering large parts of the screen  
