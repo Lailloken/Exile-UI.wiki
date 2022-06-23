@@ -45,9 +45,9 @@ The screen-check configurator has its own section in the settings menu and conta
 - each screen-check has a 'test | calibrate' button, and information/instructions (accessed by long-clicking the check's name)
   - follow the instructions closely
 
-  - then right-click the button to (re)calibrate the check
+  - then right-click the 'test | calibrate' button to (re)calibrate the check
   - the Windows snipping tool will open, and you need to screen-cap the required screen-area mentioned in the instructions
-  - left-click the button afterward to see if the screen-capped image is valid
+  - left-click the 'test | calibrate' button afterwards to see if the screen-capped image is valid
   - it is important to follow the instructions closely and achieve repeatable positive tests
   - [example video](https://www.youtube.com/watch?v=mFR4RP26Epk) of calibrating an image-check
 
