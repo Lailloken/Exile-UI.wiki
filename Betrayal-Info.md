@@ -47,7 +47,7 @@ Upon opening the betrayal-info section in the settings menu, the UI will show at
   - at a glance, you can tell that Aisling's move improves her rewards, whereas Leo's move makes his rewards worse
 ***
 ## Image recognition: setup
-- in order to use image recognition, you have to screen-cap an image for each individual syndicate member and one for each division
+- in order to use image recognition, you have to screen-cap an image for each individual syndicate member and one for each division (there is an example video at the end of this section)
 
 - long-press the omni-key **while hovering over a syndicate member**
 
