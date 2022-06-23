@@ -68,7 +68,7 @@ Upon opening the betrayal-info section in the settings menu, the UI will show at
 
   - upon clicking an item on the list, the screen-cap will be saved and that member/division should be detectable via image recognition
 
-- [example video](https://www.youtube.com/watch?v=2PWxhFZv2Qw) of this process
+- [example video](https://www.youtube.com/watch?v=TtrOUQWSDkE) of this process
 ***
 ## Image recognition: usage
 - navigation and usage is a bit different in image-recogniton-mode:
