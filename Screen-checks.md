@@ -49,7 +49,7 @@ The screen-check configurator has its own section in the settings menu and conta
   - the Windows snipping tool will open, and you need to screen-cap the required screen-area mentioned in the instructions
   - left-click the button afterward to see if the screen-capped image is valid
   - it is important to follow the instructions closely and achieve repeatable positive tests
-  - [example video](https://www.youtube.com/watch?v=2PWxhFZv2Qw) of calibrating an image-check
+  - [example video](https://www.youtube.com/watch?v=mFR4RP26Epk) of calibrating an image-check
 
 - this is also a trouble-shooting feature which potentially enables the user to fix script-incompatibilities after game-updates on their own without having to wait for me to release an update
   - assuming the syndicate board gets updated in a mid-league patch, the betrayal screen-check will fail and its feature be unaccessible
