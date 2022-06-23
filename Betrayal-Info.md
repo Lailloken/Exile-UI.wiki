@@ -45,6 +45,8 @@ Upon opening the betrayal-info section in the settings menu, the UI will show at
   - for the example above, you would shift-click Aisling, then research, then Leo, then intervention to get this result:  
 ![Untitled 3](https://user-images.githubusercontent.com/61888437/169038498-901e01ac-32a9-4042-968e-c91055bb6c20.png)
   - at a glance, you can tell that Aisling's move improves her rewards, whereas Leo's move makes his rewards worse
+
+- regular clicks on a name will reset the queue (in case you made a mistake and need to reset)
 ***
 ## Image recognition: setup
 - in order to use image recognition, you have to screen-cap an image for each individual syndicate member and one for each division (there is an example video at the end of this section)
