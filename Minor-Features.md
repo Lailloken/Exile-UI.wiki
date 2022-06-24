@@ -52,6 +52,10 @@
 - hover the cursor over Gwennen's search-field and press the omni-key (default: middle mouse) to paste a saved regex-string
 
 - with Gwennen's gamble window open, long-press the omni-key to open a window to generate a new string and save it for later use
+
+  - click the link to open the Gwennen regex generator by xanthics in your browser
+
+  - after copying the generated string, paste it into the field under the link you clicked previously
 ***
 ## Orb of Horizons Tooltips
 - long-pressing the omni-key while hovering over an orb of horizons will show a small panel with a list of maps and their natural tier
