@@ -20,11 +20,13 @@
   - I cannot fix this behavior, it's up to GGG to change that
 <br>
 
-## Uncommon resolutions: 768p, 1024p, and 1050p
-- these resolutions caused rather big problems in archnemesis because they are (seemingly) not properly supported by the game-client
+## Non-standard & uncommon resolutions (custom-sized windowed-mode & 768p/1024p/1050p)
+- these uncommon resolutions caused rather big problems in archnemesis because they are (seemingly) not properly supported by the game-client
 
 - using these resolutions will cause inconsistent rendering of icons and certain UI elements, which is problematic for any feature that relies on image recognition/detection
 - I have thus decided to end official support for these resolutions, i.e. the script refuses to run at these resolutions
+- though I haven't tested it, it is highly likely that this also happens in custom-sized windowed-mode
+- the officially-supported vertical resolutions are 720p, 900p, 1080p, 1200p, 1440p, 1600p, 1800p, and 2160p
 - the script will warn the user about the current resolution when launched and suggest using a custom resolution. You can read a guide [HERE](https://github.com/Lailloken/Lailloken-UI/discussions/49)
 <br>
 
