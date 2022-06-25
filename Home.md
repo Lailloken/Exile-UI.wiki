@@ -11,7 +11,9 @@ This wiki is meant to serve as a collection of all the in-depth documentation on
 
 - the settings menu can be accessed by either clicking the 'LLK' label or by typing .LLK or .llk into the in-game chat  
 ![image](https://user-images.githubusercontent.com/61888437/171625318-951a9bab-29ba-450a-a8ed-13c9df3274c8.png)  
-- use this menu to enable and configure individual features.  
+- use this menu to enable and configure individual features
+
+- you can right-click the LLK-label or type r.llk into chat to restart the script  
 <br>
 
 ***
