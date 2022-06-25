@@ -65,3 +65,7 @@
 
 - Remarks
   - before horizon-ing a map I don't like, I use this to check if that map can change into something worse and how probable that would be
+***
+## Improved Beastcrafting Search
+- requires 'bestiary' image-check to be set up
+- omni-clicking the search-field in the beastcrafting window will show a context menu with shortcuts for clearer flask-mod searching
