@@ -29,6 +29,9 @@ This wiki is meant to serve as a collection of all the in-depth documentation on
 <br>
 
 ***
+## Does it support windowed-mode?
+- Yes, but with certain limitations. You can read more here: [windowed mode (wiki)](https://github.com/Lailloken/Lailloken-UI/wiki/Windowed-mode)
+***
 ## How to provide feedback/ideas and report bugs
 - every major release (e.g. v1.23) will have its own feedback-thread in the [discussions section](https://github.com/Lailloken/Lailloken-UI/discussions) with a list of highlighted additions and changes. These threads are for immediate feedback on these additions and changes in particular.
 - if you have feedback/ideas for features not highlighted in the latest feedback-thread, you can open a new discussion in the [ideas & feedback category](https://github.com/Lailloken/Lailloken-UI/discussions/categories/ideas-feedback)
