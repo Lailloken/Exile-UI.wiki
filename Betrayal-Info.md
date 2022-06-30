@@ -79,6 +79,8 @@ Upon opening the betrayal-info section in the settings menu, the rewards panel w
 - this can be used to cross-check your current 'board-situation' and see how close it is to the desired end-state
 
 - limitation: this overlay will only show up to six portraits per division in order to not clutter the board too much
+
+  - the table shows at the bottom how many tier 0 rewards there are for each division
 ***
 ## Image recognition: setup
 - in order to use image recognition, you have to screen-cap an image for each individual syndicate member and one for each division (there is an example video at the end of this section)
