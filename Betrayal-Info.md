@@ -1,16 +1,23 @@
 ## User Interface
-![image](https://user-images.githubusercontent.com/61888437/175253367-b19040fe-e96c-4538-a8a7-13d9c09b8a3c.png)  
+![image](https://user-images.githubusercontent.com/61888437/176611868-d7ae7251-6726-4e39-8f39-37adb4b1675d.png)  
 
 The betrayal-info feature has its own section in the settings menu which contains the following:
 - option to enable image recognition
 
-- font-size and panel opacity options
+- option to permanently display the overview-table
 
 - shortcut to the betrayal image folder containing the screen-caps
 
-Upon opening the betrayal-info section in the settings menu, the UI will show at the top of the screen  
-![image](https://user-images.githubusercontent.com/61888437/175250339-5a088d1b-ba9e-4b6d-b8ca-bda39c90cc06.png)  
-  - you can use this to rank rewards outside of encounters
+- option to toggle the position of the table
+
+- font-size and panel opacity options
+
+- settings to configure the prio-view feature
+
+Upon opening the betrayal-info section in the settings menu, the rewards panel will show at the top of the screen, and the table on the left side
+![image](https://user-images.githubusercontent.com/61888437/176612445-8755671a-0ea0-4de1-896d-8cb4ff6ee1ca.png)  
+![image](https://user-images.githubusercontent.com/61888437/176612788-86cb4e62-d9d2-40d1-ac6a-ba1ae90f8f2b.png)
+  - you can access these here to rank rewards outside of encounters
 ***
 ## Feature Overview
 - streamlined presentation of syndicate rewards that can be accessed quickly without alt-tabbing or covering large parts of the screen  
@@ -22,7 +29,10 @@ Upon opening the betrayal-info section in the settings menu, the UI will show at
 - simple search: look up the rewards for a specific syndicate member
 
 - advanced search: illustration of reward changes when two members swap positions  
-![Untitled 3](https://user-images.githubusercontent.com/61888437/169038498-901e01ac-32a9-4042-968e-c91055bb6c20.png)
+![image](https://user-images.githubusercontent.com/61888437/176618668-04c926c2-f5f6-4c1a-a67c-0a31abc73080.png)
+
+- prio-view: illustration of the desired end-state of the board
+![image](https://user-images.githubusercontent.com/61888437/176613608-2c92cc69-4786-473a-9249-ed3ced39fe38.png)  
 ***
 ## Requirements
 - the 'betrayal' image-check has to be set up in the settings menu in order to use this feature
@@ -30,28 +40,50 @@ Upon opening the betrayal-info section in the settings menu, the UI will show at
 ## Usage: simple search
 - the info-sheet is accessed by pressing the omni-key (default: middle mouse) when the syndicate board is up
 
-- clicking a name in the top part of the UI will show that member's rewards underneath
+- clicking a name in the overview-table will show that member's rewards at the top of the screen
 
 - left-clicking a reward will change its color (clicks toggle between green, yellow, red), representing its ranking
 
-- right-clicking a reward will change its color to white or teal, representing neutral and special (e.g. RNG) ranking
+- right-clicking a reward will change its color to white or teal, representing neutral and high-priority (i.e. 'tier 0') ranking
 ***
 ## Usage: advanced search (w/o image-recognition)
-- you can also perform advanced searches by shift-clicking member names and divisions (for encounters where two members swap positions)  
-![image](https://user-images.githubusercontent.com/61888437/169046436-718813f3-6cc0-459a-950e-40946fd10f7f.png)
- 
-- shift-click member #1 -> the division they will move to -> member #2 -> the divison they will move to
+- you can also perform advanced searches by clicking two divisions in the overview-table (for encounters where two members swap positions)  
+![image](https://user-images.githubusercontent.com/61888437/169046436-718813f3-6cc0-459a-950e-40946fd10f7f.png) ![image](https://user-images.githubusercontent.com/61888437/176615185-ec9581ae-51ed-488b-be5e-ce961272e2aa.png)  
 
-  - for the example above, you would shift-click Aisling, then research, then Leo, then intervention to get this result:  
-![Untitled 3](https://user-images.githubusercontent.com/61888437/169038498-901e01ac-32a9-4042-968e-c91055bb6c20.png)
+ 
+- for the example above, you would click 'R' next to Aisling, then 'I' next to Leo to get this result:  
+![image](https://user-images.githubusercontent.com/61888437/176615794-e2562741-921a-4c3d-af77-8e1f00d1aec4.png)
   - at a glance, you can tell that Aisling's move improves her rewards, whereas Leo's move makes his rewards worse
 
 - regular clicks on a name will reset the queue (in case you made a mistake and need to reset)
 ***
+## Prio-view: setup
+- the betrayal-info section in the settings menu has a new label 'prio-view settings' that will be highlighted in red if setup by the user is required
+
+- opening the betrayal-info section automatically shows four white squares on the screen
+![image](https://user-images.githubusercontent.com/61888437/176461534-00cb1a8b-48e8-46a3-9247-bb5cc690591b.png)  
+
+  - step 0: make sure you have not zoomed into or moved the syndicate board
+
+  - step 1: drag each square into a position so that their top-left corners align with the top-left corners of the division leaders' cards
+![image](https://user-images.githubusercontent.com/61888437/176462001-cfc9079c-a0eb-4f51-8979-5d0737cf5599.png)  
+
+  - step 2: try out number-values in the edit field next to 'frame dimensions' until the squares' dimensions are identical to the cards' sizes (the value applies automatically while typing)
+![image](https://user-images.githubusercontent.com/61888437/176480939-94dd3e2c-9d8d-4a60-b252-4e93ed941598.png)  
+
+  - step 3: click save
+***
+## Prio-view: usage
+- holding the omni-key will overlay portraits of all members with 'tier 0' rewards (teal highlighting) during the duration
+
+- this can be used to cross-check your current 'board-situation' and see how close it is to the desired end-state
+
+- limitation: this overlay will only show up to six portraits per division in order to not clutter the board too much
+***
 ## Image recognition: setup
 - in order to use image recognition, you have to screen-cap an image for each individual syndicate member and one for each division (there is an example video at the end of this section)
 
-- long-press the omni-key **while hovering over a syndicate member**, release when you hear a beep
+- press ALT + omni-key **while hovering over a syndicate member** to initiate screen-capping
 
 - the Windows snipping tool will open with which you have to screen-cap a specific part of the member's 'display card'  
 ![image](https://user-images.githubusercontent.com/61888437/170977692-8d649452-4934-4445-ab1a-c53bf10d3b93.png) ![image](https://user-images.githubusercontent.com/61888437/170977542-56fdaf0e-57a7-4d79-bfff-be43cfb0430f.png)  
@@ -77,7 +109,7 @@ Upon opening the betrayal-info section in the settings menu, the UI will show at
 
   - you can hover over a syndicate member and press the omni-key to automatically load the corresponding info-sheet (the current division will be highlighted)
 
-  - long-pressing the omni-key will initiate screen-capping via the Windows snipping tool
+  - pressing ALT + omni-key will initiate screen-capping via the Windows snipping tool
 
   - advanced searches are performed by scanning the first member normally, then pressing shift + omni-key on the second member
 ***
