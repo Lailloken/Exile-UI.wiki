@@ -7,6 +7,7 @@
   - bottom left: small version of the passive tree
   - right side: toggle-able list with modifications of the current jewel type
 <br>
+
 ***
 ## Feature Overview
 - load jewels from your inventory or import them from the trade site
@@ -19,6 +20,7 @@
 
 - quickly switch between jewel sockets across the entire tree
 <br>
+
 ***
 ## Usage
 - this feature is accessed via the context-menu of timeless jewels, or by typing .legion into the in-game chat
@@ -40,6 +42,7 @@
 
   - marking mods as desired makes the passive tree show number labels next to the jewel sockets which indicate how many notables around them will be affected by these mods with the current seed
 <br>
+
 ***
 ## Remarks
 - this feature was made possible by [KeshHere's](https://github.com/KeshHere) timeless jewel [data-sets](https://github.com/KeshHere/TimelessJewelData)
