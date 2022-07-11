@@ -1,5 +1,5 @@
 ## User Interface
-![178143713-dcf72eac-0674-4d6a-82f1-644cabc90729](https://user-images.githubusercontent.com/61888437/178154656-944b528b-a33b-4ddf-a473-275d6e68d096.png)  
+![image](https://user-images.githubusercontent.com/61888437/178274075-9afc6e58-b4ff-4d7e-83d5-fb65e060fafc.png)  
 - this feature's UI is divided into three parts:
 
   - top left: information on the jewel currently loaded
@@ -10,13 +10,17 @@
 
 ***
 ## Feature Overview
-- load jewels from your inventory or import them from the trade site
+- load jewels from your inventory, import them from the trade site, and check if the same seed is available on the trade site
+
+  - left-click the button 'import | trade-check' to import a jewel from the clipboard
+
+  - right-click the button to open the trade site in your browser (thanks to [KeshHere](https://github.com/KeshHere) for this feature suggestion and the required query-code)
 
 - see resulting notable modifications around specific jewel sockets
 
 - check mod descriptions and highlight the notables around the socket that have these mods
 
-- mark specific mods as valuable/desired for easier cross-checking
+- mark specific mods as valuable/desired for easier cross-checking and highlighting
 
 - quickly switch between jewel sockets across the entire tree
 <br>
@@ -31,7 +35,7 @@
 
 - the jewel sockets marked on the passive tree can be clicked to show a list of resulting modifications to the notables around it
 
-- keystone and notable modifications can be long-clicked to show their descriptions
+- keystone and notable modifications can be long-clicked to show their descriptions  
 ![image](https://user-images.githubusercontent.com/61888437/178155055-0c4ac7c6-04e4-492a-b9dc-31b2d77bd23c.png)  
 
 - clicking notable modifications will highlight the affected notable on the in-game passive tree (make sure it's open)
@@ -41,6 +45,7 @@
   - it is recommended to do that in the toggle-able list on the right side since it shows all modifications of a jewel type at once
 
   - marking mods as desired makes the passive tree show number labels next to the jewel sockets which indicate how many notables around them will be affected by these mods with the current seed
+  - once modifications have been marked, affected nodes will automatically be highlighted on the in-game passive tree whenever a new jewel socket is selected
 <br>
 
 ***
