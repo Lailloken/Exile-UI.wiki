@@ -5,7 +5,7 @@
   - top left: information on the jewel currently loaded
 
   - bottom left: small version of the passive tree
-  - right side: toggle-able list with modifications of the current jewel type
+  - right side: toggle-able list showing either a list of every modification of the current jewel type (when no socket is selected) or a list of the notables around a selected socket
 <br>
 
 ***
@@ -20,7 +20,9 @@
 
 - check mod descriptions and highlight the notables around the socket that have these mods
 
-- mark specific mods as valuable/desired for easier cross-checking and highlighting
+- mark specific jewel modifications as prioritized/desired for easier cross-checking and highlighting
+
+- mark specific notables on the passive tree as prioritized to have them be highlighted whenever they are affected by a prioritized modification
 
 - quickly switch between jewel sockets across the entire tree
 <br>
@@ -35,7 +37,7 @@
 
 - the jewel sockets marked on the passive tree can be clicked to show a list of resulting modifications to the notables around it
 
-- keystone and notable modifications can be long-clicked to show their descriptions  
+- hovering keystone and notable modifications shows tooltips with their descriptions  
 ![image](https://user-images.githubusercontent.com/61888437/178155055-0c4ac7c6-04e4-492a-b9dc-31b2d77bd23c.png)  
 
 - clicking notable modifications will highlight the affected notable on the in-game passive tree (make sure it's open)
@@ -44,8 +46,12 @@
 
   - it is recommended to do that in the toggle-able list on the right side since it shows all modifications of a jewel type at once
 
-  - marking mods as desired makes the passive tree show number labels next to the jewel sockets which indicate how many notables around them will be affected by these mods with the current seed
+  - marking mods as desired makes the passive-tree overview show number labels (teal) next to the jewel sockets which indicate how many notables around them will be affected by these mods with the current seed
   - once modifications have been marked, affected nodes will automatically be highlighted on the in-game passive tree whenever a new jewel socket is selected
+
+- right-clicking passive-tree notables in the right list will mark them as prioritized and highlight them in teal
+
+  - marking notables as prioritized makes the passive-tree overview show number labels (yellow) next to the jewel sockets which indicate how many prioritized notables will be affected by desired/prioritized jewel modifications with the current seed
 <br>
 
 ***
