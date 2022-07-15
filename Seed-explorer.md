@@ -1,11 +1,11 @@
 ## User Interface
-![image](https://user-images.githubusercontent.com/61888437/178274075-9afc6e58-b4ff-4d7e-83d5-fb65e060fafc.png)  
+![image](https://user-images.githubusercontent.com/61888437/179220178-b4007adb-aca3-4a55-9e4d-adc0cbfb3fbf.png)^ 
 - this feature's UI is divided into three parts:
 
   - top left: information on the jewel currently loaded
 
   - bottom left: small version of the passive tree
-  - right side: toggle-able list showing either a list of every modification of the current jewel type (when no socket is selected) or a list of the notables around a selected socket
+  - right side: list showing either a list of every modification of the current jewel type (when no socket is selected) or a list of the notables around a selected socket
 <br>
 
 ***
@@ -25,6 +25,8 @@
 - mark specific notables on the passive tree as prioritized to have them be highlighted whenever they are affected by a prioritized modification
 
 - quickly switch between jewel sockets across the entire tree
+
+- save different configurations in up to five separate profiles and switch between them seamlessly
 <br>
 
 ***
@@ -44,7 +46,7 @@
 
 - right-clicking notable modifications will mark them as 'desired' and highlight them in teal
 
-  - it is recommended to do that in the toggle-able list on the right side since it shows all modifications of a jewel type at once
+  - it is recommended to do that in the list on the right side (when no socket is selected) since it shows all modifications of a jewel type at once
 
   - marking mods as desired makes the passive-tree overview show number labels (teal) next to the jewel sockets which indicate how many notables around them will be affected by these mods with the current seed
   - once modifications have been marked, affected nodes will automatically be highlighted on the in-game passive tree whenever a new jewel socket is selected
@@ -52,6 +54,14 @@
 - right-clicking passive-tree notables in the right list will mark them as prioritized and highlight them in teal
 
   - marking notables as prioritized makes the passive-tree overview show number labels (yellow) next to the jewel sockets which indicate how many prioritized notables will be affected by desired/prioritized jewel modifications with the current seed
+
+- it's possible to save configurations made (highlighting/marking) in up to five different profiles
+
+  - switch profiles by clicking the number labels in the top left: the profile currently active is marked in purple
+
+  - reset a profile to the default configuration by switching to it, then right-clicking it
+
+  - copy the settings of the active profile by right-clicking another profile slot
 <br>
 
 ***
