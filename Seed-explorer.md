@@ -1,5 +1,5 @@
 ## User Interface
-![image](https://user-images.githubusercontent.com/61888437/179220178-b4007adb-aca3-4a55-9e4d-adc0cbfb3fbf.png)^ 
+![image](https://user-images.githubusercontent.com/61888437/179220178-b4007adb-aca3-4a55-9e4d-adc0cbfb3fbf.png)  
 - this feature's UI is divided into three parts:
 
   - top left: information on the jewel currently loaded
