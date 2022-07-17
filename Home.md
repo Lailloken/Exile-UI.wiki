@@ -29,10 +29,44 @@ This wiki is meant to serve as a collection of all the in-depth documentation on
 <br>
 
 ***
-## Does it support windowed-mode?
-- Yes, but with certain limitations. You can read more here: [windowed mode (wiki)](https://github.com/Lailloken/Lailloken-UI/wiki/Windowed-mode)
+## FAQ
+- I'm running a custom resolution, and the tool says it's not supported. How can I fix this?
+
+  - this tool can also apply custom resolutions to the game-client, only that these are limited to specific **supported** vertical resolutions
+
+  - officially supported vertical resolutions: 2160p, 1800p, 1600p, 1440p, 1200p, 1080p, 900p, 720p
+
+  - you can choose any supported vertical resolution below your screen's native one: for example, 1080p users can run the client at 1920x900 or 1920x720
+<br>
+
+- why are there resolution restrictions at all? Other tools don't have that.
+
+  - **short version**: it's a preemptive measure to ensure that users of uncommon/custom resolutions can use every feature that may be implemented in the future without issues
+
+  - **long version**: the game-client behaves unpredictably at uncommon/custom resolutions, i.e. certain UI elements or icons render incorrectly under specific conditions, which bricks any feature that uses image recognition  
+![PoE rendering](https://user-images.githubusercontent.com/61888437/155014538-2efe2be7-d766-4f49-8f08-247fa8883ab5.png)  
+  (archnemesis inventory: same icon in two different inventory slots, clear differences around eyes and nose)
+  - these render inconsistencies caused the archnemesis feature to have a really bad user-experience at these resolutions, i.e. they frequently caused erroneous scan results, and the user had to invest much more time to get the feature to work somewhat consistently
+  - so to prevent this from happening in an image-recognition feature in the future, I have decided to 'gatekeep' supported resolutions in order to keep user-experience consistent across all resolutions
+  - users with uncommon/custom resolutions have to overcome a (minor) hurdle to use this tool, but then can do so without being locked out of future features or having a much worse user-experience
+<br>
+
+- does it support windowed-mode?
+
+  - yes, but with certain limitations. You can read more here: [windowed mode](https://github.com/Lailloken/Lailloken-UI/wiki/Windowed-mode)
+<br>
+
+- does it support GeForce Now?
+
+  - generally yes, but I'm not actively developing with it in mind, so I'm heavily reliant on feedback
+
+  - you can try it and report any inconsistent behavior, which will help improve GeForce Now support
+<br>
+
 ***
 ## How to provide feedback/ideas and report bugs
 - every major release (e.g. v1.23) will have its own feedback-thread in the [discussions section](https://github.com/Lailloken/Lailloken-UI/discussions) with a list of highlighted additions and changes. These threads are for immediate feedback on these additions and changes in particular.
+
 - if you have feedback/ideas for features not highlighted in the latest feedback-thread, you can open a new discussion in the [ideas & feedback category](https://github.com/Lailloken/Lailloken-UI/discussions/categories/ideas-feedback)
+
 - if you have issues/bugs that are not described in [known issues](https://github.com/Lailloken/Lailloken-UI/wiki/Known-Issues-&-Limitations), you can post them in the [issues section](https://github.com/Lailloken/Lailloken-UI/issues)
