@@ -1,40 +1,46 @@
-- important notes regarding this implementation:
+## Important notes
+- vertical resolutions officially supported: 720, 900, 1080, 1200, 1440, 1600, 1800, 2160
 
-  - windowed mode is still restricted to a specific set of officially-supported vertical resolutions (see [known issues & limitations](https://github.com/Lailloken/Lailloken-UI/wiki/Known-Issues-&-Limitations))
+  - 'vertical resolution' refers to the second number in a resolution, e.g. '1080' in the resolution 1920 x 1080
 
-  -  screen-captures and -calibrations are tied to the vertical resolution, so decide which one you'll use and don't change it at a later point (the captured data can only be used at that specific vertical resolution)
+- the vertical resolution **shown in the options-menu in game** needs to match one of the resolutions above
 
-  - some features may need to be optimized retroactively to facilitate usage, so please report anything that behaves unexpectedly
+  - this also means the client-window **MUST NOT** be resized manually at a later point
+
+- always press 'save' in the options-menu in game after changing resolution/window settings, then restart the script
+
+- the script has to be restarted every time the client-window is moved to a different position (either by right-clicking the LLK-UI panel or by typing r.llk into chat)
+
+- DO NOT switch between resolutions: many settings and screen-caps/-calibrations are tied to the chosen resolution, so pick one and stick with it
+***
 <br>
 
-- the script will read the current window-settings from PoE's config-file
+## Setting up the game-client
+- the game-client has to be set up before starting the script
 
-  - if it can't find the file, it will ask you to locate it (this should not happen, but I implemented this just to be safe)
+- in the in-game options: select 'windowed' and a resolution that matches a supported one **and is smaller than your monitor's native resolution**
 
-  - whenever you change window-settings in the game, make 100% sure to click 'save', then restart the script
+  - if the resolution is not marked with '(custom)' after selecting it, click 'save'; otherwise select another supported resolution
+
+  - if that is already how you normally play PoE, nothing else has to be set up
+
+- you can now start the script
+
+  - if you get an error message about an unsupported resolution, you have done something incorrectly and need to redo the steps
+***
 <br>
 
-- I have tried to accomodate as many different ways of using windowed-mode as possible (any resolution mentioned below refers to the resolution that is selected from the in-game options menu)
+## Applying custom resolutions
+- the script can apply custom resolutions (e.g. UltraWide) to the client-window
 
-  - if you use windowed mode at a standard resolution that's smaller than your screen's (e.g. 1080p on a 1440p screen), you can use this script without issues and configuring settings
+- open the settings menu by clicking the 'LLK-UI' panel or by typing .llk into chat
 
-  - if you want to set your window to an UltraWide format or want a narrower window on an UltraWide monitor, you can set a custom horizontal resolution by typing a value into the edit-field
+- set a desired horizontal resolution and pick a supported vertical resolution
 
-  - by default, any resolution-settings applied by the script will position the resulting window in the center of the screen
+  - if you want the client-window to be docked to the top of the screen, click the 'top-docked' option
 
-  - the 'top-dock' checkbox can be toggled to dock the resulting window to the top of your screen instead
-<br>
+- click 'apply & restart' without checking 'apply on startup'
 
-- the tool will still throw a warning message at you when first starting it if the client is running in a non-standard window, then ask you to set up a custom resolution in the next step
+  - test the chosen custom resolution to see if everything works correctly
 
-  - the settings menu will open, where you can set a preferred horizontal resolution and pick an officially-supported vertical resolution
-
-  - click 'apply & restart', but do not check 'apply on startup' just yet; test the selected settings first
-  - once you think everything works fine, go to the settings menu and toggle the startup option (you have to click apply again)
-<br>
-
-- one very important thing: always use the same window-position
-
-  - many features that handle screen coordinates use the monitor's top-left corner as orientation (e.g. clone-frames, map-info panel) and not the client's
-
-  - that means: always use the centered/docked position, or (if you really need to reposition the window) always position the client to the same spot on your screen
+  - if everyting works as expected, check 'apply on startup' and click 'apply & restart' one more time
