@@ -4,12 +4,12 @@ This wiki is meant to serve as a collection of all the in-depth documentation on
 <br>
 
 ## How to use Lailloken UI
-- by default, a small panel used to access features and settings will be displayed in the bottom-left corner of the screen  
-![image](https://user-images.githubusercontent.com/61888437/171625550-c424255d-dd97-4750-b72e-91bd2668959e.png) 
-![image](https://user-images.githubusercontent.com/61888437/171824131-fbf7cd2f-ba5e-41d7-b3b9-7030649194bc.png)  
+- by default, a small panel used to access the settings menu will be displayed in the top-left corner of the client-window ![image](https://user-images.githubusercontent.com/61888437/180425782-3e7354df-68b0-431a-a044-9d59084065c6.png)  
+
+  - this panel can be re-positioned by dragging it with the cursor
 <br>
 
-- the settings menu can be accessed by either clicking the 'LLK' label or by typing .LLK or .llk into the in-game chat  
+- the settings menu can be accessed by either clicking the 'LLK-UI' label or by typing .LLK or .llk into the in-game chat  
 ![image](https://user-images.githubusercontent.com/61888437/171625318-951a9bab-29ba-450a-a8ed-13c9df3274c8.png)  
 - use this menu to enable and configure individual features
 
