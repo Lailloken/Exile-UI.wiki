@@ -62,6 +62,20 @@
   ![image](https://user-images.githubusercontent.com/61888437/180963735-0bc61b0c-ef68-4bac-98d7-7db7894ab1db.png)
 <br>
 
+## Important note: pathing
+- this feature has one limitation: it cannot account for pathing because it's not provided with all the information
+
+  - this means it may highlight certain nodes green even though there's no possible way for it to connect to the hidden node
+
+    ![post](https://user-images.githubusercontent.com/61888437/181087601-39903c7b-671e-49ed-adc8-ff8b52603db0.jpg)
+
+  - C is marked green, which is incorrect because the node is 'boxed in' by the surrounding paths
+
+- so the only delve-rule the user has to keep in mind is: the hidden path cannot pass through squares that already have a path
+
+  - the script should be able to handle the rest (unless it's a very rare edge-case)
+<br>
+
 ## Usage: general
 - align the map with the grid so that the hidden node/checkpoint is near the center
 
