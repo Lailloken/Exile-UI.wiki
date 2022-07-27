@@ -4,6 +4,20 @@
 - if issues like these occur on your system, you will have to disable or close your mouse software to continue using this tool
 <br>
 
+## Custom PoE keybinds (ALT & C)
+- if 'highlight items and objects' is not bound to ALT, the omni-key cannot read advanced mod descriptions from items, which affects many item-related features
+
+  - v1.27.2 implemented a workaround with which users can specify which key the highlighting is bound to
+
+  - open the LLK-UI settings menu (by clicking the LLK-UI panel or typing .llk into chat), go to the omni-key section, click into the text-field next to 'highlight-key', and then type the key name into it (refer to this site for correct spelling: [AHK wiki](https://www.autohotkey.com/docs/KeyList.htm))
+
+- if anything other than the character sheet is bound to C, every omni-key press while not hovering items will trigger whatever is bound to C (e.g. inventory)
+
+  - v1.27.2 implemented a workaround with which users can specify a secondary omni-key that triggers all item-related features
+
+  - open the LLK-UI settings menu (by clicking the LLK-UI panel or typing .llk into chat), go to the omni-key section, click into the text-field next to 'omni-key (items)', and then press the desired hotkey (neither key-combinations, nor modifier-keys can be used)
+<br>
+
 ## Severe performance drops
 - an unknown combination of hardware and/or software may cause dramatic frametime spikes while the tool is running
 
