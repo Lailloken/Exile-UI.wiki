@@ -13,7 +13,7 @@ This wiki is meant to serve as a collection of all the in-depth documentation on
 ![image](https://user-images.githubusercontent.com/61888437/171625318-951a9bab-29ba-450a-a8ed-13c9df3274c8.png)  
 - use this menu to enable and configure individual features
 
-- you can right-click the LLK-label or type r.llk into chat to restart the script  
+- you can right-click the LLK-UI panel or type r.llk into chat to restart the script  
 <br>
 
 ***
