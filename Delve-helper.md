@@ -8,6 +8,12 @@
 - UI elements: delve button ![delve](https://user-images.githubusercontent.com/61888437/180956978-8854c2f9-cbc0-426a-961b-2d27ba62a590.jpg)
 
   - the button can be placed anywhere within the client-window by dragging
+
+- general inputs:
+
+  - clicking the delve button will show/hide the grid
+
+  - pressing TAB will reset the grid, ESC will hide it
 <br>
 
 ## Requirements
@@ -41,8 +47,6 @@
 <br>
 
 ## Normal-mode: inputs
-- clicking the delve button will hide/show the grid, TAB will reset it, ESC will hide it
-
 - important: only mark paths in sections (squares) that contain a node/checkpoint
 
   ![image](https://user-images.githubusercontent.com/61888437/180960037-0fa4b63b-7f93-41ae-894f-a18394e35893.png)
