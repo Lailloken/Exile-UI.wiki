@@ -5,10 +5,6 @@
 
 - modes: normal & recognition
 
-  - it's a helper (not a solver), so its suggestions are not accurate all the time
-
-  - it still requires basic deduction by the user, though less than finding passages on your own
-
 - UI elements: delve button ![delve](https://user-images.githubusercontent.com/61888437/180956978-8854c2f9-cbc0-426a-961b-2d27ba62a590.jpg)
 
   - the button can be placed anywhere within the client-window by dragging
