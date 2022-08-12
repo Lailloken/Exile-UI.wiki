@@ -63,6 +63,19 @@ This wiki is meant to serve as a collection of all the in-depth documentation on
   - you can try it and report any inconsistent behavior, which will help improve GeForce Now support
 <br>
 
+- can I be banned for using this / is this tool safe to use?
+
+  - for what it's worth, I will always try to adhere to GGG's guidelines when I design/implement a feature because guideline-violation also applies to tool-creation, not only usage:
+
+  > - Reading the game's log files is okay as long as the user is aware of what you are doing with that data.
+  > - Automation of key-strokes (or other inputs) that affect the game in any way must follow our macro rules:
+  >   - Macros must be invoked manually by the user (automated invocations such as but not limited to: timers, reacting to file changes, or from reading the screen are not allowed).
+  >   - Each macro invocation must have one set function (it cannot cycle between actions).
+  >   - The resulting function must only perform one action that interacts with the game (sending a single chat message or command counts as one action).
+
+  - this tool will always be released in source-code form, and I will never try to do shady things with it or hide nefarious practices within its code
+<br>
+
 ***
 ## How to provide feedback/ideas and report bugs
 - every major release (e.g. v1.23) will have its own feedback-thread in the [discussions section](https://github.com/Lailloken/Lailloken-UI/discussions) with a list of highlighted additions and changes. These threads are for immediate feedback on these additions and changes in particular.
