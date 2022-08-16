@@ -1,21 +1,21 @@
 ## Alarm-timer Overlay
 - Interface  
-![image](https://user-images.githubusercontent.com/61888437/165960269-4a94ffa5-e893-45bd-a5dc-290b1f4f8bf1.png) ![image](https://user-images.githubusercontent.com/61888437/165960365-8b22b50d-2128-49c1-8bc2-20e52e1c8f5a.png)  
+![image](https://user-images.githubusercontent.com/61888437/165960269-4a94ffa5-e893-45bd-a5dc-290b1f4f8bf1.png) ![image](https://user-images.githubusercontent.com/61888437/182358345-65b3503e-893f-48f8-82fc-7f4a535d2734.png) 
 
 - Setup
   - enable alarm-timer in the settings menu
 
-  - click the clock icon in the LLK UI panel
-  - put the window into a position where you want the timer-overlay to be (the top-left corner is the anchor)
+  - click the ![image](https://user-images.githubusercontent.com/61888437/184832912-ab70c504-34f0-4ef8-8350-e483ba43e89f.png) button
   - set the timer to X minutes (max. 60) and press ENTER
 
 - Hide/Reset the timer
-  - once the timer is set, clicking on the clock icon will toggle between hidden and visible
+  - once the timer is set, clicking the button will toggle between hidden and visible
 
   - once the timer runs out, clicking on the clock icon will terminate it
   - right-clicking the clock icon will always terminate the current timer, regardless of its status
 
 - Timer & Overlay Behavior
+  - the timer can be re-positioned by dragging the small square in one of the corners
   - once the timer runs out, the overlay will unhide if hidden, start flashing, and start counting up to show how much time has passed since running out
 
   - the script will not auto-exit when the PoE-client closes while a timer is running, i.e. a running timer will override the 'kill script after X minutes' setting in the settings menu
