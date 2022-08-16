@@ -28,7 +28,7 @@
 ## Gwennen Regex
 - requires 'Gwennen' image-check to be set up
 
-- hover the cursor over Gwennen's search-field and press the omni-key (default: middle mouse) to paste a saved regex-string
+- press the omni-key (default: middle mouse) while Gwennen's gamble window is open to paste a saved regex-string
 
 - with Gwennen's gamble window open, long-press the omni-key to open a window to generate a new string and save it for later use
 
