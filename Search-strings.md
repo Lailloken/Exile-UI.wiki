@@ -14,6 +14,8 @@ The Search-strings feature has its own section in the settings menu which contai
 
 - activated by pressing the omni-key (default: middle mouse-button) while a supported window is open
 
+  - if only one search-string is set up for a specific window, the context-menu will not show and the search-string is immediately activated instead
+
 - simple search-strings: these shortcuts in the context-menus will simply paste a saved string into the search-field
 
 - advanced search-strings: the pasted strings can be altered by scrolling the mouse-wheel
