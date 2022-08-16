@@ -12,7 +12,7 @@
   - once the timer is set, clicking the button will toggle between hidden and visible
 
   - once the timer runs out, clicking on the clock icon will terminate it
-  - right-clicking the clock icon will always terminate the current timer, regardless of its status
+  - right-clicking the button or the small square will always terminate the current timer, regardless of its status
 
 - Timer & Overlay Behavior
   - the timer can be re-positioned by dragging the small square in one of the corners
