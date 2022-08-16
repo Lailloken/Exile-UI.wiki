@@ -12,7 +12,7 @@ The Search-strings feature has its own section in the settings menu which contai
 - create a context-menu for various search-fields in the game (e.g. vendor window, stash) with access to frequently-used search-strings  
 ![image](https://user-images.githubusercontent.com/61888437/174285414-3578c1ea-0fc9-4fd8-b836-077074d8b95e.png)  
 
-- activated by omni-clicking (default: middle mouse-button) a supported search-field
+- activated by pressing the omni-key (default: middle mouse-button) while a supported window is open
 
 - simple search-strings: these shortcuts in the context-menus will simply paste a saved string into the search-field
 
