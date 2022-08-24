@@ -1,4 +1,6 @@
 ## General Info
+- shout-outs to u/surle on Reddit for suggesting the name and winning the popular vote
+
 - categories: QoL, planning, proof-of-concept
 
 - description: planner/previewer for the Lake of Kalandra league mechanic
