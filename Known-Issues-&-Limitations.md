@@ -4,6 +4,12 @@
 - if issues like these occur on your system, you will have to disable or close your mouse software to continue using this tool
 <br>
 
+## AutoHotkey error messages on launch
+- make sure you have extracted the downloaded zip-file correctly
+
+- if you still get an error message, it's possible your AutoHotkey installation is out of date
+<br>
+
 ## Custom PoE keybinds (ALT & C)
 - if 'highlight items and objects' is not bound to ALT, the omni-key cannot read advanced mod descriptions from items, which affects many item-related features
 
