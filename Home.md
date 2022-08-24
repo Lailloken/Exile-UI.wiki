@@ -3,33 +3,41 @@
 This wiki is meant to serve as a collection of all the in-depth documentation on Lailloken UI and its features. It includes feature explanations, usage guides, troubleshooting steps, and much more. Please use these resources before submitting questions in the [discussions section](https://github.com/Lailloken/Lailloken-UI/discussions) and/or bug reports via the [issues section](https://github.com/Lailloken/Lailloken-UI/issues).  
 <br>
 
-## How to use Lailloken UI
-- by default, a small panel used to access the settings menu will be displayed in the top-left corner of the client-window ![image](https://user-images.githubusercontent.com/61888437/180425782-3e7354df-68b0-431a-a044-9d59084065c6.png)  
+# How to use Lailloken UI
+- by default, this panel ![image](https://user-images.githubusercontent.com/61888437/180425782-3e7354df-68b0-431a-a044-9d59084065c6.png) will be displayed in the top-left corner of the client-window   
 
-  - this panel can be re-positioned by dragging it with the cursor
+  - click it (or type .llk into chat) to open the settings menu, drag it with the cursor to reposition it
+
+  - right-click it (or type r.llk into chat) to restart the script
+
+  - if desired, this panel can also be hidden
 <br>
 
-- the settings menu can be accessed by either clicking the 'LLK-UI' label or by typing .LLK or .llk into the in-game chat  
 ![image](https://user-images.githubusercontent.com/61888437/171625318-951a9bab-29ba-450a-a8ed-13c9df3274c8.png)  
 - use this menu to enable and configure individual features
-
-- you can right-click the LLK-UI panel or type r.llk into chat to restart the script  
 <br>
 
-***
-## Setting up Lailloken UI
+# Setting up Lailloken UI
 - features are accessed in different ways depending on the type of feature: refer to the corresponding wiki-entry to see how to access and use a certain feature
 
-- in order to adapt to what's happening on screen, most features make use of screen-checks which have to be configured/calibrated first  
+- most features are accessed via the 'omni-key' (default: middle mouse-button), a context-sensitive hotkey
+- the omni-key adapts to what is happening on screen, which requires a short setup in the screen-checks section for most features  
 ![image](https://user-images.githubusercontent.com/61888437/171606326-1b35c0b3-b537-46c3-b764-ee36d0c95d9c.png)  
   - the screen-checks label will be highlighted in red if setup by the user is required
 
-  - note: calibrating the 'gamescreen' pixel-check is more or less mandatory by now
+  - note: calibrating the 'gamescreen' pixel-check is mandatory
   - screen-checks have their own [wiki-entry](https://github.com/Lailloken/Lailloken-UI/wiki/Screen-checks) with detailed instructions and explanations  
 <br>
 
-***
-## FAQ
+# How to provide feedback/ideas and report bugs
+- every major release (e.g. v1.23) will have its own feedback-thread in the [discussions section](https://github.com/Lailloken/Lailloken-UI/discussions) with a list of highlighted additions and changes. These threads are for immediate feedback on these additions and changes in particular.
+
+- if you have feedback/ideas for features not highlighted in the latest feedback-thread, you can open a new discussion in the [ideas & feedback category](https://github.com/Lailloken/Lailloken-UI/discussions/categories/ideas-feedback)
+
+- if you have issues/bugs that are not described in [known issues](https://github.com/Lailloken/Lailloken-UI/wiki/Known-Issues-&-Limitations), you can post them in the [issues section](https://github.com/Lailloken/Lailloken-UI/issues)
+<br>
+
+# FAQ
 - I'm running a custom resolution, and the tool says it's not supported. How can I fix this?
 
   - this tool can also apply custom resolutions to the game-client, only that these are limited to specific **supported** vertical resolutions
@@ -74,12 +82,3 @@ This wiki is meant to serve as a collection of all the in-depth documentation on
   >   - The resulting function must only perform one action that interacts with the game (sending a single chat message or command counts as one action).
 
   - this tool will always be released in source-code form, and I will never try to do shady things with it or hide nefarious practices within its code
-<br>
-
-***
-## How to provide feedback/ideas and report bugs
-- every major release (e.g. v1.23) will have its own feedback-thread in the [discussions section](https://github.com/Lailloken/Lailloken-UI/discussions) with a list of highlighted additions and changes. These threads are for immediate feedback on these additions and changes in particular.
-
-- if you have feedback/ideas for features not highlighted in the latest feedback-thread, you can open a new discussion in the [ideas & feedback category](https://github.com/Lailloken/Lailloken-UI/discussions/categories/ideas-feedback)
-
-- if you have issues/bugs that are not described in [known issues](https://github.com/Lailloken/Lailloken-UI/wiki/Known-Issues-&-Limitations), you can post them in the [issues section](https://github.com/Lailloken/Lailloken-UI/issues)
