@@ -15,7 +15,7 @@
 <br>
 
 ## Requirements
-none
+- none
 <br>
 
 ## Initial Setup
@@ -31,7 +31,10 @@ none
 
   - click calibrate recognition to start screen-capping
 
-  - the Windows snipping tool will open with which to screen-cap the larger part of a water tile
+  - the Windows snipping tool will open with which to screen-cap the larger part of a water tile (50~80%)
+
+    ![image](https://user-images.githubusercontent.com/61888437/187268283-23fc1abb-2ef0-42c3-b96e-5efcdc896ff7.png)
+
 
     - ***IMPORTANT***: there's currently no way to calibrate on Windows systems older than 10 (or at least versions that don't have that specific snipping tool), and I don't know how many users are affected (Steam survey suggests a 3% user-base). If you are affected, let me know and I'll implement an alternative.
 
