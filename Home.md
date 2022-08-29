@@ -21,6 +21,9 @@ This wiki is meant to serve as a collection of all the in-depth documentation on
 - features are accessed in different ways depending on the type of feature: refer to the corresponding wiki-entry to see how to access and use a certain feature
 
 - most features are accessed via the 'omni-key' (default: middle mouse-button), a context-sensitive hotkey
+
+  - NOTE: if you have rebound item-highlighting (showing hidden loot on the ground, default: Alt) or bound something other than the character screen to the C-key in game, you'll have to go through additional setup in the omni-key section of the settings menu
+
 - the omni-key adapts to what is happening on screen, which requires a short setup in the screen-checks section for most features  
 ![image](https://user-images.githubusercontent.com/61888437/171606326-1b35c0b3-b537-46c3-b764-ee36d0c95d9c.png)  
   - the screen-checks label will be highlighted in red if setup by the user is required
