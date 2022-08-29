@@ -85,7 +85,7 @@ Upon opening the betrayal-info section in the settings menu, the rewards panel w
 ## Image recognition: setup
 - in order to use image recognition, you have to screen-cap an image for each individual syndicate member and one for each division (there is an example video at the end of this section)
 
-- press ALT + omni-key **while hovering over a syndicate member** to initiate screen-capping
+- press Ctrl + Alt + omni-key **while hovering over a syndicate member** to initiate screen-capping
 
 - the Windows snipping tool will open with which you have to screen-cap a specific part of the member's 'display card'  
 ![image](https://user-images.githubusercontent.com/61888437/170977692-8d649452-4934-4445-ab1a-c53bf10d3b93.png) ![image](https://user-images.githubusercontent.com/61888437/170977542-56fdaf0e-57a7-4d79-bfff-be43cfb0430f.png)  
