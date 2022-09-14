@@ -2,6 +2,7 @@
 - context-sensitive hotkey used to access the majority of features in LLK-UI
 
 - uses screen-reading and item-info copying to assess the context of the keypress
+- it will not block the in-game action of the hotkey
 <br>
 
 ## Context-assessment
