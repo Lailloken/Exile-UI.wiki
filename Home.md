@@ -6,7 +6,7 @@ This wiki is meant to serve as a collection of all the in-depth documentation on
 # How to use Lailloken UI
 - by default, this panel ![image](https://user-images.githubusercontent.com/61888437/180425782-3e7354df-68b0-431a-a044-9d59084065c6.png) will be displayed in the top-left corner of the client-window   
 
-  - click it (or type .llk into chat) to open the settings menu, drag it with the cursor to reposition it
+  - drag it across the screen to reposition it, click it (or type .llk into chat) to open the settings menu
 
   - right-click it (or type r.llk into chat) to restart the script
 
