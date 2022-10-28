@@ -1,5 +1,3 @@
-WORK IN PROGRESS
-
 ## General Info
 - based on suggestions/requests by antoniocmf in [#50](https://github.com/Lailloken/Lailloken-UI/discussions/50), and GrimDawn-max in [#105](https://github.com/Lailloken/Lailloken-UI/discussions/105)
 
