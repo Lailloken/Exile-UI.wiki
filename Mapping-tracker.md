@@ -3,7 +3,7 @@
 
 - categories: statistics, planning
 
-- description: tracker feature to collect and log mapping data
+- description: tracker feature to log, view, and export mapping-related data
 
 - UI elements: tracker button ![image](https://user-images.githubusercontent.com/61888437/198682587-038907a8-2292-4fdf-8731-21cc00e211a8.png), tracker panel ![image](https://user-images.githubusercontent.com/61888437/198683793-f9a550b6-8bef-4d62-9163-916eddc479d1.png)
 
@@ -26,7 +26,7 @@
 
   - button and font sizes are adjustable
 
-  - the panel should be positioned in the corner between inventory and exp-bar, but there are pixel-offsets in the settings to correct it for certain resolutions  
+  - the panel should be positioned in the corner between inventory and exp-bar, but there are pixel-offsets in the settings to correct it for certain resolutions and/or aspect ratios  
     ![image](https://user-images.githubusercontent.com/61888437/198684532-ff9938fc-48c2-41b8-b39b-e6d7c54af74f.png)  
 
 <br>
@@ -50,15 +50,15 @@
 
 - the logged data will also be saved automatically when the script closes, e.g. when you close the client at the end of a session
 
-- logged data can also be saved manually by long-clicking the name on the panel (a green progress-bar will fill underneath while holding)
+- the instance can be marked as complete (and logged data saved) manually by long-clicking the name on the panel (a green progress-bar will fill underneath while holding)
 
-  - this should be used when finishing a map, knowing you won't do another one but something else after that (since only map-changes and closing the script trigger the auto-save)
+  - this should be used after finishing a map, knowing you will do something other than mapping afterwards (since only map-changes and closing the script trigger the auto-save)
 
 - you can temporarily disable the tracker by right-clicking the tracker-button (the button will turn gray, and the panel will hide)
 
   - use this if you want to run something in-between without tracking, or when you need to enter someone else's map device and cannot finish your current map
 
-  - NOTE: always use this in the same location, e.g. disable it in your hideout, do whatever has to be done, return to your hideout and enable it again there; disabling it in one location, then enabling it in another will desync the timer and lead to bad data
+  - NOTE: always use this in the same location, e.g. disable it in your hideout, do whatever has to be done, return to your hideout and enable it again there; toggling it in one location, then again in another will desync the timer slightly and lead to bad data
 <br>
 
 ## Loot tracking
