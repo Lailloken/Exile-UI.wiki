@@ -52,9 +52,9 @@ WORK IN PROGRESS
 
 - the logged data will also be saved automatically when the script closes, e.g. when you close the client at the end of a session
 
-- logged data can also be saved manually by long-clicking the name on the panel (a green progress-bar will fill underneath while holding, to prevent misclicks)
+- logged data can also be saved manually by long-clicking the name on the panel (a green progress-bar will fill underneath while holding)
 
-  - this should be used when finishing a map, knowing you won't do another one after that (since only map-changes and closing the script trigger the auto-save)
+  - this should be used when finishing a map, knowing you won't do another one but something else after that (since only map-changes and closing the script trigger the auto-save)
 
 - you can temporarily disable the tracker by right-clicking the tracker-button (the button will turn gray, and the panel will hide)
 
@@ -81,3 +81,34 @@ WORK IN PROGRESS
 
 - pressing ESC will restore the panel to the smaller size (the list will only be hidden, not deleted), adding more items will show the list again
 <br>
+
+## Accessing Logged Data
+- clicking the tracker button will open an interface to view logged data (pressing ESC will close it)  
+  ![image](https://user-images.githubusercontent.com/61888437/198700976-9fb5f4c7-a0c2-4796-bfed-60c0f6ac252e.png)
+
+- the drop-down menu lists all dates with available logged data, and selecting a date will display all runs from that day underneath
+
+- long-clicking the 'del'-button will delete the selected day (a red progress-bar will fill while holding)
+
+- you can export logged data into csv-files: click 'day' to export the selected day, and 'all' to export the complete data
+
+  - the csv-files will be stored in the main Lailloken UI folder, either as 'mapping tracker year-month-day.csv' or 'mapping tracker.csv'
+
+  - NOTE: if files are already present, they will be overwritten without warning, so move the files somewhere else if you want to keep old data
+
+- the entries on the list show when you first entered the instance, its tier, the run-time, portals used, deaths, and name
+
+- color highlighting indicates that an entry has additional information (e.g. loot, game content, etc.) which can be displayed by long-clicking the entry  
+  ![image](https://user-images.githubusercontent.com/61888437/198703268-3bda4949-828f-4ce6-959c-7885c50bf46f.png)
+
+- holding right-click will delete an entry (a red progress-bar will fill while holding)
+<br>
+
+## Remarks
+- as stated, this is based on requests/suggestions; the general map-tracker suggestion came in quite a while ago, but I hesitated because I didn't have enough ideas to make it a worthwhile feature
+
+- having implemented a few features that use the client.txt-log as well as getting the loot-tracker request justified implementing this kind of tracker
+
+- I'm aware that there are established tools that do similar things, but the people who submitted the requests either couldn't use them anymore or found them lacking for their personal use-case; these tools also only use the client.txt and are therefore limited
+
+- for the time being, it tracks a limited set of extra game-content (abyss, lab trials, vaal areas), but I could implement ways of tracking every kind of content in the future if there's demand for that
