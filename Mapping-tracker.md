@@ -28,7 +28,7 @@ WORK IN PROGRESS
 
   - button and font sizes are adjustable
 
-  - the panel should be positioned in the corner between inventory and exp-bar, and there are pixel-offsets in the settings to correct it for certain resolutions  
+  - the panel should be positioned in the corner between inventory and exp-bar, but there are pixel-offsets in the settings to correct it for certain resolutions  
     ![image](https://user-images.githubusercontent.com/61888437/198684532-ff9938fc-48c2-41b8-b39b-e6d7c54af74f.png)  
 
 <br>
