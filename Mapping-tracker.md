@@ -96,7 +96,7 @@
 
 - the entries on the list show when you first entered the instance, its tier, the run-time, portals used, deaths, and name
 
-- color highlighting indicates that an entry has additional information (e.g. loot, game content, etc.) which can be displayed by long-clicking the entry  
+- color highlighting indicates that an entry has additional information (e.g. loot, game content, etc.) which can be displayed in a tooltip by long-clicking the entry  
   ![image](https://user-images.githubusercontent.com/61888437/198703268-3bda4949-828f-4ce6-959c-7885c50bf46f.png)
 
 - holding right-click will delete an entry (a red progress-bar will fill while holding)
