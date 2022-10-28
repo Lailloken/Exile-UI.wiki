@@ -55,8 +55,29 @@ WORK IN PROGRESS
 - logged data can also be saved manually by long-clicking the name on the panel (a green progress-bar will fill underneath while holding, to prevent misclicks)
 
   - this should be used when finishing a map, knowing you won't do another one after that (since only map-changes and closing the script trigger the auto-save)
+
+- you can temporarily disable the tracker by right-clicking the tracker-button (the button will turn gray, and the panel will hide)
+
+  - use this if you want to run something in-between without tracking, or when you need to enter someone else's map device and cannot finish your current map
+
+  - NOTE: always use this in the same location, e.g. disable it in your hideout, do whatever has to be done, return to your hideout and enable it again there; disabling it in one location, then enabling it in another will desync the timer and lead to bad data
 <br>
 
 ## Loot tracking
-- if loot tracking is enabled, ctrl-clicked items will be listed in the tracker panel when stashing items
+- if loot tracking is enabled, ctrl-clicked items will be listed in the tracker panel when stashing items  
   ![image](https://user-images.githubusercontent.com/61888437/198690318-48e9bdc2-05b1-4b5c-9d22-86516d02a953.png)
+
+- ctrl-clicking will track loot if these criteria are met:
+
+  - the panel is active, i.e. not showing 'not tracking 00:00'
+
+  - the stash is on screen and the plaque at the top is clearly visible (the image-check has to be set up and positive)
+
+  - the clicked item is on the right side of the screen, i.e. it is transferred from inventory to stash and not the other way around
+
+- this list can be used to double-check whether data logging is working correctly
+
+  - clicking items will remove them from the list (in case something was added accidentally)
+
+- pressing ESC will restore the panel to the smaller size (the list will only be hidden, not deleted), adding more items will show the list again
+<br>
