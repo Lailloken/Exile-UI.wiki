@@ -47,4 +47,4 @@
 ***
 ## Improved Beastcrafting Search
 - requires 'bestiary' image-check to be set up
-- omni-clicking the search-field in the beastcrafting window will show a context menu with shortcuts for clearer flask-mod searching
+- pressing the omni-key while the beastcrafting window is open will show a context menu with shortcuts for clearer flask-mod searching
