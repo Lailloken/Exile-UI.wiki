@@ -1,6 +1,6 @@
 ## Alarm-timer Overlay
 - Interface  
-![image](https://user-images.githubusercontent.com/61888437/165960269-4a94ffa5-e893-45bd-a5dc-290b1f4f8bf1.png) ![image](https://user-images.githubusercontent.com/61888437/182358345-65b3503e-893f-48f8-82fc-7f4a535d2734.png) 
+![image](https://user-images.githubusercontent.com/61888437/199679744-aef1e631-8ffa-4c74-a48a-64bae9b2fdca.png) ![image](https://user-images.githubusercontent.com/61888437/182358345-65b3503e-893f-48f8-82fc-7f4a535d2734.png) 
 
 - Setup
   - enable alarm-timer in the settings menu
@@ -20,6 +20,7 @@
 
   - the script will not auto-exit when the PoE-client closes while a timer is running, i.e. a running timer will override the 'kill script after X minutes' setting in the settings menu
   - if the timer runs out while the PoE-client is in the background or not running, the overlay will unhide and turn into a regular window that can be closed normally in order to stop the alarm
+  - loop & beep: if checked, the timer will loop indefinitely and there will be a short beep whenever the countdown hits 00:00
 
 - Remarks
   - I included this as a quick alternative to setting a timer on the phone because I often lose track of time while playing PoE
