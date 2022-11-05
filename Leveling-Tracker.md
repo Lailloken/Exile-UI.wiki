@@ -19,8 +19,6 @@
 <br>
 
 ## Requirements
-- the game-client has to be set to English (found this oversight on Nov 5, I will implement a workaround shortly)
-
 - gem search-strings: vendor image-check has to be set up in the screen-checks menu
 <br>
 
