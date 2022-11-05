@@ -14,6 +14,8 @@
 <br>
 
 ## Requirements
+- the game-client has to be set to English (found this oversight on Nov 5, I will implement a workaround shortly)
+
 - optional loot tracking: 'stash' image-check has to be set up
 <br>
 
