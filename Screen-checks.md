@@ -14,7 +14,7 @@
 <br>
 
 ## User Interface
-![image](https://user-images.githubusercontent.com/61888437/171606326-1b35c0b3-b537-46c3-b764-ee36d0c95d9c.png)  
+![image](https://user-images.githubusercontent.com/61888437/200808806-fc9c8315-4506-4a4c-af83-d3747e688f73.png)  
 
 The screen-check configurator has its own section in the settings menu and contains the following settings/information:
 - help buttons (?) with information on how screen-checks work why they sometimes need to be recalibrated
@@ -22,8 +22,8 @@ The screen-check configurator has its own section in the settings menu and conta
 - lists of implemented pixel-checks and image-checks:
   - long-clicking an underlined name will show information and calibration-instructions
 
-  - left-clicking the 'test | calibrate' button will test a screen-check; this is for checking whether saved screen-data is still up to date
-  - right-clicking the button will (re)calibrate the specific screen-check
+  - clicking the 'test' button will test a screen-check; this is for checking whether saved screen-data is still up to date
+  - clicking the 'calibrate' button will (re)calibrate the specific screen-check
 
 - button to open the image folder
 
@@ -42,13 +42,13 @@ The screen-check configurator has its own section in the settings menu and conta
 
   - this might also improve general screen-check and omni-key performance
 
-- each screen-check has a 'test | calibrate' button, and information/instructions (accessed by long-clicking the check's name)
+- each screen-check has a 'test' and 'calibrate' button, and information/instructions (accessed by long-clicking the check's name)
   - follow the instructions closely
 
-  - then right-click the 'test | calibrate' button to (re)calibrate the check
-  - when calibrating pixel-checks, right-clicking the button and making sure the required UI element is on screen is all that's needed (the script will do the rest)
+  - then click the 'calibrate' button to (re)calibrate the check
+  - when calibrating pixel-checks, clicking the button and making sure the required UI element is on screen is all that's needed (the script will do the rest)
   - when calibrating image-checks, the Windows snipping tool will open, and you need to screen-cap the required screen-area mentioned in the instructions
-  - left-click the 'test | calibrate' button afterwards to see if the screen-capped image is valid
+  - click the 'test' button afterwards to see if the screen-capped image is valid
   - it is important to follow the instructions closely and achieve repeatable positive tests
   - [example video](https://www.youtube.com/watch?v=mFR4RP26Epk) of calibrating an image-check
 
