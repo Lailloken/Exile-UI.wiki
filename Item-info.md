@@ -9,7 +9,7 @@
 <br>
 
 ## Customization options
-![image](https://user-images.githubusercontent.com/61888437/194866007-2d399495-4670-4084-b498-a3b98e62f5c7.png)  
+![image](https://user-images.githubusercontent.com/61888437/200863340-4e0b1b6c-dc43-4d6a-a7fa-75cbec4c08a7.png)  
 <br>
 
 - this feature has a section in the settings menu with font-size and color settings, as well as a link to a website with RGB tools
@@ -27,6 +27,28 @@
   - left-clicking will highlight a mod teal
 
   - right-clicking will highlight it red
+<br>
+
+## Wisdom-scroll trigger
+- the settings menu has an option to automatically trigger the tooltip when identifying items
+
+- how to use:
+
+  - hold shift, right-click a stack of wisdom scrolls, left-click an item to identify it and to trigger the tooltip
+
+  - right-clicking (after the initial wisdom-scroll right-click) will place a red marker underneath the cursor, highlighting the identified item as 'vendor-junk'
+
+  - the tooltip will automatically hide after releasing the shift-key
+
+  - pressing ESC will hide the red markers
+
+- the primary use-case is vendoring stuff after a map, or mass-identifying multiple items while mapping (e.g. piles of fractured items)
+
+  - without this feature: identify all items in your inventory, then check each one with the tooltip individually and vendor/discard them if they're bad
+
+  - with this feature: identifying will show the tooltip, right-click to mark bad items, mass-vendor/discard all marked items
+
+  - only saves a few clicks in certain situations, but the flow should be a lot more efficient
 <br>
 
 ## Tooltip structure
