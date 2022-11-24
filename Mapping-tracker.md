@@ -14,7 +14,7 @@
 <br>
 
 ## Requirements
-- the game-client has to be set to English (found this oversight on Nov 5, I will implement a workaround shortly)
+- the game-client has to be set to English (if there's enough demand, I may implement support for other languages)
 
 - optional loot tracking: 'stash' image-check has to be set up
 <br>
@@ -80,6 +80,19 @@
   - clicking items will remove them from the list (in case something was added accidentally)
 
 - pressing ESC will restore the panel to the smaller size (the list will only be hidden, not deleted), adding more items will show the list again
+<br>
+
+## Kill tracking
+- NOTE: this feature cannot be automated since it would violate GGG's terms of service (TOS), so it is as streamlined as possible right now
+
+- when enabled, the map-tracker panel (the one with the map name and timer) will flash green after entering a new map
+- clicking the timer will trigger the /kill command in game and use the returned value as the starting value; a tooltip will say "kill-tracker activated" and the panel will stop flashing
+
+- if the current map is completed and you want to start a new one, you'll have to click the timer again to refresh the kill-count; a tooltip will pop up and display a confirmation message
+
+  - whenever you leave the map device, the panel will turn green as a reminder that the kill-count needs to be refreshed
+
+- entering a new map will save the logged data as usual, and the panel will start flashing again
 <br>
 
 ## Accessing Logged Data
