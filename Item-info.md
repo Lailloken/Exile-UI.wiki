@@ -9,12 +9,16 @@
 <br>
 
 ## Customization options
-![image](https://user-images.githubusercontent.com/61888437/200863340-4e0b1b6c-dc43-4d6a-a7fa-75cbec4c08a7.png)  
+![image](https://user-images.githubusercontent.com/61888437/205444759-27e7cca3-4e34-40be-82e1-00aef4af755a.png)  
 <br>
 
-- this feature has a section in the settings menu with font-size and color settings, as well as a link to a website with RGB tools
+- this feature has a section in the settings menu with several UI and customization options
+  - to change colors for tiers or ilvl, copy an RGB hex-code into clipboard and click the field you want to apply that color to
 
-- if the tooltip is already open, font settings will automatically apply, but color settings only after clicking the 'save' button
+  - to reset a color to the default one, right-click the field
+  - there are two buttons to reset the lists of (un)desired mods: to prevent misclicking, you have to long-click them for around one second (a red bar will fill next to the buttons)
+
+- if the tooltip is already open, font settings will automatically apply, but color settings only after clicking the 'apply' button
 <br>
 
 ## General usage
@@ -22,41 +26,69 @@
 
 - pressing ESC will close the tooltip
 - if the tooltip is already open, a normal press of the omni-key is enough to open the tooltip for the next item (to make it easier to cycle between multiple items)
-- you can highlight the listed modifiers in the tooltip by clicking them
-
-  - left-clicking will highlight a mod teal
-
-  - right-clicking will highlight it red
+- you can highlight the listed modifiers in the tooltip by clicking the small rectangles right next to them
+  - left-clicking will highlight a mod with the T1 color, right-clicking will highlight it with the T6 color
 <br>
 
 ## Tooltip structure
-![image](https://user-images.githubusercontent.com/61888437/203802123-97df518b-7ea6-4dc9-8e4f-80378f7eb7ba.png)
+![image](https://user-images.githubusercontent.com/61888437/205446395-ff5eef6f-711f-4524-8584-bfbd1ed133e7.png)  
+(the tooltip is laid out in a way that moves the most relevant information to the right side)
+
+- thicker horizontal lines (yellow in the image) are used to divide implicits, prefixes, and suffixes in order to make the item's structure more apparent at a glance
+  - these lines also represent certain item characteristics by means of color-coding: white (default), red (corrupted), yellow (25%+ quality), teal (mirrored)
+
+- the right-most column (red box) shows colored cells that visualize the item's affix-tiers: high (green) -> low (red)
+  - if you see a lot of green, the item's affixes are generally high-tier
+
+  - cells with a dash indicate special/untiered mods and will have an icon next to them (e.g. veiled, delve, incursion, etc.)
+
+- the slim column to the left contains cells that indicate your preference towards the mod in question
+  - click a cell to apply the T1 color and to mark the associated mod as preferred/desired
+
+  - right-click a cell to apply the T6 color and to mark the associated mod as undesired
+  - if you see a lot of green, the item's affixes are generally preferred/desired
+
+- the top row (green box) is optional and shows general information about the item-base, i.e. ilvl and attack/defense stats
+  - again, the most important information is placed towards the right
+
+  - the ilvl-cell will be highlighted if the item meets the highest required ilvl for its class
+  - individual base-stat cells will be highlighted if the item is the best-in-class for a given stat
+  - the percentage-values indicate how close a defense/attack stat is to the best-in-class item of that stat
 <br>
 
-- the tooltip is divided into three parts which should be checked in the following order:
+## Colors
+- the colors that the tooltip uses can be customized by means of RGB hex-codes
+
+- desired highlighting and base-stat highlighting use the T1 color
+- undesired highlighting uses the T6 color
+- eldritch implicits are highlighted with the T4 to T1 colors for the regular implicits (the one from the embers/ichors), and a special pattern for the two upgraded ranks (imitating NeverSink's exalt pattern)
 <br>
 
-1. the right-most column shows colored cells that visualize the item's affix-tiers: high (green) -> low (red)
-    - if you see a lot of green, the affixes are at least high-tier (doesn't mean they're good affixes, though)
+## Implicits and cluster/blight enchants
+- implicits and cluster-enchants generally behave like normal modifiers, i.e. they can be marked as (un)desired
 
-    - cells with a zero indicate special/untiered mods (e.g. veiled, delve, incursion, etc.)
+  ![image](https://user-images.githubusercontent.com/61888437/205360569-0cc18816-db48-4857-9fde-7739da57ef69.png)
+
+  ![image](https://user-images.githubusercontent.com/61888437/205360615-f1e06359-b420-436b-b04c-71c9d3bf44f3.png)
+
+  ![image](https://user-images.githubusercontent.com/61888437/205360686-7ca21939-bd9b-4676-8fe7-6eba4bc330ae.png)
+
+- the highlighting is more pronounced because these mods affect the item more significantly
+
+- these mods also have their own list of (un)desired modifiers, which means they will not be affected when explicit modifiers with the same text are highlighted
+
+  ![image](https://user-images.githubusercontent.com/61888437/205371752-67587380-72c5-4183-9924-c78f8c40dc0b.png)
+
+  ![image](https://user-images.githubusercontent.com/61888437/205371803-ab978851-4d9c-4dab-809e-cfee8392c810.png)
+
+- the wording on conditional eldritch implicits mods (unique and pinnacle presence) and others is slimmed down for space reasons
+
+  ![image](https://user-images.githubusercontent.com/61888437/205372560-184906a9-c34d-45d4-8289-4d925a449c8f.png)
+
+- the tier of eldritch implicits is represented by a simple number rather than lesser, greater, etc., which simplifies things a bit (also when using eldritch currency)
 <br>
 
-2. on the left, there is a list of the item's mods
-    - if you see a lot of teal highlighting, the item has many desired affixes
-
-    - if you see a lot of red highlighting, the item has many undesired affixes
-    - the bars in the background visualize how well the item's affixes are rolled (empty bar = bottom roll, full bar = perfect roll)
-<br>
-
-3. the top shows general information about the item as a whole, i.e. item level, affix configuration, and DPS
-    - cluster-jewel enchants and vaal implicits are also displayed here and can be highlighted by left- or right-clicking
-    - if the item-level bar is green, even a bad item may be worth keeping (as a crafting base)
-
-    - if an affix-bar is green, the item has at least one empty slot of that type
-<br>
-
-## Exception: base jewels
+## Exception: base jewels and cluster jewels
 - since mods on base jewels are not tiered, a different means of differentiation is required (otherwise every mod is highlighted as T1)
 
 - the tooltip therefore displays a mod's weight which ranges from 100 to 500
@@ -67,7 +99,14 @@
 
 - the cells in the tooltip are highlighted using gradients of a non-evaluating color, as opposed to using colors that inherently have associations with good (green) or bad (red)
 
-  ![image](https://user-images.githubusercontent.com/61888437/203598965-7de150c9-3349-479a-b3d7-ea113798dfc7.png)
+  ![image](https://user-images.githubusercontent.com/61888437/205448369-76fa340f-5bd2-4741-ab2c-3ed9861d5476.png)
+
+- if a mod is marked as preferred/desired, the weight-cell will be highlighted as well (i.e. the usual color will be overridden)
+
+- cluster jewels have an extra cell in the top-right that displays the jewel's passives-count (it is highlighted if that value is in the optimal, most cost-effective range)
+
+  ![image](https://user-images.githubusercontent.com/61888437/205380460-f900e2a5-a07b-49d0-bbbd-fdbc1d18005b.png)
+
 <br>
 
 ## Wisdom-scroll trigger
@@ -90,6 +129,38 @@
   - with this feature: identifying will show the tooltip, right-click to mark bad items, mass-vendor/discard all marked items
 
   - only saves a few clicks in certain situations, but the flow should be a lot more efficient
+<br>
+
+## Optional: base-stats information
+- enabling this option will display additional information on a given item's ilvl and base attack/defense stats in the top row of the tooltip
+
+  ![image](https://user-images.githubusercontent.com/61888437/205447174-3f41470e-efad-4e39-868a-f608ebfacd5a.png)
+
+  - this shows the stats of a general's brigandine (STR/DEX body armor)
+
+  - its combined armor and evasion reaches 90% of the value on the best STR/DEX body armor, while the individual stats reach 50% of the best STR and 45% of the best DEX body armor, respectively
+
+  ![image](https://user-images.githubusercontent.com/61888437/205447425-fb17ab63-5207-46d7-a089-c5d6ffd50d96.png)
+
+  - this shows the stats of dragonscale gauntlets (STR/DEX gloves)
+
+  - its combined armor and evasion is highlighted because it's the base with the highest value among STR/DEX gloves
+  - its ilvl value is also highlighted because it meets the highest requirement of any glove mod
+
+- this information is mostly for farming/finding crafting-bases, but there are additional situations in which it might come in handy:
+  - if you find a base that would normally be filtered out but wasn't this time because of a certain characteristic (six-linked, fractured, synth implicit, etc), you can check if it's worth investing currency into
+
+  - if you want to use a good off-stat item that you just found, this info can help you gauge how much defense you'll lose doing so
+
+- with uniques, this row will show the quality of the item's base defense-stats (the one that is re-rolled with sacred orbs)
+
+  ![image](https://user-images.githubusercontent.com/61888437/205448034-ab7be7f5-6d4c-483e-8d67-ede65733ba2a.png)
+<br>
+
+## Global rules & overrides
+- the settings menu has a set of various rules/overrides that can be toggled individually
+
+- the names indicate which mods will be affected, the colors which kind of highlighting will be applied
 <br>
 
 ## Advanced mode: ilvl requirements
