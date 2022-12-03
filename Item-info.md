@@ -168,7 +168,7 @@
 
 - this option probably caters more to advanced users rather than the average user because it makes the tooltip display more information at once, which may be confusing or overwhelming
 
-  ![image](https://user-images.githubusercontent.com/61888437/203600548-67bdfe42-ca74-45c9-b0c0-a883a5fee008.png)
+  ![image](https://user-images.githubusercontent.com/61888437/205450316-d45a43c3-bb1b-44b2-b3e5-b3076780b5df.png)
 
 - use-case / explanation:
   - some mods are inherently weak even at T1, but the tooltip will highlight them just the same as strong T1 mods
