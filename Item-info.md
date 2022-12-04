@@ -65,7 +65,7 @@
 <br>
 
 ## Implicits and cluster/blight enchants
-- implicits and cluster-enchants generally behave like normal modifiers, i.e. they can be marked as (un)desired
+- implicits and cluster/blight enchants generally behave like normal modifiers, i.e. they can be marked as (un)desired
 
   ![image](https://user-images.githubusercontent.com/61888437/205360569-0cc18816-db48-4857-9fde-7739da57ef69.png)
 
@@ -159,6 +159,9 @@
 
 ## Global rules & overrides
 - the settings menu has a set of various rules/overrides that can be toggled individually
+
+  ![image](https://user-images.githubusercontent.com/61888437/205477722-6ad8a669-e201-41a2-84d1-09dbb9f0c502.png)
+
 
 - the names indicate which mods will be affected, the colors which kind of highlighting will be applied
 <br>
