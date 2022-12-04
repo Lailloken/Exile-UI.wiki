@@ -14,7 +14,9 @@ This wiki is meant to serve as a collection of all the in-depth documentation on
 <br>
 
 ![image](https://user-images.githubusercontent.com/61888437/171625318-951a9bab-29ba-450a-a8ed-13c9df3274c8.png)  
-- use this menu to enable and configure individual features
+- use this menu to enable and configure individual features, and long-click this icon ![image](https://user-images.githubusercontent.com/61888437/205483506-a790ba87-67fa-4f93-add1-8142cc3e6667.png)
+ to access help tooltips
+
 <br>
 
 # Setting up Lailloken UI
