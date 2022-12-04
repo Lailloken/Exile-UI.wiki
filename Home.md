@@ -33,9 +33,7 @@ This wiki is meant to serve as a collection of all the in-depth documentation on
 <br>
 
 # How to provide feedback/ideas and report bugs
-- every major release (e.g. v1.23) will have its own feedback-thread in the [discussions section](https://github.com/Lailloken/Lailloken-UI/discussions) with a list of highlighted additions and changes. These threads are for immediate feedback on these additions and changes in particular.
-
-- if you have feedback/ideas for features not highlighted in the latest feedback-thread, you can open a new discussion in the [ideas & feedback category](https://github.com/Lailloken/Lailloken-UI/discussions/categories/ideas-feedback)
+- if you have feedback/ideas for features, you can open a new discussion in the [ideas & feedback category](https://github.com/Lailloken/Lailloken-UI/discussions/categories/ideas-feedback)
 
 - if you have issues/bugs that are not described in [known issues](https://github.com/Lailloken/Lailloken-UI/wiki/Known-Issues-&-Limitations), you can post them in the [issues section](https://github.com/Lailloken/Lailloken-UI/issues)
 <br>
