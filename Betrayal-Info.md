@@ -111,7 +111,7 @@ Upon opening the betrayal-info section in the settings menu, the rewards panel w
 
   - you can hover over a syndicate member and press the omni-key to automatically load the corresponding info-sheet (the current division will be highlighted)
 
-  - pressing ALT + omni-key will initiate screen-capping via the Windows snipping tool
+  - pressing CTRL + ALT + omni-key will initiate screen-capping via the Windows snipping tool
 
   - advanced searches are performed by scanning the first member normally, then pressing shift + omni-key on the second member
 ***
