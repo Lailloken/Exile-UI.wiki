@@ -26,17 +26,6 @@
   - I included this as a quick alternative to setting a timer on the phone because I often lose track of time while playing PoE
 ***
 
-## Gwennen Regex
-- requires 'Gwennen' image-check to be set up
-
-- press the omni-key (default: middle mouse) while Gwennen's gamble window is open to paste a saved regex-string
-
-- with Gwennen's gamble window open, long-press the omni-key to open a window to generate a new string and save it for later use
-
-  - click the link to open the Gwennen regex generator by xanthics in your browser
-
-  - after copying the generated string, paste it into the field under the link you clicked previously
-***
 ## Orb of Horizons Tooltips
 - long-pressing the omni-key while hovering over an orb of horizons will show a small panel with a list of maps and their natural tier
   - while holding the omni-key, press a letter to show the list of maps that start with that letter
