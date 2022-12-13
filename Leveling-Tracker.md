@@ -121,12 +121,13 @@
     ![image](https://user-images.githubusercontent.com/61888437/184587152-fa4f10dc-411c-43cc-8a40-34e405ccbce2.png)
 
 - the drop-down list contains the most recent characters found in the client-log; select the one you're going to play
+  - characters have to be at least level 2 to appear in this list
 
 - while the gear tracker is open, omni-clicking items (default: middle mouse-button) will add them to the tracker
 
   - it may need additional work regarding which items to accept, so please provide feedback
 
-- the tracker will only show items up to 5 levels above your character's level in order to not be too cluttered
+- by default, the tracker will only show items up to 5 levels above your character's level in order to not be too cluttered
 
   ![image](https://user-images.githubusercontent.com/61888437/184816697-ec67a9a6-2c5b-4aa3-8117-878101497a9f.png)
 
@@ -141,6 +142,15 @@
 - the tracker can be closed by pressing ESC
 
 - unlike the leveling-guide overlay, this panel is not meant to be on screen all the time (only open it if the indicator shows that gear is ready)
+<br>
+
+## PoB gem notes
+- importing a guide with gems from exile-leveling will also import available notes on specific gems
+
+- long-pressing the omni-key while hovering over a gem will open a tooltip displaying the note
+  - while the tooltip is open, a regular omni-click is enough to open the next tooltip for another gem
+
+  - pressing ESC will close the tooltip
 <br>
 
 ## Gem search-strings: info
