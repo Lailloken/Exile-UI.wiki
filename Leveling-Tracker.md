@@ -147,6 +147,8 @@
 ## PoB gem notes
 - importing a guide with gems from exile-leveling will also import available notes on specific gems
 
+  ![image](https://user-images.githubusercontent.com/61888437/206694951-de524bc2-d575-468e-be2f-d3c8547b1df9.png)
+
 - long-pressing the omni-key while hovering over a gem will open a tooltip displaying the note
   - while the tooltip is open, a regular omni-click is enough to open the next tooltip for another gem
 
