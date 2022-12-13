@@ -19,6 +19,8 @@ Upon opening the betrayal-info section in the settings menu, the rewards panel w
 ![image](https://user-images.githubusercontent.com/61888437/176612788-86cb4e62-d9d2-40d1-ac6a-ba1ae90f8f2b.png)
   - you can access these here to rank rewards outside of encounters
 ***
+<br>
+
 ## Feature Overview
 - streamlined presentation of syndicate rewards that can be accessed quickly without alt-tabbing or covering large parts of the screen  
 ![image](https://user-images.githubusercontent.com/61888437/168897293-a78b30ed-f9e6-4ba4-81fa-125407659aa6.png)
@@ -34,9 +36,13 @@ Upon opening the betrayal-info section in the settings menu, the rewards panel w
 - prio-view: illustration of the desired end-state of the board
 ![image](https://user-images.githubusercontent.com/61888437/176613608-2c92cc69-4786-473a-9249-ed3ced39fe38.png)  
 ***
+<br>
+
 ## Requirements
 - the 'betrayal' image-check has to be set up in the settings menu in order to use this feature
 ***
+<br>
+
 ## Usage: simple search
 - the info-sheet is accessed by pressing the omni-key (default: middle mouse) when the syndicate board is up
 
@@ -46,6 +52,8 @@ Upon opening the betrayal-info section in the settings menu, the rewards panel w
 
 - right-clicking a reward will change its color to white or teal, representing neutral and high-priority (i.e. 'tier 0') ranking
 ***
+<br>
+
 ## Usage: advanced search (w/o image-recognition)
 - you can also perform advanced searches by clicking two divisions in the overview-table (for encounters where two members swap positions)  
 ![image](https://user-images.githubusercontent.com/61888437/169046436-718813f3-6cc0-459a-950e-40946fd10f7f.png) ![image](https://user-images.githubusercontent.com/61888437/176615185-ec9581ae-51ed-488b-be5e-ce961272e2aa.png)  
@@ -57,6 +65,8 @@ Upon opening the betrayal-info section in the settings menu, the rewards panel w
 
 - regular clicks on a name will reset the queue (in case you made a mistake and need to reset)
 ***
+<br>
+
 ## Prio-view: setup
 - the betrayal-info section in the settings menu has a new label 'prio-view settings' that will be highlighted in red if setup by the user is required
 
@@ -73,6 +83,8 @@ Upon opening the betrayal-info section in the settings menu, the rewards panel w
 
   - step 3: click save
 ***
+<br>
+
 ## Prio-view: usage
 - holding the omni-key will overlay portraits of all members with 'tier 0' rewards (teal highlighting) during the duration
 
@@ -82,10 +94,13 @@ Upon opening the betrayal-info section in the settings menu, the rewards panel w
 
   - the table shows at the bottom how many tier 0 rewards there are for each division
 ***
+<br>
+
 ## Image recognition: setup
 - in order to use image recognition, you have to screen-cap an image for each individual syndicate member and one for each division (there is an example video at the end of this section)
 
 - press Ctrl + Alt + omni-key **while hovering over a syndicate member** to initiate screen-capping
+  - alternatively, you can hold right-click and then press the omni-key
 
 - the Windows snipping tool will open with which you have to screen-cap a specific part of the member's 'display card'  
 ![image](https://user-images.githubusercontent.com/61888437/170977692-8d649452-4934-4445-ab1a-c53bf10d3b93.png) ![image](https://user-images.githubusercontent.com/61888437/170977542-56fdaf0e-57a7-4d79-bfff-be43cfb0430f.png)  
@@ -106,15 +121,17 @@ Upon opening the betrayal-info section in the settings menu, the rewards panel w
 
 - [example video](https://www.youtube.com/watch?v=TtrOUQWSDkE) of this process
 ***
+<br>
+
 ## Image recognition: usage
 - navigation and usage is a bit different in image-recogniton-mode:
 
   - you can hover over a syndicate member and press the omni-key to automatically load the corresponding info-sheet (the current division will be highlighted)
 
-  - pressing CTRL + ALT + omni-key will initiate screen-capping via the Windows snipping tool
-
   - advanced searches are performed by scanning the first member normally, then pressing shift + omni-key on the second member
 ***
+<br>
+
 ## Compatibility: older Windows versions
 - it is possible that Windows versions older than 10 don't have the snipping tool that this method of screen-capping uses
 
@@ -124,6 +141,8 @@ Upon opening the betrayal-info section in the settings menu, the rewards panel w
 
   - the files need to contain the members'/divisions' names, e.g. aisling.bmp, leo.bmp, transportation.bmp etc.
 ***
+<br>
+
 ## Remarks
 - this is my take on cheat-sheets that go around on reddit, and on how to incorporate their information into the client
 
