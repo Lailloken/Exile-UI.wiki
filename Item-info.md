@@ -6,6 +6,8 @@
 
 ## Requirements
 - for users with custom in-game ALT-key bind, i.e. if 'highlight items and objects' is bound to a different key: go to the omni-key section in the settings menu and do the required configuration
+
+- the item-comparison (league-start mode) feature requires setting up the inventory pixel-check in the screen-checks menu
 <br>
 
 ## Customization options
@@ -18,7 +20,7 @@
   - to reset a color to the default one, right-click the field
   - there are two buttons to reset the lists of (un)desired mods: to prevent misclicking, you have to long-click them for around one second (a red bar will fill next to the buttons)
 
-- if the tooltip is already open, font settings will automatically apply, but color settings only after clicking the 'apply' button
+- if the tooltip is already open, font and feature settings will automatically apply, but color settings only after clicking the 'apply' button
 <br>
 
 ## General usage
@@ -129,6 +131,38 @@
   - with this feature: identifying will show the tooltip, right-click to mark bad items, mass-vendor/discard all marked items
 
   - only saves a few clicks in certain situations, but the flow should be a lot more efficient
+<br>
+
+## Optional: League-start mode
+- enabling this feature will track your equipped items and use them as a point of comparison in the tooltip
+
+- it adds a new line at the top of the tooltip (separated by a thicker gray divider) that shows the main stats that matter the most in the early game
+
+  - for weapons, the first line shows DPS and attack-speed values as either percentages (if the currently-equipped item also has that stat) or flat values (if it doesn't)
+
+  - for defensive items, it shows life and resists in a fixed order (the most important being on the right)
+
+- underneath the first line, there are all the stats that are in your 'desired' pool and that you would lose if you switched to the new item
+
+  - this excludes any stats that influence DPS or resistances since the first row already takes care of them
+
+- every time you put a new item into an item-slot in the inventory, the script will copy its information and save that as a point of comparison for the tooltip
+
+  - a small notification will pop up every time you equip something (as visual feedback that it's working, and also as a reminder to re-equip your main slots if you interact with your secondary weapon-slots)
+
+  - you can perform a long right-click on a slot to clear the saved data
+<br>
+
+## League-start mode: Setup
+- this feature requires setting up the inventory pixel-check correctly
+
+- once the check is set up, there will be overlays on top of the item slots in the inventory while the item-info section of the settings menu and the inventory are open
+
+  - these act as invisible buttons that register clicks on the item-slots
+
+  - in this state, they can be dragged for better positioning (in case they are not set up properly by default)
+
+  - there is a button to reset these overlays to their original position
 <br>
 
 ## Optional: base-stats information
