@@ -21,7 +21,7 @@
 - this message appears if the script has insufficient write-permissions in the current location
 
 - the first possible solution is to move the script to a different folder or to run it as administrator
-- if that doesn't help, you have to use move some files and folders around that are included in the script directory:
+- if that doesn't help, you have to move some files and folders around that are included in the script directory:
   - first-time users:
     - open the "img" folder and rename the "_Fallback" folder to "Recognition (XXXXp)", where XXXXp is the vertical resolution you're using, e.g. 1080p, 1440p, etc.
 
