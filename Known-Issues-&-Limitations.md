@@ -17,6 +17,10 @@
   - in the [settings] section, add/edit the following line with the desired file-path: PoE config-file="X:\some file path\Path of Exile\production_Config.ini"
 <br>
 
+## Error message: "couldn't create some required folders"
+- placeholder
+<br>
+
 ## Custom PoE keybinds (ALT & C)
 - if 'highlight items and objects' is not bound to ALT, the omni-key cannot read advanced mod descriptions from items, which affects many item-related features
 
