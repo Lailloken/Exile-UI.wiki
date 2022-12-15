@@ -18,7 +18,19 @@
 <br>
 
 ## Error message: "couldn't create some required folders"
-- placeholder
+- this message appears if the script has insufficient write-permissions in the current location
+
+- the first possible solution is to move the script to a different folder or to run it as administrator
+- if that doesn't help, you have to use move some files and folders around that are included in the script directory:
+  - first-time users:
+    - open the "img" folder and rename the "_Fallback" folder to "Recognition (XXXXp)", where XXXXp is the vertical resolution you're using, e.g. 1080p, 1440p, etc.
+
+    - rename the "_ini" folder to "ini"
+
+  - returning users:
+    - if you have used the script before and are now getting this error again, compare the contents of the "_Fallback" folder with your "img" folder and copy/create folders so that "img" has the same folder structure as "_Fallback"
+
+    - check the contents of the "_ini" folder and move files that are not present in the normal "ini" folder to the "ini" folder
 <br>
 
 ## Custom PoE keybinds (ALT & C)
