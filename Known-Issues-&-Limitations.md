@@ -25,7 +25,7 @@
   - first-time users:
     - open the "img" folder and rename the "_Fallback" folder to "Recognition (XXXXp)", where XXXXp is the vertical resolution you're using, e.g. 1080p, 1440p, etc.
 
-    - rename the "_ini" folder to "ini"
+    - rename the "_ini" folder to "ini", and rename the file "screen checks (XXXXp).ini" inside it
 
   - returning users:
     - if you have used the script before and are now getting this error again, compare the contents of the "_Fallback" folder with your "img" folder and copy/create folders so that "img" has the same folder structure as "_Fallback"
