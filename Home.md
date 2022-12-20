@@ -1,6 +1,8 @@
 **Welcome to the Lailloken UI wiki!**
 
-This wiki is meant to serve as a collection of all the in-depth documentation on Lailloken UI and its features. It includes feature explanations, usage guides, troubleshooting steps, and much more. Please use these resources before submitting questions in the [discussions section](https://github.com/Lailloken/Lailloken-UI/discussions) and/or bug reports via the [issues section](https://github.com/Lailloken/Lailloken-UI/issues).  
+This wiki is meant to serve as a collection of all the in-depth documentation on Lailloken UI and its features. It includes feature explanations, usage guides, troubleshooting steps, and much more. Please use these resources before submitting questions in the [discussions section](https://github.com/Lailloken/Lailloken-UI/discussions) and/or bug reports via the [issues section](https://github.com/Lailloken/Lailloken-UI/issues).
+
+If (an aspect of) a feature is missing in the wiki, check the latest release notes for information. Documentation will not be added to the wiki until new features have been more or less finalized.
 <br>
 
 # How to use Lailloken UI
