@@ -13,7 +13,7 @@
 ## Running PoE on a limited user account
 - the script has to read the PoE config-file to determine which windowed mode is being used, but it will always read the current user's config-file instead of a possible alternative user's
 
-- to make it read an alternative user's config-file, you have to manually edit the config.ini files found in the scripts ini-folder
+- to make it read an alternative user's config-file, you have to manually edit the config.ini file found in the scripts ini-folder
   - in the [settings] section, add/edit the following line with the desired file-path: PoE config-file="X:\some file path\Path of Exile\production_Config.ini"
 <br>
 
