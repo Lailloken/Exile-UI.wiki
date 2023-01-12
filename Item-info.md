@@ -11,7 +11,7 @@
 <br>
 
 ## Customization options
-![image](https://user-images.githubusercontent.com/61888437/205444759-27e7cca3-4e34-40be-82e1-00aef4af755a.png)  
+![image](https://user-images.githubusercontent.com/61888437/212043528-b61041b1-4b61-4749-b0cb-41919a5153f0.png)  
 <br>
 
 - this feature has a section in the settings menu with several UI and customization options
@@ -20,6 +20,7 @@
   - to reset a color to the default one, right-click the field
   - there are two buttons to reset the lists of (un)desired mods: to prevent misclicking, you have to long-click them for around one second (a red bar will fill next to the buttons)
 
+- (un)desired mods can be saved in up to five individual profiles, which allows build-specific highlighting
 - if the tooltip is already open, font and feature settings will automatically apply, but color settings only after clicking the 'apply' button
 <br>
 
@@ -30,27 +31,29 @@
 - if the tooltip is already open, a normal press of the omni-key is enough to open the tooltip for the next item (to make it easier to cycle between multiple items)
 - you can highlight the listed modifiers in the tooltip by clicking the small rectangles right next to them
   - left-clicking will highlight a mod with the T1 color, right-clicking will highlight it with the T6 color
+
+  - long clicks will highlight a mod specifically for the given class (e.g. rune dagger, one-handed sword, etc.)
 <br>
 
 ## Tooltip structure
-![image](https://user-images.githubusercontent.com/61888437/205446395-ff5eef6f-711f-4524-8584-bfbd1ed133e7.png)  
+![image](https://user-images.githubusercontent.com/61888437/212047652-f9f2b57a-5d02-44ab-a801-dd57a2d7129e.png)  
 (the tooltip is laid out in a way that moves the most relevant information to the right side)
 
-- thicker horizontal lines (yellow in the image) are used to divide implicits, prefixes, and suffixes in order to make the item's structure more apparent at a glance
+- thicker horizontal lines are used to divide implicits, prefixes, and suffixes in order to make the item's structure more apparent at a glance
   - these lines also represent certain item characteristics by means of color-coding: white (default), red (corrupted), yellow (25%+ quality), teal (mirrored)
 
 - the right-most column (red box) shows colored cells that visualize the item's affix-tiers: high (green) -> low (red)
   - if you see a lot of green, the item's affixes are generally high-tier
 
-  - cells with a dash indicate special/untiered mods and will have an icon next to them (e.g. veiled, delve, incursion, etc.)
+  - cells with a dash indicate special/untiered mods (e.g. veiled, delve, incursion, etc.)
 
-- the slim column to the left contains cells that indicate your preference towards the mod in question
+- the slim column (blue box) contains cells that indicate your preference towards the mod in question
   - click a cell to apply the T1 color and to mark the associated mod as preferred/desired
 
   - right-click a cell to apply the T6 color and to mark the associated mod as undesired
   - if you see a lot of green, the item's affixes are generally preferred/desired
 
-- the top row (green box) is optional and shows general information about the item-base, i.e. ilvl and attack/defense stats
+- the top row (yellow box) is optional and shows general information about the item-base, i.e. ilvl and attack/defense stats
   - again, the most important information is placed towards the right
 
   - the ilvl-cell will be highlighted if the item meets the highest required ilvl for its class
@@ -59,11 +62,14 @@
 <br>
 
 ## Colors
-- the colors that the tooltip uses can be customized by means of RGB hex-codes
+- the colors that the tooltip uses can be customized by means of RGB hex-codes  
+![image](https://user-images.githubusercontent.com/61888437/212049265-9dfd9945-9834-4a66-bb41-d47cca83f8a4.png)
 
-- desired highlighting and base-stat highlighting use the T1 color
+- desired highlighting and base-stat highlighting use the tier 1 color
+- class-specific desired highlighting uses the tier X color
 - undesired highlighting uses the T6 color
-- eldritch implicits are highlighted with the T4 to T1 colors for the regular implicits (the one from the embers/ichors), and a special pattern for the two upgraded ranks (imitating NeverSink's exalt pattern)
+- class-specific undesired highlighting uses the ilvl 56> color
+- eldritch implicits are highlighted with the T4 to T1 colors for the regular implicits (the one from the embers/ichors), and a special pattern for the two upgraded ranks (red text on white background, imitating NeverSink's T1 pattern)
 <br>
 
 ## Implicits and cluster/blight enchants
