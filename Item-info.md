@@ -164,6 +164,8 @@
 
 - once the check is set up, there will be overlays on top of the item slots in the inventory while the item-info section of the settings menu and the inventory are open
 
+  ![image](https://user-images.githubusercontent.com/61888437/212052890-9deefe33-2ef3-4795-b73c-01008abda163.png)
+
   - these act as invisible buttons that register clicks on the item-slots
 
   - in this state, they can be dragged for better positioning (in case they are not set up properly by default)
