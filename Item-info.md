@@ -174,17 +174,17 @@
 ## Optional: base-stats information
 - enabling this option will display additional information on a given item's ilvl and base attack/defense stats in the top row of the tooltip
 
-  ![image](https://user-images.githubusercontent.com/61888437/205447174-3f41470e-efad-4e39-868a-f608ebfacd5a.png)
+  ![image](https://user-images.githubusercontent.com/61888437/212051461-88e76558-a0a2-49b4-b1d4-35cf2872bbf4.png)
 
   - this shows the stats of a general's brigandine (STR/DEX body armor)
 
-  - its combined armor and evasion reaches 90% of the value on the best STR/DEX body armor, while the individual stats reach 50% of the best STR and 45% of the best DEX body armor, respectively
+  - its combined armor and evasion reaches 86% of the value on the best STR/DEX body armor, while the individual stats reach 48% of the best STR and 43% of the best DEX body armor, respectively
 
-  ![image](https://user-images.githubusercontent.com/61888437/205447425-fb17ab63-5207-46d7-a089-c5d6ffd50d96.png)
+  ![image](https://user-images.githubusercontent.com/61888437/212051795-ecc284bc-305c-4478-8729-1803225eb41d.png)
 
   - this shows the stats of dragonscale gauntlets (STR/DEX gloves)
 
-  - its combined armor and evasion is highlighted because it's the base with the highest value among STR/DEX gloves
+  - its combined armor and evasion is highlighted because it's the base with the highest combined value among STR/DEX gloves
   - its ilvl value is also highlighted because it meets the highest requirement of any glove mod
 
 - this information is mostly for farming/finding crafting-bases, but there are additional situations in which it might come in handy:
@@ -194,7 +194,7 @@
 
 - with uniques, this row will show the quality of the item's base defense-stats (the one that is re-rolled with sacred orbs)
 
-  ![image](https://user-images.githubusercontent.com/61888437/205448034-ab7be7f5-6d4c-483e-8d67-ede65733ba2a.png)
+  ![image](https://user-images.githubusercontent.com/61888437/212052215-7a627336-5272-46f6-ac39-328796df011a.png)
 <br>
 
 ## Global rules & overrides
