@@ -55,9 +55,9 @@
 
 - if you want to import a PoB-build with gems, click 'build' at the top of the UI
 
-- then click the menu button and export route
+- when you're done, click the menu button and '3rd-party export'
 
-  ![image](https://user-images.githubusercontent.com/61888437/184475812-fba02aef-6619-4489-99b2-77ec021ba106.png)
+  ![image](https://user-images.githubusercontent.com/61888437/214361526-41ea39db-9ec9-40c1-90ce-f0a366975b37.png)
 
 - tab into the game, open the LLK-UI settings menu, go to leveling tracker, and click 'import guide'
 <br>
