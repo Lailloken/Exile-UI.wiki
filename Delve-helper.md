@@ -1,27 +1,29 @@
-## General info
+## Feature Overview
+- NOTE: this is an experimental/proof-of-concept feature, but still fully usable
+
+- helps you find hidden delve-passages by suggesting which checkpoint is the most likely to be connected to hidden nodes
+- normal mode: user marks surrounding checkpoints and hidden nodes on a grid-map, and the tool suggests possible solutions
+- advanced mode: the tool reads the in-game delve-map and suggests possible solutions
 - categories: experiment, proof-of-concept, UI-testing
+<br>
 
-- description: feature that helps you find hidden delve passages
+## User Interface & Settings
+- main UI-elements:
+  - delve button ![delve](https://user-images.githubusercontent.com/61888437/180956978-8854c2f9-cbc0-426a-961b-2d27ba62a590.jpg) that can be placed anywhere within the client-window by dragging
 
-- modes: normal & recognition
-
-- UI elements: delve button ![delve](https://user-images.githubusercontent.com/61888437/180956978-8854c2f9-cbc0-426a-961b-2d27ba62a590.jpg)
-
-  - the button can be placed anywhere within the client-window by dragging
+  - grid-map overlay: needs to be resized in the settings menu to match the in-game delve-map
 
 - general inputs:
-
   - clicking the delve button will show/hide the grid
 
   - pressing TAB will reset the grid, ESC will hide it
-<br>
+  - pressing the omni-key will scan the in-game delve map (advanced mode)
 
-## Requirements
-- none
+- this feature has its own section in the settings menu, with UI and sub-feature options
 <br>
 
 ## Initial Setup
-- open the delve-map (e.g. via Niko) and find a large area with chambers
+- open the delve-map and find a large area with chambers
 
   ![image](https://user-images.githubusercontent.com/61888437/180729649-fb35b00b-17aa-4f18-ad1a-cee9f3b9a1cf.png)  
 
@@ -200,4 +202,4 @@
 
 - considering delve and its rules are quite straight-forward, creating this feature was not really worth it by itself, but the things I found out while working on it made up for that
 
-- v1.27.3 added an optional recognition mode as proof-of-concept (for a proof-of-concept delve-helper -- talk about double-dipping) and to test the limits of doing ridiculous shenanigans with image recognition
+- v1.27.3 added an optional recognition mode as proof-of-concept (for a proof-of-concept delve-helper -- talk about double-dipping) and to test the limits of doing ridiculous shenanigans with screen-reading
