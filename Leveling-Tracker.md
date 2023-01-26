@@ -1,59 +1,47 @@
-## General info
-- [user-requested](https://github.com/Lailloken/Lailloken-UI/discussions/88), and based on leveling-guides generated via [exile-leveling](https://heartofphos.github.io/exile-leveling/) created by [HeartofPhos](https://github.com/HeartofPhos), who has been a huge help and implemented an export-feature based on this request
+## Feature Overview
+- tracks your campaign-progress and dynamically overlays leveling-guides generated via [exile-leveling](https://heartofphos.github.io/exile-leveling/) created by [HeartofPhos](https://github.com/HeartofPhos) onto the game-client
 
-- categories: QoL, leveling
+- highlights gems and items from the build-guide in the vendor-window with a single hotkey-press
+- generates search-strings to quickly bulk-buy every gem in the build-guide from vendors (for twink-leveling)
+- optional: tracks your level and notifies you when gems from the guide or manually-added items are ready to be equipped
+<br>
 
-- description: set of features that track your leveling and campaign progress
+## User Interface & Settings
+- main UI-elements:
+  - toggle button ![image](https://user-images.githubusercontent.com/61888437/184589084-0c5bc62c-8602-45f4-89e3-9316ec00ceb6.png) that can be placed anywhere within the client-window by dragging
 
-- sub-features: dynamic leveling-guides, gear tracker, gem search-strings
-
-- UI elements: leveling-tracker button ![image](https://user-images.githubusercontent.com/61888437/184589084-0c5bc62c-8602-45f4-89e3-9316ec00ceb6.png)
-
-  - the button can be placed anywhere within the client-window by dragging
+  - text-panel displaying the guide that can be placed at the top or bottom edge of the screen via the settings menu
+  - gear-tracker panel at the bottom edge of the screen
 
 - general inputs:
-
   - clicking the tracker button will show/hide the guide overlay
 
   - right-clicking the tracker button will show/hide the gear tracker
-<br>
 
-## Requirements
-- gem search-strings: vendor image-check has to be set up in the screen-checks menu
+- this feature has its own section in the settings menu, with UI and sub-feature settings
+  - this is also where guides are imported
 <br>
 
 ## Initial Setup
 ![image](https://user-images.githubusercontent.com/61888437/184589541-63002564-eb8f-4019-b740-35d7da23f968.png)
 
-- open the LLK-UI settings menu and click leveling tracker
+- open the LLK-UI settings menu (by clicking the LLK-UI panel or typing .llk into chat) and click leveling tracker
 
-- enable the feature by checking the box, a leveling-tracker button ![image](https://user-images.githubusercontent.com/61888437/184589084-0c5bc62c-8602-45f4-89e3-9316ec00ceb6.png) will appear at the bottom edge of the screen
+- after enabling the feature by checking the box, the toggle button will appear at the bottom edge of the screen
 
   - this button can be resized in the settings menu and re-positioned by dragging
 
-  - left-clicking the button will toggle the dynamic guide-overlay
+  - left-clicking the button will toggle the guide-overlay
 
   - right-clicking the button will toggle the gear tracker
 
 - UI settings can be changed once a guide has been imported
 <br>
 
-## Dynamic leveling-guide: info
-![image](https://user-images.githubusercontent.com/61888437/184347444-0ee91762-4255-4f06-ab4f-11ac99b0ee92.png)
-
-- generate leveling guides with [exile-leveling](https://heartofphos.github.io/exile-leveling/) created by [HeartofPhos](https://github.com/HeartofPhos) and import them into LLK-UI
-
-- these overlays will track your campaign-progress and adjust dynamically
-
-- it has built-in QoL for buying gems: you can press CTRL-F-V while the vendor window is open to paste a string into the search-field to highlight them automatically
-
-  ![image](https://user-images.githubusercontent.com/61888437/184497513-bfdb6ab2-0288-4e77-8da3-2fd19708be93.png)
-<br>
-
 ## Dynamic leveling-guide: setup
 - open [exile-leveling](https://heartofphos.github.io/exile-leveling/)
 
-- if you want to import a PoB-build with gems, click 'build' at the top of the UI
+- if you want to import a PoB-build with gems, click 'build' at the top of the UI and paste the code
 
 - when you're done, click the menu button and '3rd-party export'
 
@@ -63,7 +51,7 @@
 <br>
 
 ## Dynamic leveling-guide: usage
-- after successfully importing a guide, you can left-click ![image](https://user-images.githubusercontent.com/61888437/184589084-0c5bc62c-8602-45f4-89e3-9316ec00ceb6.png) to toggle the overlay:
+- after successfully importing a guide, you can left-click the toggle-button to hide/show the overlay:
 
   ![image](https://user-images.githubusercontent.com/61888437/184589813-90c09f12-af56-4ef9-917e-8bc39806c3aa.png)
 
@@ -71,7 +59,7 @@
 
 - it will show at the bottom edge of the screen by default but can also be set to show at the top
 
-- it does not block clicks (except for the '<' and '>' buttons which are used to go to the previous/next page)
+- it does not block clicks (except for the '<<' and '>>' buttons which are used to go to the previous/next page)
 
 - most of the time, it will show multiple steps of the guide and refer to a specific location in the last line
 
@@ -81,9 +69,9 @@
 
 - important note: tracking is only active while the overlay is on screen, so it needs to be up permanently (otherwise you'll have to do some manual catching up)
 
-- if a step includes buying gems from the vendor, you can press ctrl-f-v while the vendor window is open to highlight these gems
+- if a step includes buying gems or items from vendors, you can long-press the omni-key while the vendor-window is open to highlight them
 
-  ![image](https://user-images.githubusercontent.com/61888437/184591280-7a62f217-f6c6-46f4-a318-674358d7ef9d.png)
+  ![image](https://user-images.githubusercontent.com/61888437/214867824-db3aaf3f-b252-4166-bd54-743c21444804.png)
 
 <br>
 
@@ -100,9 +88,9 @@
 <br>
 
 ## Gear tracker: usage
-- this can be used without importing a guide/PoB-build beforehand (but they will also add all included gems to the tracker automatically)
+- this can be used without importing a guide/PoB-build beforehand
 
-- right-click ![image](https://user-images.githubusercontent.com/61888437/184589084-0c5bc62c-8602-45f4-89e3-9316ec00ceb6.png) to toggle the gear tracker panel:
+- right-click the toggle-button to show/hide the gear-tracker panel:
 
   ![image](https://user-images.githubusercontent.com/61888437/184593593-7be0bcee-9872-415c-8080-57a2bbadba63.png)
 
@@ -124,7 +112,6 @@
   - characters have to be at least level 2 to appear in this list
 
 - while the gear tracker is open, omni-clicking items (default: middle mouse-button) will add them to the tracker
-
   - it may need additional work regarding which items to accept, so please provide feedback
 
 - by default, the tracker will only show items up to 5 levels above your character's level in order to not be too cluttered
@@ -164,7 +151,7 @@
 ## Gem search-strings: setup
 - requires 'vendor' image-check to be set up (limitation: Hideout-Lilly and Campaign-Lilly use different vendor windows)
 
-  - if you use search-strings for general vendors, you'll have to buy gems from Act 10 Lilly when using the tracker-gems string
+  - if you use search-strings for general vendors, you'll have to buy gems from Campaign-Lilly when using the tracker-gems string
 
   - if you don't use search-strings for general vendors, you can calibrate the 'vendor' image-check with Hideout-Lilly's window
 <br>
@@ -172,7 +159,7 @@
 ## Gem search-strings: usage
 - when importing a guide for a build with gem information via [exile-leveling](https://heartofphos.github.io/exile-leveling/), an advanced search-string with all gems will be created automatically
 
-- omni-clicking when a vendor-window is open will show the 'tracker gems' option in the context-menu (or execute it immediately if no other option is enabled):
+- omni-clicking when a vendor-window is open will show the 'tracker gems' option in the context-menu (or execute it immediately if no other search-string is enabled):
 
   ![image](https://user-images.githubusercontent.com/61888437/184497751-1323e998-248a-4b15-930f-a2ba008da0e4.png)
 
@@ -188,8 +175,9 @@
 <br>
 
 ## Remarks
-- using exile-leveling guides in dynamic overlays was user-requested, and I found that idea interesting enough to persue implementation (I also wanted to do something with the client-log, so this was a good opportunity)
+- [user-requested](https://github.com/Lailloken/Lailloken-UI/discussions/88), and based on leveling-guides generated via [exile-leveling](https://heartofphos.github.io/exile-leveling/) created by [HeartofPhos](https://github.com/HeartofPhos), who has been a huge help and implemented an export-feature based on this request
 
+- I found this idea interesting enough to persue implementation (I also wanted to do something with the client-log, so this was a good opportunity)
 - this quickly became a trip to Struggle Town because of miscommunication with the creator of exile-leveling, which almost made me drop this implementation
 
 - the gear tracker and gem search-strings were random ideas and kept me going eventually
