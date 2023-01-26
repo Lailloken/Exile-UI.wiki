@@ -1,5 +1,5 @@
 ## Feature Overview
-- NOTE: this is an experimental/proof-of-concept feature, but still fully usable
+- **NOTE: this is an experimental/proof-of-concept feature, but still fully usable**
 
 - helps you find hidden delve-passages by suggesting which checkpoint is the most likely to be connected to hidden nodes
 - normal mode: user marks the hidden nodes and surrounding checkpoints on a grid-map, and the tool suggests possible solutions
