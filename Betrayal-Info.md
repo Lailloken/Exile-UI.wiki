@@ -13,7 +13,7 @@
 <br>
 
 ## User Interface & Settings
-- this feature has two main UI-elements:
+- main UI-elements:
   - text-panel divided into four parts, top edge of the screen
 
   - overview-table with all members and their rewards, left/right edge of the screen
