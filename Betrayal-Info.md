@@ -18,7 +18,7 @@
 
   - overview-table with all members and their rewards, left/right edge of the screen
 
-- it also has its own section in the settings menu, with UI and sub-feature options
+- this feature has its own section in the settings menu, with UI and sub-feature options
 
 - accessing the betrayal-info section in the settings menu will trigger its overlays in order to allow customization outside of actual syndicate encounters
 <br>
