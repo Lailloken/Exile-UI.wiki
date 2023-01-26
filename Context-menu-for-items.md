@@ -1,5 +1,5 @@
 ## Feature Overview
-- hovering over an item and pressing the 'omni-key' (default: middle mouse-button) will show a context-menu to quickly access related features or websites
+- hovering over an item and pressing the 'omni-key' (default: middle mouse-button) will show a context-menu to quickly access related features or websites  
 ![image](https://user-images.githubusercontent.com/61888437/214830577-55416937-8672-494e-aeb4-42d055d19917.png)
 
 - accessing websites this way will also copy relevant item-information into the clipboard and have it ready for pasting
