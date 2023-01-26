@@ -1,7 +1,14 @@
-## General Info
-- categories: QoL, items, efficiency
+## Feature Overview
+- compact and customizable item-tooltip to determine loot quality at a glance
 
-- description: item tooltip to determine loot quality at a glance
+- highlights specific item-mods as (un)desired based on your preferences
+- visualizes the tier of each item-mod (rares) and how well they are rolled (important for uniques)
+- provides additional information on a given item:
+  - DPS-values for weapons
+
+  - strength of defense-stats compared to other bases within the item-class
+  - quality of defense-stats (sacred orb)
+- optional league-start feature: compares a given item to the one you have currently equipped
 <br>
 
 ## Requirements
@@ -10,21 +17,22 @@
 - the item-comparison (league-start mode) feature requires setting up the inventory pixel-check in the screen-checks menu
 <br>
 
-## Customization options
-![image](https://user-images.githubusercontent.com/61888437/212043528-b61041b1-4b61-4749-b0cb-41919a5153f0.png)  
+## User Interface & Settings
+- optional UI-element: red markers that can be placed while shift-clicking wisdom scrolls on items
+
+- this feature has its own section in the settings menu, with UI and sub-feature options
 <br>
 
-- this feature has a section in the settings menu with several UI and customization options
-  - to change colors for tiers or ilvl, copy an RGB hex-code into clipboard and click the field you want to apply that color to
-
+## Customization Options
+- to change colors for tiers or ilvl, copy an RGB hex-code into clipboard and click the field under 'highlight options' you want to apply that color to
   - to reset a color to the default one, right-click the field
-  - there are two buttons to reset the lists of (un)desired mods: to prevent misclicking, you have to long-click them for around one second (a red bar will fill next to the buttons)
 
 - (un)desired mods can be saved in up to five individual profiles, which allows build-specific highlighting
-- if the tooltip is already open, font and feature settings will automatically apply, but color settings only after clicking the 'apply' button
+- there are two buttons to reset the lists of (un)desired mods in the current profile: to prevent misclicking, you have to long-click them for around one second (a red bar will fill next to the buttons)
+- if the tooltip is already open, UI and feature settings will automatically apply, but color settings only after clicking the 'apply' button
 <br>
 
-## General usage
+## General Usage
 - hover over a supported item and long-press the omni-key (default: middle mouse-button) to open the item-info tooltip
 
 - pressing ESC will close the tooltip
@@ -35,23 +43,27 @@
   - long clicks will highlight a mod specifically for the given class (e.g. rune dagger, one-handed sword, etc.)
 <br>
 
-## Tooltip structure
+## Tooltip Structure
 ![image](https://user-images.githubusercontent.com/61888437/212047652-f9f2b57a-5d02-44ab-a801-dd57a2d7129e.png)  
-(the tooltip is laid out in a way that moves the most relevant information to the right side)
+(the tooltip is laid out in a way that moves the most relevant information to the right side)  
+<br>
 
 - thicker horizontal lines are used to divide implicits, prefixes, and suffixes in order to make the item's structure more apparent at a glance
   - these lines also represent certain item characteristics by means of color-coding: white (default), red (corrupted), yellow (25%+ quality), teal (mirrored)
+<br>
 
 - the right-most column (red box) shows colored cells that visualize the item's affix-tiers: high (green) -> low (red)
   - if you see a lot of green, the item's affixes are generally high-tier
 
   - cells with a dash indicate special/untiered mods (e.g. veiled, delve, incursion, etc.)
+<br>
 
 - the slim column (blue box) contains cells that indicate your preference towards the mod in question
   - click a cell to apply the T1 color and to mark the associated mod as preferred/desired
 
   - right-click a cell to apply the T6 color and to mark the associated mod as undesired
   - if you see a lot of green, the item's affixes are generally preferred/desired
+<br>
 
 - the top row (yellow box) is optional and shows general information about the item-base, i.e. ilvl and attack/defense stats
   - again, the most important information is placed towards the right
@@ -72,7 +84,7 @@
 - eldritch implicits are highlighted with the T4 to T1 colors for the regular implicits (the one from the embers/ichors), and a special pattern for the two upgraded ranks (red text on white background, imitating NeverSink's T1 pattern)
 <br>
 
-## Implicits and cluster/blight enchants
+## Implicits and Cluster/Blight enchants
 - implicits and cluster/blight enchants generally behave like normal modifiers, i.e. they can be marked as (un)desired
 
   ![image](https://user-images.githubusercontent.com/61888437/205360569-0cc18816-db48-4857-9fde-7739da57ef69.png)
@@ -96,7 +108,7 @@
 - the tier of eldritch implicits is represented by a simple number rather than lesser, greater, etc., which simplifies things a bit (also when using eldritch currency)
 <br>
 
-## Exception: base jewels and cluster jewels
+## Exception: Base Jewels and Cluster Jewels
 - since mods on base jewels are not tiered, a different means of differentiation is required (otherwise every mod is highlighted as T1)
 
 - the tooltip therefore displays a mod's weight which ranges from 100 to 500
@@ -117,7 +129,7 @@
 
 <br>
 
-## Wisdom-scroll trigger
+## Shift-click Trigger
 - the settings menu has an option to automatically trigger the tooltip when identifying items
 
 - how to use:
@@ -139,7 +151,7 @@
   - only saves a few clicks in certain situations, but the flow should be a lot more efficient
 <br>
 
-## Optional: League-start mode
+## Optional: League-start Mode
 - enabling this feature will track your equipped items and use them as a point of comparison in the tooltip
 
 - it adds a new line at the top of the tooltip (separated by a thicker gray divider) that shows the main stats that matter the most in the early game
@@ -159,7 +171,7 @@
   - you can perform a long right-click on a slot to clear the saved data
 <br>
 
-## League-start mode: Setup
+## League-start Mode: Setup
 - this feature requires setting up the inventory pixel-check correctly
 
 - once the check is set up, there will be overlays on top of the item slots in the inventory while the item-info section of the settings menu and the inventory are open
@@ -173,7 +185,7 @@
   - there is a button to reset these overlays to their original position
 <br>
 
-## Optional: base-stats information
+## Optional: Base-stats Information
 - enabling this option will display additional information on a given item's ilvl and base attack/defense stats in the top row of the tooltip
 
   ![image](https://user-images.githubusercontent.com/61888437/212051461-88e76558-a0a2-49b4-b1d4-35cf2872bbf4.png)
@@ -199,7 +211,7 @@
   ![image](https://user-images.githubusercontent.com/61888437/212052215-7a627336-5272-46f6-ac39-328796df011a.png)
 <br>
 
-## Global rules & overrides
+## Global Rules and Overrides
 - the settings menu has a set of various rules/overrides that can be toggled individually
 
   ![image](https://user-images.githubusercontent.com/61888437/205477722-6ad8a669-e201-41a2-84d1-09dbb9f0c502.png)
@@ -208,7 +220,7 @@
 - the names indicate which mods will be affected, the colors which kind of highlighting will be applied
 <br>
 
-## Advanced mode: ilvl requirements
+## Advanced: ilvl Requirements
 - there is an option in the settings menu that enables an additional column with a mod's ilvl requirement in the tooltip
 
 - this option probably caters more to advanced users rather than the average user because it makes the tooltip display more information at once, which may be confusing or overwhelming
@@ -221,8 +233,6 @@
   - this option somewhat 'weeds out' these cases and prevents them from being highlighted as good solely based on tier
   - this option does not affect base jewels since they don't have any requirements
 <br>
-
-
 
 ## Remarks
 - I implemented this after having a streak of bad luck in the Kalandra league (gear-wise)
