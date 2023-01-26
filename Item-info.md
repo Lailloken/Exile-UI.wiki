@@ -220,7 +220,7 @@
 - the names indicate which mods will be affected, the colors which kind of highlighting will be applied
 <br>
 
-## Advanced: ilvl Requirements
+## Optional: ilvl Requirements
 - there is an option in the settings menu that enables an additional column with a mod's ilvl requirement in the tooltip
 
 - this option probably caters more to advanced users rather than the average user because it makes the tooltip display more information at once, which may be confusing or overwhelming
