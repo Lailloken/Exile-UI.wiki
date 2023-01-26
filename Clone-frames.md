@@ -21,8 +21,9 @@
 
 ## Setup
 - click 'add frame' in the settings menu to open the clone-frame configuration window
-![clone-frame setup](https://user-images.githubusercontent.com/61888437/167267061-0b6e04f5-9fc5-4d71-92a9-172b0d731af0.jpg)<br>
+![clone-frame setup](https://user-images.githubusercontent.com/61888437/167267061-0b6e04f5-9fc5-4d71-92a9-172b0d731af0.jpg)  
 1. move your cursor to the top-left corner of an area you want to clone (example-image: flask area), then press F1 to snapshot that position
+
 2. move your cursor to the bot-right corner of said area, then press F2 to snapshot that position (a thin frame will appear to represent the selected boundaries)
 3. move your cursor to the top-left corner of the desired target-area, i.e. the area to project the frame to (example-image: right next to flask area), then press F3 to snapshot that position
 4. optionally, you can change the individual coordinates in single-pixel increments for fine-tuning
