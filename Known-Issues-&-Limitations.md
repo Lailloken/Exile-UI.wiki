@@ -7,6 +7,7 @@
 ## AutoHotkey error messages on launch
 - make sure you have extracted the downloaded zip-file correctly
 
+- if you launch the tool via any method other than double-clicking the .ahk-file (e.g. any form of CLI), make sure to explicitly include the correct working directory
 - if you still get an error message, it's possible your AutoHotkey installation is out of date
 <br>
 
@@ -23,7 +24,7 @@
 - the first possible solution is to move the script to a different folder or to run it as administrator
 - if that doesn't help, you have to move some files and folders around that are included in the script directory:
   - first-time users:
-    - open the "img" folder and rename the "_Fallback" folder to "Recognition (XXXXp)", where XXXXp is the vertical resolution you're using, e.g. 1080p, 1440p, etc.
+    - open the "img" folder and rename the "_Fallback" folder to "Recognition (XXXXp)", where XXXXp is the vertical resolution you're running the game-client in, e.g. 1080p, 1440p, etc.
 
     - rename the "_ini" folder to "ini", and rename the file "screen checks (XXXXp).ini" inside it
 
@@ -68,7 +69,7 @@
 
 - using these resolutions will cause inconsistent rendering of icons and certain UI elements, which is problematic for any feature that relies on image recognition/detection
 - I have thus decided to end official support for these resolutions, i.e. the script refuses to run at these resolutions
-- though I haven't tested it, it is highly likely that this also happens in custom-sized windowed-mode
+- though I haven't tested it, it is highly likely that this also happens in custom-sized windowed-mode (i.e. manually resized windows)
 - the officially-supported vertical resolutions are 720p, 900p, 1080p, 1200p, 1440p, 1600p, 1800p, and 2160p
 - the script will warn the user about the current resolution when launched and suggest using a custom resolution. You can read a guide [HERE](https://github.com/Lailloken/Lailloken-UI/discussions/49)
 <br>
