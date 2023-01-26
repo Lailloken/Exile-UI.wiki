@@ -2,7 +2,7 @@
 - tracks your campaign-progress and dynamically overlays leveling-guides generated via [exile-leveling](https://heartofphos.github.io/exile-leveling/) created by [HeartofPhos](https://github.com/HeartofPhos) onto the game-client
 
 - highlights gems and items from the build-guide in the vendor-window with a single hotkey-press
-- generates search-strings to quickly bulk-buy every gem in the build-guide from vendors (for twink-leveling)
+- generates [search-strings](https://github.com/Lailloken/Lailloken-UI/wiki/Search-strings) to quickly bulk-buy every gem in the build-guide from vendors (for twink-leveling)
 - optional: tracks your level and notifies you when gems from the guide or manually-added items are ready to be equipped
 <br>
 
@@ -143,15 +143,16 @@
 <br>
 
 ## Gem search-strings: info
-- highlights all required gems for an imported build in the vendor window
+- upon importing a guide that contains gems, a string for the [search-strings](https://github.com/Lailloken/Lailloken-UI/wiki/Search-strings) feature will be generated and saved
 
+- this string highlights all required gems for an imported build in the vendor window
 - this is meant to be used for pre-/bulk-purchasing gems when starting a new character, or when switching guides halfway through
 <br>
 
 ## Gem search-strings: setup
-- requires 'vendor' image-check to be set up (limitation: Hideout-Lilly and Campaign-Lilly use different vendor windows)
+- the [search-strings](https://github.com/Lailloken/Lailloken-UI/wiki/Search-strings) feature requires the 'vendor' image-check to be set up (limitation: Hideout-Lilly and Campaign-Lilly use different vendor windows)
 
-  - if you use search-strings for general vendors, you'll have to buy gems from Campaign-Lilly when using the tracker-gems string
+  - if you also use the search-strings feature for general vendors, you'll have to buy gems from Campaign-Lilly when using the tracker-gems string
 
   - if you don't use search-strings for general vendors, you can calibrate the 'vendor' image-check with Hideout-Lilly's window
 <br>
