@@ -2,9 +2,8 @@
 - NOTE: this is an experimental/proof-of-concept feature, but still fully usable
 
 - helps you find hidden delve-passages by suggesting which checkpoint is the most likely to be connected to hidden nodes
-- normal mode: user marks surrounding checkpoints and hidden nodes on a grid-map, and the tool suggests possible solutions
-- advanced mode: the tool reads the in-game delve-map and suggests possible solutions
-- categories: experiment, proof-of-concept, UI-testing
+- normal mode: user marks the hidden nodes and surrounding checkpoints on a grid-map, and the tool suggests possible solutions
+- advanced mode: user marks the hidden nodes, and the tool reads the in-game delve-map and suggests possible solutions
 <br>
 
 ## User Interface & Settings
