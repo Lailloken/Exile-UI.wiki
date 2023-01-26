@@ -3,14 +3,14 @@
   - whether the inventory or stash is open
 
   - whether the player is accessing a full-screen interface
-  - whether the player is interacting with an NPC, and which one they are interacting with
+  - whether the player is interacting with an NPC
 
 - screen-checks provide this kind of information and expand the feature-set a tool can offer, while also improving user-experience
-  - the 'gamescreen' pixel-check allows Lailloken UI to automatically toggle its overlays and UI elements by adapting to what's happening on screen, removing the need for manual toggling by the user
+  - the 'gamescreen' pixel-check allows the tool to automatically toggle its overlays and UI elements by adapting to what's happening on screen, removing the need for manual toggling by the user
 
   - the integrated image-checks make a context-sensitive hotkey possible, i.e. accessing various features with a single hotkey (see [omni-key](https://github.com/Lailloken/Lailloken-UI/wiki/Omni-key))
 
-- NOTE: users of Windows versions older than 10 have to read BOTH 'usage' sections further below  
+- **NOTE: users of Windows versions older than 10 have to read BOTH 'usage' sections further below**  
 <br>
 
 ## User Interface
@@ -35,7 +35,7 @@ The screen-check configurator has its own section in the settings menu and conta
   - most features triggered by the omni-key require certain screen-checks to be set up
 
   - red highlighting indicates that setup by the user is required
-  - calibrating the 'gamescreen' pixel-check is pretty much mandatory since most features depend on it
+  - **calibrating the 'gamescreen' pixel-check is mandatory since most features depend on it**
 
 - if you're certain you won't be using a specific feature, disable its screen-check by clicking the 'disable:' checkbox
   - this will remove the red highlighting and thus no longer bother you
@@ -55,7 +55,7 @@ The screen-check configurator has its own section in the settings menu and conta
 - this is also a trouble-shooting feature which potentially enables the user to fix script-incompatibilities after game-updates on their own without having to wait for me to release an update
   - assuming the syndicate board gets updated in a mid-league patch, the betrayal screen-check will fail and its feature be unaccessible
 
-  - instead of having to wait for me to release an update, the user can recalibrate the screen-check and continue using Lailloken UI
+  - instead of having to wait for me to release an update, the user can recalibrate the screen-check and continue using the tool
 <br>
 
 ## Usage: Windows-versions older than 10
