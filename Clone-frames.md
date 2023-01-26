@@ -7,7 +7,7 @@
 <br>
 
 ## User Interface & Settings
-- this feature has no specific UI elements other than the individual frames set up by the user
+- this feature has no specific UI-elements other than the individual frames set up by the user
 
 - it has its own section in the settings menu, with UI and sub-feature options
 
