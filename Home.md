@@ -26,7 +26,7 @@ If (an aspect of) a feature is missing in the wiki, check the latest release not
 
 - most features are accessed via the 'omni-key' (default: middle mouse-button), a context-sensitive hotkey
 
-  - NOTE: if you have rebound item-highlighting (showing hidden loot on the ground, default: Alt) or bound something other than the character screen to the C-key in game, you'll have to go through additional setup in the omni-key section of the settings menu
+  - **NOTE: if you have rebound item-highlighting (showing hidden loot on the ground, default: Alt) or bound something other than the character screen to the C-key in game, you'll have to go through additional setup in the omni-key section of the settings menu**
 
 - the omni-key adapts to what is happening on screen, which requires a short setup in the screen-checks section for most features  
 ![image](https://user-images.githubusercontent.com/61888437/171606326-1b35c0b3-b537-46c3-b764-ee36d0c95d9c.png)  
@@ -59,9 +59,9 @@ If (an aspect of) a feature is missing in the wiki, check the latest release not
   - **long version**: the game-client behaves unpredictably at uncommon/custom resolutions, i.e. certain UI elements or icons render incorrectly under specific conditions, which bricks any feature that uses image recognition  
 ![PoE rendering](https://user-images.githubusercontent.com/61888437/155014538-2efe2be7-d766-4f49-8f08-247fa8883ab5.png)  
   (archnemesis inventory: same icon in two different inventory slots, clear differences around eyes and nose)
-  - these render inconsistencies caused the archnemesis feature to have a really bad user-experience at these resolutions, i.e. they frequently caused erroneous scan results, and the user had to invest much more time to get the feature to work somewhat consistently
-  - so to prevent this from happening in an image-recognition feature in the future, I have decided to 'gatekeep' supported resolutions in order to keep user-experience consistent across all resolutions
-  - users with uncommon/custom resolutions have to overcome a (minor) hurdle to use this tool, but then can do so without being locked out of future features or having a much worse user-experience
+    - these render inconsistencies caused the archnemesis feature to have a really bad user-experience at these resolutions, i.e. they frequently caused erroneous scan results, and the user had to invest much more time to get the feature to work somewhat consistently
+    - so to prevent this from happening in an image-recognition feature in the future, I have decided to 'gatekeep' supported resolutions in order to keep user-experience consistent across all resolutions
+    - users with uncommon/custom resolutions have to overcome a (minor) hurdle to use this tool but then can do so without being locked out of future features or having a much worse user-experience
 <br>
 
 - does it support windowed-mode?
