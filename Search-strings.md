@@ -1,43 +1,41 @@
-## User Interface
-![image](https://user-images.githubusercontent.com/61888437/174284485-81b1a6d1-08d3-47f2-8036-3379095d5c21.png)  
-
-The Search-strings feature has its own section in the settings menu which contains the following:
-- list of search-strings set up
-
-- checkboxes to enable/disable individual searches
-
-- button to add a new search-string
-***
 ## Feature Overview
-- create a context-menu for various search-fields in the game (e.g. vendor window, stash) with access to frequently-used search-strings  
-![image](https://user-images.githubusercontent.com/61888437/174285414-3578c1ea-0fc9-4fd8-b836-077074d8b95e.png)  
+- single-hotkey solution to access multiple search-strings for various search-fields in the game
 
-- activated by pressing the omni-key (default: middle mouse-button) while a supported window is open
-
-  - if only one search-string is set up for a specific window, the context-menu will not show and the search-string is immediately activated instead
-
+- currently supported: stash, vendors, Gwennen, bestiary index
+- create context-menus for individual in-game searches
 - simple search-strings: these shortcuts in the context-menus will simply paste a saved string into the search-field
-
 - advanced search-strings: the pasted strings can be altered by scrolling the mouse-wheel
-
   - number-values: scrolling will increase/decrease the number in the string "item level: 86" (pasted via a shortcut with the 'scrolling'-feature enabled)
 
   - sub-strings: scrolling will go through a list of sub-strings and paste them into the search-field
-***
+<br>
+
+## User Interface & Settings
+- this feature does not have any UI-elements apart from context-menus
+
+- general inputs:
+  - omni-key: triggers the context-menu (or search) when a supported in-game UI is open
+
+  - scroll-wheel: switches between sub-strings (if a search has been set up this way)
+
+- this feature has its own section in the settings menu where all strings are listed and new ones can be added
+<br>
+
 ## Requirements
 - each available use-case has an image-check that has to be set up in the settings menu in order to use this feature
-***
-## Usage: setting up a search
+<br>
+
+## Setup
 - click 'add string' to open the search-string configuration window  
 ![image](https://user-images.githubusercontent.com/61888437/174290218-4da4b64c-dde7-4526-b263-6b24232537b2.png)  
 
-  - name: how the shortcut will be displayed in the context-menu; has to be unique, otherwise an existing search with the same name will be overwritten (only use numbers and regular letters!)
+  - name: how the shortcut will be displayed in the context-menu; it has to be unique, otherwise an existing search with the same name will be overwritten (only use numbers and regular letters!)
 
   - use-cases: which search-field the shortcut will be available in
   - string 1: the string to be pasted when left-clicking the shortcut in the context-menu
   - string 2: the string to be pasted when right-clicking the shortcut in the context-menu
   - enable scrolling: whether the string uses advanced features activated by scrolling the mouse-wheel
-  - help button (?) with information
+  - help button with information
 <br>
 
 - example 1: search for unique items (simple search)  
@@ -69,21 +67,30 @@ NOTE: if you want to indicate that a search has a secondary string, use a capita
   - clicking the shortcut will paste the first sub-string in the list
 
   - scrolling down will paste the next sub-string in the list, scrolling up will paste the previous sub-string
-***
-## Usage: managing searches
+<br>
+
+## General Usage
+- context-menus are activated by pressing the omni-key (default: middle mouse-button) while a supported window is open
+
+  - if only one search-string is set up for a specific window, the context-menu will not show and the search-string is immediately activated instead
+<br>
+
+## Managing searches
 - right-clicking an entry in the list will show options to edit or delete it  
 ![image](https://user-images.githubusercontent.com/61888437/174293864-12913652-613c-4730-8621-4e80580359c3.png)  
 
 - long-clicking an entry will show a popup with information about the search  
 ![image](https://user-images.githubusercontent.com/61888437/174294283-8ddeb6c2-10c3-4b39-9740-5b7ac4ab6811.png)  
-***
+<br>
+
 ## Limitations: harvest
 - to access the context-menu for searches while harvest-crafting, you have to toggle the mini-map into the corner first
 
   - search-strings are only accessible when a window with a search-field and the inventory are open at the same time
 
-  - during a harvest encounter, both cannot be open at the same time; toggling the mini-map tricks the script into thinking the inventory is open
-***
+  - when accessing the harvest crafting-bench, both cannot be open at the same time; toggling the mini-map tricks the script into thinking the inventory is open
+<br>
+
 ## Remarks
 - this is an extension of the Gwennen regex-feature and the beastcrafting search
 
