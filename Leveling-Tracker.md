@@ -4,6 +4,7 @@
 - highlights gems and items from the build-guide in the vendor-window with a single hotkey-press
 - generates [search-strings](https://github.com/Lailloken/Lailloken-UI/wiki/Search-strings) to quickly bulk-buy every gem in the build-guide from vendors (for twink-leveling)
 - optional: tracks your level and notifies you when gems from the guide or manually-added items are ready to be equipped
+- optional: import screenshots of your PoB skilltree to access and overlay them on-demand while playing
 <br>
 
 ## User Interface & Settings
@@ -17,6 +18,7 @@
   - clicking the tracker button will show/hide the guide overlay
 
   - right-clicking the tracker button will show/hide the gear tracker
+  - optional holding the omni-key while the skilltree is open will display the overlay with PoB-skilltree screenshots
 
 - this feature has its own section in the settings menu, with UI and sub-feature settings
   - this is also where guides are imported
@@ -38,7 +40,7 @@
 - UI settings can be changed once a guide has been imported
 <br>
 
-## Dynamic leveling-guide: setup
+## Dynamic Leveling-guide: Setup
 - open [exile-leveling](https://heartofphos.github.io/exile-leveling/)
 
 - if you want to import a PoB-build with gems, click 'build' at the top of the UI and paste the code
@@ -50,7 +52,7 @@
 - tab into the game, open the LLK-UI settings menu, go to leveling tracker, and click 'import guide'
 <br>
 
-## Dynamic leveling-guide: usage
+## Dynamic Leveling-guide: Usage
 - after successfully importing a guide, you can left-click the toggle-button to hide/show the overlay:
 
   ![image](https://user-images.githubusercontent.com/61888437/184589813-90c09f12-af56-4ef9-917e-8bc39806c3aa.png)
@@ -75,7 +77,7 @@
 
 <br>
 
-## Gear tracker: info
+## Gear Tracker: Info
 ![image](https://user-images.githubusercontent.com/61888437/184586843-10fe30cb-1825-4d77-8927-62eef5b67505.png)
 
 - this is mainly designed around twink-leveling but can be used in different ways
@@ -87,7 +89,7 @@
 - importing a build via [exile-leveling](https://heartofphos.github.io/exile-leveling/) will automatically add all gems in that build to the tracker, so you don't have to do it manually
 <br>
 
-## Gear tracker: usage
+## Gear Tracker: Usage
 - this can be used without importing a guide/PoB-build beforehand
 
 - right-click the toggle-button to show/hide the gear-tracker panel:
@@ -131,7 +133,7 @@
 - unlike the leveling-guide overlay, this panel is not meant to be on screen all the time (only open it if the indicator shows that gear is ready)
 <br>
 
-## PoB gem notes
+## PoB Gem Notes
 - importing a guide with gems from exile-leveling will also import available notes on specific gems
 
   ![image](https://user-images.githubusercontent.com/61888437/206694951-de524bc2-d575-468e-be2f-d3c8547b1df9.png)
@@ -173,6 +175,49 @@
   - scroll down once: if gems are highlighted, buy them; if not, switch tabs again
 
   - repeat until every required gem has been bought
+<br>
+
+## Skilltree Overlay: Setup
+- open the settings menu, go to the screen-checks section, and correctly set up the 'skilltree' image-check
+
+- go to the 'leveling tracker' section in the settings menu
+- there are two methods of importing screenshots, both of which are accessed via the leveling tracker section of the settings menu
+![image](https://user-images.githubusercontent.com/61888437/215277697-348bba8d-428c-4e72-bc85-28a06ff9720b.png)
+
+- you can either click 'open skilltree-folder' to open the folder where screenshots are stored, and then put your own screenshots in there
+  - the image-files need to be in .jpg, .bmp, or .png format
+
+  - the file-name will also be the caption underneath the image in the overlay
+  - the images will be overlaid in 1:1 scaling: so if you download screenshots that are higher resolution than your screen, you'll have to edit and scale them down first
+
+- or you can check the box for a PoB 'integration', which enables screen-capping via the middle mouse-button in PoB:
+  - [Youtube clip](https://www.youtube.com/watch?v=zIrVZ_jBVKM)
+
+  - after capping an area, a setup-window with a preview and text-field will open
+  - the edit field underneath can be used to add a caption (it cannot be blank since this text will also be the file-name)
+  - the field will initially be filled with a sample caption/file-name (it's the number this image will take in the sequence)
+  - press ENTER to complete the import, or ESC to abort
+  - the image-files can be managed by opening the folder via the 'open skilltree-folder' button in the settings menu
+
+- **things to consider when naming/captioning**
+  - it's a good idea to include the masteries in the caption, as well as when to ascend (the video-clip above shows masteries)
+
+  - since the caption is also the file-name, you should always keep them short and to the point (there's a limit on how long a file-path can be)
+  - the overlay accesses the files alphabetically, so keep that in mind when naming them
+    - either include the sample text (when capping in PoB) in your customized caption, or use a consistent pattern (such as "act 1 - yadda yadda", "act 2 - bla bla", etc.)
+  - if numbers are a relevant factor for ordering, a zero has to be added before single-digit numbers so that they will be ordered 01, 02, 03, 04... 10, 11 instead of 1, 10, 11, 2, 3, 4... (even if it's not required in the Windows file-explorer)
+    - the strings "act X" and "actX" will automatically be converted to "act 0X" and "act0X" (as shown in the clip), the user has to take care of the rest
+<br>
+
+## Skilltree Overlay: Usage
+- holding the omni-key while the in-game skilltree is open will overlay screenshots onto the client
+![image](https://user-images.githubusercontent.com/61888437/215318439-fac25fa6-4538-47c0-8263-05ab72559426.png)
+  - underneath the screenshot, there's the caption that the user can adds during import and a gray bar that represents how close this image is to the end of the sequence
+
+  - releasing the omni-key will hide the overlay again
+  - right-clicks switch to the next image, long right-clicks to the previous one
+  - you can use the number-keys 1 to 0 to jump to specific images (1-10)
+  - the overlay will always open the image that was last viewed, and this also carries over between sessions
 <br>
 
 ## Remarks
