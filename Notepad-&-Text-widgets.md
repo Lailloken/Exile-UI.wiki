@@ -1,41 +1,37 @@
-## General Info
-- categories: QoL, planning, reminder
+## Feature Overview
+- a notepad that can be accessed while playing without having to alt-tab
 
-- description: a notepad to take notes, and text-widgets that can be used like sticky-notes
-
-  - the notepad text is saved and carries over between sessions
-
-- UI elements: notepad button ![notepad](https://user-images.githubusercontent.com/61888437/180990704-19861b27-6b77-414f-8825-ce133d4a457f.jpg), text-widgets
-
-  - the button and widgets can be placed anywhere within the client-window by dragging
+- free-floating text panels that can be used like sticky-notes
+- the text is saved automatically and carries over between sessions
 <br>
 
-## Requirements
-- none
+## User Interface & Settings
+- main UI-elements:
+  - notepad button ![notepad](https://user-images.githubusercontent.com/61888437/180990704-19861b27-6b77-414f-8825-ce133d4a457f.jpg) that can be place anywhere within the client-window by dragging
+
+  - notepad window & text widgets
+
+- general inputs:
+  - click the notepad button to show/hide the notepad window
+
+  - right-click the button while the window is open to access text-widget features
+  - press ESC to close the notepad window
+
+- this feature has its own section in the settings menu, with UI options
 <br>
 
 ## Setup
-- open the settings menu (by clicking the LLK-UI panel or typing .llk into chat)
-
-- go to the notepad section and enable the feature
+- open the settings menu, go to the notepad section, and enable the feature
 
 - a sample window will open which shows what the current text and widget settings look like
 
   - adjust widget-opacity, text size and color to your liking
 
-- the notepad button ![notepad](https://user-images.githubusercontent.com/61888437/180990704-19861b27-6b77-414f-8825-ce133d4a457f.jpg) can be resized in this menu as well
+- the notepad button can be resized in this menu as well
 <br>
 
-## Usage: inputs
-- clicking the notepad button will hide/show the notepad or widgets
-
-- right-clicking the button will toggle between notepad and widget mode
-
-- pressing ESC while the notepad is active will hide it
-<br>
-
-## Usage: general
-- the text is saved automatically whenever the window is toggled
+## Usage
+- the text is saved automatically whenever the window is toggled or closed
 
 - right-clicking the notepad button will turn the regular notepad window into a movable text-widget
 
