@@ -1,16 +1,20 @@
-## General Info
-- based on suggestions/requests by antoniocmf in [#50](https://github.com/Lailloken/Lailloken-UI/discussions/50), and GrimDawn-max in [#105](https://github.com/Lailloken/Lailloken-UI/discussions/105)
+## Feature Overview
+- collect and save mapping-related statistics (maps per day, net run-time, etc.)
 
-- categories: statistics, planning
+- the collected data can be viewed via the log viewer while playing, or be exported as .csv files
+- optional statistics to collect:
+  - side-content: lab trials, vaal side areas, abyss, etc.
+  - loot dropped in individual map-runs
+  - kill-count for individual map-runs
+<br>
 
-- description: tracker feature to log, view, and export mapping-related data
+## User Interface & Settings
+- main UI-elements:
+  - tracker button ![image](https://user-images.githubusercontent.com/61888437/198682587-038907a8-2292-4fdf-8731-21cc00e211a8.png) that can be placed anywhere within the client-window by dragging
 
-- UI elements: tracker button ![image](https://user-images.githubusercontent.com/61888437/198682587-038907a8-2292-4fdf-8731-21cc00e211a8.png), tracker panel ![image](https://user-images.githubusercontent.com/61888437/198683793-f9a550b6-8bef-4d62-9163-916eddc479d1.png)
+  - tracker panel (in the corner between exp-bar and inventory) & log viewer
 
-
-  - the button can be placed anywhere within the client-window by dragging
-
-  - the panel is located in the corner between inventory and exp-bar
+- this feature has its own section in the settings menu, with UI and sub-feature options
 <br>
 
 ## Requirements
@@ -20,17 +24,14 @@
 <br>
 
 ## Initial Setup
-![image](https://user-images.githubusercontent.com/61888437/198683051-2cf99af3-4c9d-40d0-b1ba-91eedfe7559b.png)
-
-- this feature has a section in the settings menu with UI, and optional feature settings
+- go the 'mapping tracker' section of the settings menu and enable the feature
 
 - after enabling this feature, the tracker button and panel will show at the bottom edge of the screen
 
   - button and font sizes are adjustable
 
   - the panel should be positioned in the corner between inventory and exp-bar, but there are pixel-offsets in the settings to correct it for certain resolutions and/or aspect ratios  
-    ![image](https://user-images.githubusercontent.com/61888437/198684532-ff9938fc-48c2-41b8-b39b-e6d7c54af74f.png)  
-
+    ![image](https://user-images.githubusercontent.com/61888437/198684532-ff9938fc-48c2-41b8-b39b-e6d7c54af74f.png)
 <br>
 
 ## General Usage
@@ -63,7 +64,7 @@
   - NOTE: always use this in the same location, e.g. disable it in your hideout, do whatever has to be done, return to your hideout and enable it again there; toggling it in one location, then again in another will desync the timer slightly and lead to bad data
 <br>
 
-## Loot tracking
+## Loot Tracking
 - if loot tracking is enabled, ctrl-clicked items will be listed in the tracker panel when stashing items  
   ![image](https://user-images.githubusercontent.com/61888437/198690318-48e9bdc2-05b1-4b5c-9d22-86516d02a953.png)
 
@@ -82,7 +83,7 @@
 - pressing ESC will restore the panel to the smaller size (the list will only be hidden, not deleted), adding more items will show the list again
 <br>
 
-## Kill tracking
+## Kill Tracking
 - NOTE: this feature cannot be automated since it would violate GGG's terms of service (TOS), so it is as streamlined as possible right now
 
 - when enabled, the map-tracker panel (the one with the map name and timer) will flash green after entering a new map
@@ -118,10 +119,9 @@
 <br>
 
 ## Remarks
-- as stated, this is based on requests/suggestions; the general map-tracker suggestion came in quite a while ago, but I hesitated because I didn't have enough ideas to make it a worthwhile feature
+- based on suggestions/requests by antoniocmf in [#50](https://github.com/Lailloken/Lailloken-UI/discussions/50), and GrimDawn-max in [#105](https://github.com/Lailloken/Lailloken-UI/discussions/105)
 
+- the general map-tracker suggestion came in quite a while ago, but I hesitated because I didn't have enough ideas to make it a worthwhile feature
 - having implemented a few features that use the client.txt-log as well as getting the loot-tracker request justified implementing this kind of tracker
-
 - I'm aware that there are established tools that do similar things, but the people who submitted the requests either couldn't use them anymore or found them lacking for their personal use-case; these tools also only use the client.txt and are therefore limited
-
 - for the time being, it tracks a limited set of extra game-content (abyss, lab trials, vaal areas), but I could implement ways of tracking every kind of content in the future if there's demand for that
