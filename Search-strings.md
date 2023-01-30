@@ -3,15 +3,12 @@
 
 - currently supported: stash, vendors, Gwennen, bestiary index
 - create context-menus for individual in-game searches
-- simple search-strings: these shortcuts in the context-menus will simply paste a saved string into the search-field
-- advanced search-strings: the pasted strings can be altered by scrolling the mouse-wheel
-  - number-values: scrolling will increase/decrease the number in the string "item level: 86" (pasted via a shortcut with the 'scrolling'-feature enabled)
-
-  - sub-strings: scrolling will go through a list of sub-strings and paste them into the search-field
+- simple search-strings: simply paste a saved string into the search-field
+- advanced search-strings: switch between multiple sub-strings via scrolling
 <br>
 
 ## User Interface & Settings
-- this feature does not have any UI-elements apart from context-menus
+- this feature does not have any UI-elements other than context-menus
 
 - general inputs:
   - omni-key: triggers the context-menu (or search) when a supported in-game UI is open
@@ -35,7 +32,6 @@
   - string 1: the string to be pasted when left-clicking the shortcut in the context-menu
   - string 2: the string to be pasted when right-clicking the shortcut in the context-menu
   - enable scrolling: whether the string uses advanced features activated by scrolling the mouse-wheel
-  - help button with information
 <br>
 
 - example 1: search for unique items (simple search)  
@@ -61,7 +57,7 @@ NOTE: if you want to indicate that a search has a secondary string, use a capita
   - scrolling down will decrease the number by 1 (and up increase it by 1) and paste the new string
 <br>
 
-- example 4: search with sub-strings  
+- example 4: search with multiple sub-strings  
 ![image](https://user-images.githubusercontent.com/61888437/174293324-9df9a2ba-85e5-42aa-90e1-50f12a3fc6f8.png)  
 
   - clicking the shortcut will paste the first sub-string in the list
