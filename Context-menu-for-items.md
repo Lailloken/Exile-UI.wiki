@@ -7,6 +7,7 @@
 
   - poe.db: the item's ilvl can be pasted into search-fields, and cluster-jewel types can be quick-searched by pressing F3
   - craft of exile: the item's advanced item-info can be pasted into the import-window
+  - vilsol's timeless jewel calculator: the necessary information will be copied and filled in automatically
 <br>
 
 ## Remarks
