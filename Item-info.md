@@ -206,9 +206,15 @@
 
   - if you want to use a good off-stat item that you just found, this info can help you gauge how much defense you'll lose doing so
 
-- with uniques, this row will show the quality of the item's base defense-stats (the one that is re-rolled with sacred orbs)
+- this row will show the quality of the item's base defense-stats (the one that is re-rolled with sacred orbs)
 
-  ![image](https://user-images.githubusercontent.com/61888437/212052215-7a627336-5272-46f6-ac39-328796df011a.png)
+| ![image](https://user-images.githubusercontent.com/61888437/216639880-f243fd4c-a79c-4b11-b73d-ecbe2a2261fd.png) | ![image](https://user-images.githubusercontent.com/61888437/212052215-7a627336-5272-46f6-ac39-328796df011a.png) |
+|---|---|
+
+- it also shows anoint-recipes for anointed amulets
+
+| ![image](https://user-images.githubusercontent.com/61888437/216636639-8fa4c7a7-eb44-44cc-8f4a-16f480b0862b.png) | ![image](https://user-images.githubusercontent.com/61888437/216636610-9eeccc7e-5911-4171-b911-9ac8f4a08d97.png) |
+|---|---|
 <br>
 
 ## Global Rules and Overrides
