@@ -35,7 +35,7 @@
 <br>
 
 ## Custom PoE keybinds (ALT & C)
-- if 'highlight items and objects' is not bound to ALT, the omni-key cannot read advanced mod descriptions from items, which affects many item-related features
+- if 'show advanced item descriptions' is not bound to ALT, the omni-key cannot read advanced mod descriptions from items, which affects many item-related features
 
   - v1.27.2 implemented a workaround with which users can specify which key the highlighting is bound to
 
