@@ -13,7 +13,6 @@
   - map-mod customization panel
 
 - this feature has its own section in the settings menu, with UI and customization options
-- accessing the map-info section in the settings menu will trigger the panel and load a sample map (or, if present, a map from the clipboard) for preview purposes
 <br>
 
 ## Requirements
