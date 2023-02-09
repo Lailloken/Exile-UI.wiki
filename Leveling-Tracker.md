@@ -181,7 +181,7 @@
 - open the settings menu, go to the screen-checks section, and correctly set up the 'skilltree' image-check
 
 - go to the 'leveling tracker' section in the settings menu
-- there are two methods of importing screenshots, both of which are accessed via the leveling tracker section of the settings menu
+- there are two methods of importing screenshots, both of which are accessed via the leveling tracker section of the settings menu  
 ![image](https://user-images.githubusercontent.com/61888437/215277697-348bba8d-428c-4e72-bc85-28a06ff9720b.png)
 
 - you can either click 'open skilltree-folder' to open the folder where screenshots are stored, and then put your own screenshots in there
