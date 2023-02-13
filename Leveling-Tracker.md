@@ -191,26 +191,29 @@
   - the images will be overlaid in 1:1 scaling: so if you download screenshots that are higher resolution than your screen, you'll have to edit and scale them down first
 
 - or you can check the box for a PoB 'integration', which enables screen-capping via the middle mouse-button in PoB:
-  - [Youtube clip](https://www.youtube.com/watch?v=zIrVZ_jBVKM)
+  - [Youtube clip](https://www.youtube.com/watch?v=ooxinrNiVmU)
 
   - after capping an area, a setup-window with a preview and text-field will open
   - the edit field underneath can be used to add a caption (it cannot be blank since this text will also be the file-name)
   - the field will initially be filled with a sample caption/file-name (it's the number this image will take in the sequence)
+  - the field also has a drop-down list that can be used to save the screen-cap with an existing caption/file-name, or to specifically save it as an ascendancy skilltree
+  - right-clicking an entry in the drop-down list will delete the specific screenshot and remove the entry (except lab entries)
+  - the screen-cap can be cropped before saving: left-clicking the preview-image sets the top-left corner of the cropping area, right-clicking the bottom-right corner
   - press ENTER to complete the import, or ESC to abort
   - the image-files can be managed by opening the folder via the 'open skilltree-folder' button in the settings menu
 
 - **things to consider when naming/captioning**
-  - it's a good idea to include the masteries in the caption, as well as when to ascend (the video-clip above shows masteries)
+  - it's a good idea to include the masteries in the caption (the video-clip above shows an example)
 
   - since the caption is also the file-name, you should always keep them short and to the point (there's a limit on how long a file-path can be)
   - the overlay accesses the files alphabetically, so keep that in mind when naming them
-    - either include the sample text (when capping in PoB) in your customized caption, or use a consistent pattern (such as "act 1 - yadda yadda", "act 2 - bla bla", etc.)
+    - either include the sample text ([xx], when capping in PoB) in your customized caption, or use a consistent pattern (such as "act 1 - yadda yadda", "act 2 - bla bla", etc.)
   - if numbers are a relevant factor for ordering, a zero has to be added before single-digit numbers so that they will be ordered 01, 02, 03, 04... 10, 11 instead of 1, 10, 11, 2, 3, 4... (even if it's not required in the Windows file-explorer)
     - the strings "act X" and "actX" will automatically be converted to "act 0X" and "act0X" (as shown in the clip), the user has to take care of the rest
 <br>
 
 ## Skilltree Overlay: Usage
-- holding the omni-key while the in-game skilltree is open will overlay screenshots onto the client
+- holding the omni-key while the in-game skilltree is open will overlay screenshots onto the client, as well as an icon-group with lab icons at the bottom-edge of the client
 ![image](https://user-images.githubusercontent.com/61888437/215318439-fac25fa6-4538-47c0-8263-05ab72559426.png)
   - underneath the screenshot, there's the caption that the user can adds during import and a gray bar that represents how close this image is to the end of the sequence
 
@@ -218,6 +221,7 @@
   - right-clicks switch to the next image, long right-clicks to the previous one
   - you can use the number-keys 1 to 0 to jump to specific images (1-10)
   - the overlay will always open the image that was last viewed, and this also carries over between sessions
+  - hovering over the lab-icons will display the corresponding ascendancy skilltree
 <br>
 
 ## Remarks
