@@ -1,32 +1,53 @@
 ## Feature Overview
-![image](https://user-images.githubusercontent.com/61888437/169351630-d4cbb24f-e377-45c7-8a81-a9e0615a3fa0.png)  
+![image](https://user-images.githubusercontent.com/61888437/219877353-6b8a56b9-ae3c-4470-98c6-05f298d0ace3.png)  
 
 - overlays an image of the lab-layout onto the client
 
-- a marker can be placed on the layout as a reminder where you currently are
+- optional: tracks your current position and marks completed rooms
 <br>
 
 ## Setup
 - this feature is accessible in two ways:
-  - type .lab into the in-game chat window
+  - hold TAB while you are in the lab or Aspirants' Plaza, then click the small icon in the top-left corner of the overlay
 
-  - use the context menu of an offering to the goddess (or the upgraded versions)
-
-  - **important: don't skip this step because it initiates further setup steps**
+  - use the context menu of a lab-offering
 
 - either way will open poelab.com in your browser
+  - choose the desired layout, right-click the image, and click "copy image" (a notification tooltip will pop up if the import was successful)  
+![image](https://user-images.githubusercontent.com/61888437/219871473-72915348-e309-485d-993d-f32d1c087f04.png)
 
-  - choose the desired layout, right-click the image, and click "copy image"  
-![image](https://user-images.githubusercontent.com/61888437/169351188-d07cf943-2aae-4ada-9a5d-c7226e35e631.png)
-
-- tab back into the game and long-press the TAB-key; the overlay should now be displayed
+  - optional: right-click the 'lab compass file' link underneath the image and click 'copy link address' (a notification tooltip will pop up if the import was successful)  
+  ![image](https://user-images.githubusercontent.com/61888437/219876488-bfb3b52f-54da-489f-b20c-c91ca8229fbc.png)
+<br>
 
 ## Usage
-- the overlay is toggled by long-pressing TAB
+- the overlay is displayed while holding down TAB
 
-- clicking the image will place a marker which can be used to track your current position
+- if the compass-file was imported, colored squares will be placed on the overlay as you progress through the lab  
+  ![image](https://user-images.githubusercontent.com/61888437/219871866-98460a45-06c0-4103-8898-44882052face.png)
+  - the purple square shows your current location, the green ones show the rooms you have previously entered
 
-- when you're done running labs, type .lab to unbind tab and remove the overlay
+  - the overlay also shows abbreviations of the neighboring rooms, which may be helpful in specific, obscure layouts
+  - example-situation in the image above:
+    - upon entering the room, you know the shortest path to the boss-room is in the north-east and has the name "ES WA" (estate walkways)
+
+    - depending on the room-layout, you may find the north exit first even though you seemingly took the right/east-most path that was available
+    - since you know you're looking for "ES WA", you don't have to check the floor plan in front of the exit to double-check if the exit leads to the boss-room
+
+- the small icon in the top-left corner of the overlay changes its color depending on which features are available
+  - red: neither image- nor compass-file have been imported
+
+  - yellow: only the image-file has been imported, tracking is unavailable
+  - green: both image and tracking are available
+<br>
+
+## Lab-tracking: Limitation (restarting script mid-run)
+- if you ever have to restart the script during a lab-run, tracking may 'desync' depending on the daily layout
+
+- the tracker will highlight the current room incorrectly, or jump back and forth between earlier rooms
+- this behavior can be fixed by continuously re-entering the next aspirant's trial (the outer room, not the boss-room itself) until the current-room marker is on the correct aspirant's trial
+  - this will only make the tracker catch up with your current position, not re-trace your previous route
+<br>
 
 ## Remarks
 - minor QoL feature born from my hatred towards alt-tabbing, and my dysfunctional sense of direction when navigating lab
