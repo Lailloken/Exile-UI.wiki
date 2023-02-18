@@ -21,7 +21,7 @@
 <br>
 
 ## Usage
-- the overlay is displayed while holding down TAB
+- the overlay is displayed while holding down TAB while being in the lab or Aspirants' Plaza
 
 - if the compass-file was imported, colored squares will be placed on the overlay as you progress through the lab  
   ![image](https://user-images.githubusercontent.com/61888437/219871866-98460a45-06c0-4103-8898-44882052face.png)
