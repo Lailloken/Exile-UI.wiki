@@ -32,7 +32,7 @@
     - upon entering the room, you know the shortest path to the boss-room is in the north-east and has the name "ES WA" (estate walkways)
 
     - depending on the room-layout, you may find the north exit first even though you seemingly took the right/east-most path that was available
-    - since you know you're looking for "ES WA", you don't have to check the floor plan in front of the exit to double-check if the exit leads to the boss-room
+    - since you know you're looking for "ES WA", you don't have to check the floor plan in front of the exit to double-check if the exit leads to the shorter of the two paths
 
 - the small icon in the top-left corner of the overlay changes its color depending on which features are available
   - red: neither image- nor compass-file have been imported
