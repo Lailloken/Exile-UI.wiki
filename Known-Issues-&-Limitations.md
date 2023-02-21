@@ -1,5 +1,5 @@
 ## Clicking
-- some mouse drivers/software may cause problems with (hold-)clicking UI elements
+- some mouse drivers/software may cause problems with (long-)clicking UI elements
 
 - if issues like these occur on your system, you will have to disable or close your mouse software to continue using this tool
 <br>
