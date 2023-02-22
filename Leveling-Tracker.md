@@ -18,6 +18,7 @@
   - clicking the tracker button will show/hide the guide overlay
 
   - right-clicking the tracker button will show/hide the gear tracker
+  - holding TAB when a step in the guide is tagged with [img] will display an illustration of what is described
   - optional holding the omni-key while the skilltree is open will display the overlay with PoB-skilltree screenshots
 
 - this feature has its own section in the settings menu, with UI and sub-feature settings
