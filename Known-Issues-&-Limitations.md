@@ -18,7 +18,7 @@
   - in the [settings] section, add/edit the following line with the desired file-path: PoE config-file="X:\some file path\Path of Exile\production_Config.ini"
 <br>
 
-## Error message: "couldn't create some required folders"
+## Error message: "write-permission issues"
 - this message appears if the script has insufficient write-permissions in the current location
 
 - the first possible solution is to move the script to a different folder or to run it as administrator
