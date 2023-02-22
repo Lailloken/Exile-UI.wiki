@@ -51,3 +51,6 @@
 
 ## Remarks
 - minor QoL feature born from my hatred towards alt-tabbing, and my dysfunctional sense of direction when navigating lab
+- this is simply for casual lab-running and not to be compared with the lab compass (feature-wise)
+  - I don't think a sub-feature in my tool can compete with a full-fledged single-purpose tool (without straight up copying what it does)
+  - theoretically, there is room for expansion, but I'm not much of a lab-runner, so it would mostly boil down to copying what the compass-tool does (which I'm not interested in)
