@@ -137,7 +137,7 @@
 
   - hold shift, right-click a stack of wisdom scrolls, left-click an item to identify it and to trigger the tooltip
 
-  - right-clicking (after the initial wisdom-scroll right-click) will place a red marker underneath the cursor, highlighting the identified item as 'vendor-junk'
+  - right-clicking (after the initial wisdom-scroll right-click) will place a red marker underneath the cursor in order to mark an item as 'vendor-trash' or 'usable' (the latter usually involves fewer clicks)
 
   - the tooltip will automatically hide after releasing the shift-key
 
