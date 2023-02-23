@@ -19,6 +19,7 @@
 
 ## User Interface & Settings
 - optional UI-element: red markers that can be placed while shift-clicking wisdom scrolls on items
+  - these can be placed via right-clicks while the shift-trigger is active
 
 - this feature has its own section in the settings menu, with UI and sub-feature options
 <br>
