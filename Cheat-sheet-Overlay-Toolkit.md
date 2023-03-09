@@ -11,7 +11,7 @@
 - this feature has its own section in the settings menu, with UI and sub-feature options as well as interfaces for managing cheat-sheets
 
 - feature-specific hotkeys:
-  - arrow keys: move overlays across the screen
+  - arrow keys: move image-based overlays across the screen
 
   - F1/F2/F3: reduce/increase/reset overlay-size
   - space: reset segmented image-overlay, reset advanced-overlay highlighting
@@ -19,7 +19,7 @@
 <br>
 
 ## Setup: General
-**Using Sanctum and Betrayal as examples, the following sections will show how to set up these overlays, the different types, and how to use them. These steps can be used for other mechanics as well, simply by replacing the league-specific elements.**
+**Using Sanctum and Betrayal as examples, the following sections will show the different overlay types, how to set them up, and how to use them. These steps can be used for other mechanics as well, simply by replacing the league-specific elements.**
 <br>
 <br>
 
