@@ -157,6 +157,7 @@
 
 - advanced overlays rely on additional screen-checks because they are specific to individual "objects" in the game
   - instead of displaying, for example, a whole table of information, these only show information for one specific entry (Sanctum example: one room)
+
   - these objects have to be compiled in a list
 
 - right-click an advanced overlay in the list of available sheets, then click 'edit'
