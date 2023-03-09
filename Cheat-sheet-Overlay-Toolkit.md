@@ -122,7 +122,9 @@
 ![Untitled 3](https://user-images.githubusercontent.com/61888437/223770360-184583a1-d0d9-4118-bf9a-906fbbe51b19.png)
   - if you now press the overlay-hotkey while the sanctum map is open, the overlay will activate but only show the header (image 00)
 
-  - pressing the number-keys 1 to 4 will add the corresponding images to the overlay, which means that only the most relevant information will be on display (thus making the overlay more compact)
+  - pressing the number-keys 1 to 4 will add the corresponding images to the overlay, which means that only the most relevant information will be on display (thus making the overlay more compact)  
+    ![image](https://user-images.githubusercontent.com/61888437/223989700-be04b5f4-9a41-42a0-b7f7-446a924f9dc1.png)
+    ![image](https://user-images.githubusercontent.com/61888437/223989792-fc58f053-2bc4-4ae7-a80d-65e8eee766ea.png)
   - pressing space will reset the overlay to only show the header
   - holding TAB will temporarily show the whole image (until released, then revert to the previous selection)
 <br>
