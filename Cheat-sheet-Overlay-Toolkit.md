@@ -206,6 +206,7 @@
   - this differs from the normal activation in that this quick-access doesn't allow for repositioning or resizing the overlay
   - in simple terms: it shows the previous overlay again, for the duration of the key-press
   - image-overlays will be shown in the position you have set up, advanced ones will show at the top edge of the screen
+  - pressing SPACE in this mode will clear the TAB-key and disable the quick-access until the next overlay activation
 <br>
 
 ## Remarks
