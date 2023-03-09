@@ -88,7 +88,7 @@
   - size and position settings are saved and persist across sessions
 
 - if multiple slots have images loaded into them, there are different ways to access and switch between them while the overlay is active: 
-  - pressing the corresponding number-key of the slot (or a letter-key that can optionally be assigned)
+  - pressing a number-key that corresponds to a given slot (or a letter-key that can optionally be assigned)
 
   - right-clicks will switch to the next slot, long right-clicks to the previous one
 <br>
