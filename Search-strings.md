@@ -1,3 +1,5 @@
+** Out of date. Refer to [these release notes](https://github.com/Lailloken/Lailloken-UI/releases/tag/v1.30.1) **
+
 ## Feature Overview
 - single-hotkey solution to access multiple search-strings for various search-fields in the game
 
