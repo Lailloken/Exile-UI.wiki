@@ -10,14 +10,14 @@
 - this feature does not have any UI-elements other than context-menus
 
 - general inputs:
-  - omni-key: triggers the context-menu (or search) when a supported in-game UI is open
+  - omni-key: triggers the context-menu (or search) when a specific in-game UI is open
 
-  - scroll-wheel: switches between sub-strings (if a search has been set up this way)
+  - scroll-wheel: switches between sub-strings, or modifies a number (if a search has been set up this way)
 
 - this feature has its own section in the settings menu where all searches are listed and new ones can be added
 <br>
 
-## Setup: General
+## Setup: Simple Searches
 - in-game searches have to be set up in the settings menu before the script can access their corresponding strings
   - in this example, search-strings for Gwennen's gamble window will be set up
 
@@ -26,7 +26,7 @@
   ![image](https://user-images.githubusercontent.com/61888437/227710553-b16c1bf7-60b4-4858-a809-0e140a55605d.png)
 
   - after entering a name and pressing enter, the new search will be added to the list at the top of the settings menu  
-  ![image](https://user-images.githubusercontent.com/61888437/227710565-3e7d2e1b-5584-4373-b87d-62f4422fa374.png)
+  ![image](https://user-images.githubusercontent.com/61888437/227713372-52fe87b2-21c0-45e6-94ec-8de3aedbf050.png)
 
 - each search has a built-in screen-check that reads the screen whenever the omni-key is pressed in order to find a specific UI-element
   - this screen-check has to be calibrated, otherwise the search will not be active (represented by red highlighting)
@@ -46,7 +46,7 @@
   - this is where you add entries to the context-menu of that search, i.e. the menu that will pop up when pressing the omni-key
   - enter a name into the edit-field and press enter to add a new entry to the list (which will appear above)  
   ![image](https://user-images.githubusercontent.com/61888437/227711048-065054df-b6c7-4df5-9d1a-12cb86dbe137.png)
-  - click an entry to make the big edit-field on the right accessible, then paste the string(s) you want to use into it  
+  - click an entry to make the big edit-field on the right accessible, then paste the string you want to use into it  
   ![image](https://user-images.githubusercontent.com/61888437/227711218-b26f6ff8-f444-4fc9-b528-a5ed601974cf.png)
 
 - pressing the omni-key while Gwennen's gamble window is on screen should now activate the search-strings feature
