@@ -188,7 +188,8 @@
 - you can either click 'open skilltree-folder' to open the folder where screenshots are stored, and then put your own screenshots in there
   - the image-files need to be in .jpg, .bmp, or .png format
 
-  - the file-name will also be the caption underneath the image in the overlay
+  - for sorting purposes, file names should start with "[XX] " (make sure to include a 0 if the number is single-digit: 01, 02, 03 ... 09, 10, 11, etc.)
+  - the file-name will also be the caption underneath the image in the overlay, but the "[XX] " will be automatically omitted
   - the images will be overlaid in 1:1 scaling: so if you download screenshots that are higher resolution than your screen, you'll have to edit and scale them down first
 
 - or you can check the box for a PoB 'integration', which enables screen-capping via the middle mouse-button in PoB:
