@@ -149,6 +149,7 @@
 - upon importing a guide that contains gems, a string for the [search-strings](https://github.com/Lailloken/Lailloken-UI/wiki/Search-strings) feature will be generated and saved
 
   - this string highlights all required gems for an imported build in the vendor window
+
   - this is meant to be used for pre-/bulk-purchasing gems when starting a new character (or when switching guides halfway through)
 
 - the "search-strings" section of the settings menu will have a new search entry for "hideout Lilly" which has to be calibrated and tested first
@@ -156,10 +157,10 @@
 <br>
 
 ## Gem search-strings: usage
-- omni-clicking when Lilly's gem window is open will paste the search-string into the search-field
+- pressing the omni-key when Lilly's gem window is open will paste the search-string into the search-field
 
 - this search-string will highlight gems for each individual gem-tab in the vendor window in sequence
-  - open the first vendor-tab and press the omni-key (click 'tracker gems' if the context-menu opens)
+  - open the first vendor-tab and press the omni-key
 
   - if gems are highlighted, buy them; if none are highlighted, switch vendor-tabs until you find highlighted gems and buy them
   - scroll down once: if gems are highlighted, buy them; if not, switch tabs again
