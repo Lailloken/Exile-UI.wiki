@@ -148,33 +148,21 @@
 ## Gem search-strings: info
 - upon importing a guide that contains gems, a string for the [search-strings](https://github.com/Lailloken/Lailloken-UI/wiki/Search-strings) feature will be generated and saved
 
-- this string highlights all required gems for an imported build in the vendor window
-- this is meant to be used for pre-/bulk-purchasing gems when starting a new character, or when switching guides halfway through
-<br>
+  - this string highlights all required gems for an imported build in the vendor window
+  - this is meant to be used for pre-/bulk-purchasing gems when starting a new character (or when switching guides halfway through)
 
-## Gem search-strings: setup
-- the [search-strings](https://github.com/Lailloken/Lailloken-UI/wiki/Search-strings) feature requires the 'vendor' image-check to be set up (limitation: Hideout-Lilly and Campaign-Lilly use different vendor windows)
-
-  - if you also use the search-strings feature for general vendors, you'll have to buy gems from Campaign-Lilly when using the tracker-gems string
-
-  - if you don't use search-strings for general vendors, you can calibrate the 'vendor' image-check with Hideout-Lilly's window
+- the "search-strings" section of the settings menu will have a new search entry for "hideout Lilly" which has to be calibrated and tested first
+  - if you need to access this gem-string before having unlocked Lilly in your hideout, simply calibrate it using a regular vendor (and then disable the "hideout Lilly" search again until you have unlocked her, otherwise regular vendor strings may clash with it)
 <br>
 
 ## Gem search-strings: usage
-- when importing a guide for a build with gem information via [exile-leveling](https://heartofphos.github.io/exile-leveling/), an advanced search-string with all gems will be created automatically
-
-- omni-clicking when a vendor-window is open will show the 'tracker gems' option in the context-menu (or execute it immediately if no other search-string is enabled):
-
-  ![image](https://user-images.githubusercontent.com/61888437/184497751-1323e998-248a-4b15-930f-a2ba008da0e4.png)
+- omni-clicking when Lilly's gem window is open will paste the search-string into the search-field
 
 - this search-string will highlight gems for each individual gem-tab in the vendor window in sequence
-
   - open the first vendor-tab and press the omni-key (click 'tracker gems' if the context-menu opens)
 
   - if gems are highlighted, buy them; if none are highlighted, switch vendor-tabs until you find highlighted gems and buy them
-
   - scroll down once: if gems are highlighted, buy them; if not, switch tabs again
-
   - repeat until every required gem has been bought
 <br>
 
@@ -182,7 +170,7 @@
 - open the settings menu, go to the screen-checks section, and correctly set up the 'skilltree' image-check
 
 - go to the 'leveling tracker' section in the settings menu
-- there are two methods of importing screenshots, both of which are accessed via the leveling tracker section of the settings menu  
+- there are two methods of importing screenshots  
 ![image](https://user-images.githubusercontent.com/61888437/215277697-348bba8d-428c-4e72-bc85-28a06ff9720b.png)
 
 - you can either click 'open skilltree-folder' to open the folder where screenshots are stored, and then put your own screenshots in there
