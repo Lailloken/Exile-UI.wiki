@@ -1,55 +1,71 @@
 ## Feature Overview
-* streamlined presentation of map information for quicker scanning and better overview
+- streamlined presentation of map information for quicker scanning and better overview
 
-* map mods can be individually customized and hidden
-* the panel is click-through, i.e. clicks will not be blocked
-* the panel can be freely positioned anywhere on the screen  
+- map mods can be individually customized or hidden
+- the panel can be hotkey-toggled to quickly re-check map-mods while mapping
+- optional: re-rolling maps by shift-clicking chaos orbs will automatically refresh the tooltip
 <br>
 
 ## User Interface & Settings
 - main UI-elements:
-  - map-info panel divided into two parts
+  - map-info tooltip: accessed via omni-clicking (default: middle mouse) a map
 
-  - map-mod customization panel
+  - map-info panel: accessed via double-tapping and holding down ALT
 
 - this feature has its own section in the settings menu, with UI and customization options
 <br>
 
-## Requirements
-* the 'gamescreen' pixel-check has to be set up in the settings menu in order to use this feature  
-<br>
-
 ## Setup
-* navigate to the map-info section in the settings menu and customize the font-size and opacity to your liking
+- navigate to the map-info section in the settings menu and enable the feature
 
-* to load a map, hover over it and press the omni-key (default: middle mouse)
-* you can customize the loaded map mods by right-clicking the smaller of the two sections within the panel  
-![image](https://user-images.githubusercontent.com/61888437/171821952-1fdc5bef-3b7a-4054-b99a-274fb51ed329.png) 
-![image](https://user-images.githubusercontent.com/61888437/171822216-db14acce-9330-424a-b11b-579329c8798f.png)  
-  * a panel with the mods will appear where you can assign difficulty values to each mod
+- the text-size can be modified by clicking the "-", "R", or "+" buttons
+  - clicking the buttons will show the map-info tooltip above the cursor with the current size-settings
 
-  * assigning 0 will hide the mod from now on, 1 will show it in white, 2 in yellow, 3 in red, and 4 in purple
-  * this window closes by pressing the ESC-key
-  * tip: you can tab between the number fields for faster input
-* left-clicking the smaller section will toggle the mod-list, similar to how the in-game mod-list can be toggled  
+  - change the size until it meets your preferences, then press ESC to close it
+
+- font-colors can also be changed from here
+  - copy an RGB-hexcode into the clipboard, then click one of the five buttons to apply it to that text-type
 <br>
 
-things to consider:
-* every map mod can be customized to suit your build's characteristics
+## General Use
+- omni-clicking a map will show the map-info tooltip above the cursor
 
-* it's up to you how to tier the mods and how many tiers you use
-  * for example: 4 could be for impossible mods, 3 for hard ones, 2 for medium ones, and 1 for normal ones
+- the individual map-mods can be highlighted with different colors
+  - hold left-click on a mod, then press keys 1-4 to apply the corresponding color set up in the settings menu
 
-  * you can also choose to only use three tiers  
+  - it's up to the user to decide how many colors to use, i.e. it's not necessary to use all 4
+  - right-click a mod to strike it out and ignore it (if it doesn't affect your current build)
+
+- pressing ESC will close the tooltip
+- from now on, double-tapping ALT and holding it will show the map-info panel on the right side of the screen
+  - mods that have been ignored will no longer be shown
+
+  - the panel is no longer clickable, which also means the mods' highlighting cannot be modified
 <br>
 
-## Management
-![image](https://user-images.githubusercontent.com/61888437/171823111-068270b6-45e7-4772-b49a-64b29868b29b.png)  
-use the search bar in the settings menu to look up map mods and customize their presentation
+## Tooltip/Panel Structure
+- the map-mods will be grouped according to their effect
+  - currently implemented groups: player, monsters, bosses, area, heist
 
-* this search uses the original wording of map mods as they are in the game  
+- the mods will be ordered by descending difficulty/rank (4 -> 1, the keys pressed to apply highlighting)
+  - ignored mods will always be listed at the bottom of each group, and they will also be ordered by descending difficulty/rank
+
+- the bottom of the tooltip/panel shows a summary of a map's mod-count, quantity, rarity, and pack-size, as well as a color spectrum to represent overall difficulty  
+![image](https://user-images.githubusercontent.com/61888437/229165864-e7a25090-9b95-4178-b2e9-98ecdec7f42d.png)  
+  - this can be used while re-rolling maps in order to determine a map's "juice" and difficulty at a glance
+
+- the color spectrum differs slightly between tooltip and panel mode
+  - in panel mode, the spectrum will only represent mods that are on display (i.e. not ignored)
+
+  - in tooltip mode, the spectrum will exclude ignored difficulty/rank 1 and 2 mods but still show ignored 3 and 4 mods with additional highlighting  
+  ![image](https://user-images.githubusercontent.com/61888437/229171513-b8cbca9b-52c8-4a61-a8e5-a7c1b62b7dc1.png)
+  - this difference ensures that potential "brick" mods are not overlooked while re-rolling maps after switching builds and not having adapted the highlighting yet
+
+- changes to ordering and the color spectrum will take effect the next time the map-info is refreshed (either by omni-clicking the map again or by double-tapping ALT)
 <br>
 
 ## Remarks
-* this is inspired by a community mockup that had been posted in the past and was brought up again shortly before the launch of sentinel
-* I also don't like how the in-game panel sometimes blocks a significant part of the screen
+- this is inspired by a community mockup that had been posted in the past and was brought up again shortly before the launch of sentinel
+
+- I also don't like how the in-game panel sometimes blocks a significant part of the screen, and how it can't be toggled more quickly/easily
+- I sometimes want to re-check the boss-mods when approaching the arena after a long/tedious map-layout
