@@ -179,6 +179,7 @@
 
   - for sorting purposes, file names should start with "[XX] " (make sure to include a 0 if the number is single-digit: 01, 02, 03 ... 09, 10, 11, etc.)
   - the file-name will also be the caption underneath the image in the overlay, but the "[XX] " will be automatically omitted
+  - images of ascendancy-trees need to be named "[labX]" (you can add up to 5; the fifth is for potential end-game respecs)
   - the images will be overlaid in 1:1 scaling: so if you download screenshots that are higher resolution than your screen, you'll have to edit and scale them down first
 
 - or you can check the box for a PoB 'integration', which enables screen-capping via the middle mouse-button in PoB:
