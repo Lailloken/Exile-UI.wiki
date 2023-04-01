@@ -2,8 +2,8 @@
 - tracks your campaign-progress and dynamically overlays leveling-guides generated via [exile-leveling](https://heartofphos.github.io/exile-leveling/) created by [HeartofPhos](https://github.com/HeartofPhos) onto the game-client
 
 - highlights gems and items from the build-guide in the vendor-window with a single hotkey-press
-- generates [search-strings](https://github.com/Lailloken/Lailloken-UI/wiki/Search-strings) to quickly bulk-buy every gem in the build-guide from vendors (for twink-leveling)
-- optional: tracks your level and notifies you when gems from the guide or manually-added items are ready to be equipped
+- generates [search-strings](https://github.com/Lailloken/Lailloken-UI/wiki/Search-strings) to quickly bulk-buy every gem in the build-guide from vendors (primarily for twink-leveling)
+- optional: tracks your level and notifies you when gems from the guide or manually-added items are ready to be equipped (primarily designed for twink-leveling)
 - optional: import screenshots of your PoB skilltree to access and overlay them on-demand while playing
 <br>
 
