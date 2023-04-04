@@ -168,7 +168,8 @@
 <br>
 
 ## Skilltree Overlay: Setup
-- open the settings menu, go to the screen-checks section, and correctly set up the 'skilltree' image-check
+- **open the settings menu, go to the screen-checks section, and correctly set up the 'skilltree' image-check**
+  - this step is necessary, otherwise the omni-key will not trigger the overlay
 
 - go to the 'leveling tracker' section in the settings menu
 - there are two methods of importing screenshots  
