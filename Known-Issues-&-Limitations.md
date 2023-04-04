@@ -18,6 +18,12 @@
   - in the [settings] section, add/edit the following line with the desired file-path: PoE config-file="X:\some file path\Path of Exile\production_Config.ini"
 <br>
 
+## Item-info Tooltip: Overlay vanishes after a split-second
+- the tooltip automatically closes whenever the inventory is closed
+
+- if it vanishes even though the inventory is open, the pixel-check for the inventory has to be recalibrated in the "screen-checks" section of the settings menu
+<br>
+
 ## Error message: write-permission issues
 - this message appears if the script has insufficient write-permissions in the current location
 
