@@ -1,3 +1,5 @@
+**for documentation on the leveling timer, refer to the v1.30.3 release notes**
+
 ## Feature Overview
 - tracks your campaign-progress and dynamically overlays leveling-guides generated via [exile-leveling](https://heartofphos.github.io/exile-leveling/) created by [HeartofPhos](https://github.com/HeartofPhos) onto the game-client
 
