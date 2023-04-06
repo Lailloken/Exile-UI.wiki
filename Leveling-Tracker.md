@@ -1,5 +1,3 @@
-**for documentation on the leveling timer, refer to the v1.30.3 release notes**
-
 ## Feature Overview
 - tracks your campaign-progress and dynamically overlays leveling-guides generated via [exile-leveling](https://heartofphos.github.io/exile-leveling/) created by [HeartofPhos](https://github.com/HeartofPhos) onto the game-client
 
@@ -7,6 +5,7 @@
 - generates [search-strings](https://github.com/Lailloken/Lailloken-UI/wiki/Search-strings) to quickly bulk-buy every gem in the build-guide from vendors (primarily for twink-leveling)
 - optional: tracks your level and notifies you when gems from the guide or manually-added items are ready to be equipped (primarily designed for twink-leveling)
 - optional: import screenshots of your PoB skilltree to access and overlay them on-demand while playing
+- optional: a timer can be set up to record your act and total campaign time which will also be logged in a CSV-file for statistical analysis
 <br>
 
 ## User Interface & Settings
@@ -77,7 +76,37 @@
 - if a step includes buying gems or items from vendors, you can long-press the omni-key while the vendor-window is open to highlight them
 
   ![image](https://user-images.githubusercontent.com/61888437/214867824-db3aaf3f-b252-4166-bd54-743c21444804.png)
+<br>
 
+## Leveling Timer: Setup & Usage
+- this feature needs to be enabled in the settings menu
+
+- once enabled, the buttons underneath the guide-overlay will include two timers  
+![image](https://user-images.githubusercontent.com/61888437/230151001-e50b889c-ba64-4ca0-9db1-ed796ac022d6.png)
+  - the left timer represents the current act time, the right one the time of the total run
+
+  - the buttons can still be used to go forward/backward, and right-clicking them will pause the timer (represented by a gray background)  
+  ![image](https://user-images.githubusercontent.com/61888437/230151456-1c7101b0-f443-4dfe-9ba8-798c214abea6.png)
+
+- how to set it up / start a run
+  - you need to click "reset progress" in the settings menu in order to return to the first step of the guide
+
+  - right-clicking a button while being in the Twilight Strand will start the timers from 00:00
+
+- there's basic CSV-logging to a "campaign runs.csv" file in the main folder of the script
+  - times are added as you complete acts
+
+  - **having the file open in the background may make it read-only, preventing the script from adding any more act times**
+<br>
+
+## Leveling Timer: Behavior
+- the timer runs independently of the guide or its progress, and instead uses your current location to transition between acts
+
+- the timer only runs while the guide-overlay is on screen
+- the timer stops while in hideout (for trades, etc.), but it does NOT enter pause-mode as above, i.e. it will automatically continue without user-input upon leaving the hideout
+- the timer stops while neither the PoE client nor an LLK-UI window/overlay are focused, i.e. while you're alt-tabbed
+- starting a new session / restarting the script will put the timer into pause-mode, requiring you to right-click a button whenever you wish to continue
+- the timer sees a run as completed upon entering the Karui Shores: the buttons will turn green and the timers will stop
 <br>
 
 ## Gear Tracker: Info
