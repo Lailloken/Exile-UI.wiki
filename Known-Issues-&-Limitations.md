@@ -44,6 +44,7 @@
   - v1.27.2 implemented a workaround with which users can specify a secondary omni-key that triggers all item-related features
 
   - open the LLK-UI settings menu (by clicking the LLK-UI panel or typing .llk into chat), go to the omni-key section, click into the text-field next to 'omni-key (items)', and then press the desired hotkey (neither key-combinations, nor modifier-keys can be used)
+  - from now on, you'll have to use the secondary key to omni-click items and activate related features
 <br>
 
 ## Severe performance drops
