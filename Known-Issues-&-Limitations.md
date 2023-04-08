@@ -7,6 +7,9 @@
 ## AutoHotkey error messages on launch
 - make sure you have extracted the downloaded zip-file correctly
 
+- "#Include file `data\Class_CustomFont.ahk`cannot be opened"
+  - a possible solution is creating a desktop shortcut for the "Lailloken UI.ahk" file
+
 - if you launch the tool via any method other than double-clicking the .ahk-file (e.g. any form of CLI), make sure to explicitly include the correct working directory
 - if you still get an error message, it's possible your AutoHotkey installation is out of date
 <br>
