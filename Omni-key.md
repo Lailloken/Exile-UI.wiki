@@ -8,9 +8,9 @@
 ## Context-assessment
 - pressing the omni-key will send Alt-Ctrl-C to the client to copy item information
 
-  - NOTE: if item-highlighting (showing hidden loot on the ground) is bound to a key other than Alt, additional setup in the omni-key section of the settings menu is required ([more info](https://github.com/Lailloken/Lailloken-UI/wiki/Known-Issues-&-Limitations))
+  - NOTE: if item-highlighting (showing hidden loot on the ground) is bound to a key other than Alt, additional setup in the hotkeys section of the settings menu is required ([more info](https://github.com/Lailloken/Lailloken-UI/wiki/Known-Issues-&-Limitations))
 
-  - NOTE: if anything other than the character screen (that shows attributes, offense & defense stats, etc.) is bound to the C-key, additional setup in the omni-key section of the settings menu is required ([more info](https://github.com/Lailloken/Lailloken-UI/wiki/Known-Issues-&-Limitations))
+  - NOTE: if anything other than the character screen (that shows attributes, offense & defense stats, etc.) is bound to the C-key, additional setup in the hotkeys section of the settings menu is required ([more info](https://github.com/Lailloken/Lailloken-UI/wiki/Known-Issues-&-Limitations))
 
 - if item-info copying succeeds (i.e. if the cursor is hovering over an item), the script will execute item-related features
 - if copying does not succeed, a series of screen-checks is performed
