@@ -26,7 +26,7 @@ This wiki is meant to serve as a collection of all the in-depth documentation on
 
 - most features are accessed via the 'omni-key' (default: middle mouse-button), a context-sensitive hotkey
 
-  - **if you have rebound item-highlighting (showing hidden loot on the ground, default: Alt) or bound something other than the character screen to the C-key in game, you'll have to go through additional setup in the omni-key section of the settings menu**
+  - **if you have rebound item-highlighting (showing hidden loot on the ground, default: Alt) or bound something other than the character screen to the C-key in game, you'll have to go through additional setup in the hotkeys section of the settings menu**
 
   - **the entire concept of the context-sensitive hotkey is built around having the mini-map in the center of the screen, i.e. the hotkey may not function correctly if the mini-map is in the top-right corner**
 
