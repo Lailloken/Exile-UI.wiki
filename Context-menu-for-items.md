@@ -1,3 +1,8 @@
+# under construction for v1.50, which will soon release as beta
+# v1.30.6 has moved to this repo: [Lailloken UI Legacy](https://github.com/Lailloken/Lailloken-UI-Legacy)
+# To continue using it, you should install the v1.30.6 release from there because it has updated wiki-links for the settings menu that point to the correct wiki
+<br>
+
 ## Feature Overview
 - hovering over an item and pressing the 'omni-key' (default: middle mouse-button) will show a context-menu to quickly access related features or websites  
 ![image](https://user-images.githubusercontent.com/61888437/214830577-55416937-8672-494e-aeb4-42d055d19917.png)
