@@ -1,3 +1,8 @@
+# under construction for v1.50, which will soon release as beta
+# v1.30.6 has moved to this repo: [Lailloken UI Legacy](https://github.com/Lailloken/Lailloken-UI-Legacy)
+# To continue using it, you should install the v1.30.6 release from there because it has updated wiki-links for the settings menu that point to the correct wiki
+<br>
+
 ## User Interface
 ![image](https://user-images.githubusercontent.com/61888437/179220178-b4007adb-aca3-4a55-9e4d-adc0cbfb3fbf.png)  
 - this feature's UI is divided into three parts:
