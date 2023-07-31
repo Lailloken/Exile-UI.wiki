@@ -1,3 +1,8 @@
+# under construction for v1.50, which will soon release as beta
+# v1.30.6 has moved to this repo: [Lailloken UI Legacy](https://github.com/Lailloken/Lailloken-UI-Legacy)
+# To continue using it, you should install the v1.30.6 release from there because it has updated wiki-links for the settings menu that point to the correct wiki
+<br>
+
 ## Alarm-timer Overlay
 - Interface  
 ![image](https://user-images.githubusercontent.com/61888437/199679744-aef1e631-8ffa-4c74-a48a-64bae9b2fdca.png) ![image](https://user-images.githubusercontent.com/61888437/182358345-65b3503e-893f-48f8-82fc-7f4a535d2734.png) 
