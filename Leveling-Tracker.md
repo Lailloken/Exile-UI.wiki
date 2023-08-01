@@ -27,8 +27,8 @@
 - general inputs:
   - clicking the toggle button will show/hide the guide overlay
 
-  - right-clicking the tracker button will show/hide the gear tracker
-  - holding TAB in an area with available zone-layouts (ZL) displays them in an overlay
+  - right-clicking the toggle button will show/hide the gear tracker
+  - holding TAB in an area with available zone-layouts (ZL) will display them in an overlay
   - optional: hold TAB to display the timer (it's hidden while running)
   - optional: holding the omni-key while the skilltree is open will display the overlay with PoB-skilltree screenshots
 <br>
@@ -47,13 +47,13 @@
 ## Setting up the Guide
 - open [exile-leveling](https://heartofphos.github.io/exile-leveling/)
 
-- if you want to import a PoB-build with gems, click 'build' at the top of the UI and paste the code
+- if you want to import a PoB-build with gems, click `build` at the top of the UI and paste the code
 
-- once you're done, click the menu button and '3rd-party export'
+- once you're done, click the menu button and `3rd-party export`
 
   ![image](https://user-images.githubusercontent.com/61888437/214361526-41ea39db-9ec9-40c1-90ce-f0a366975b37.png)
 
-- tab into the game, open the `leveling tracker` menu section, and click 'import guide'
+- tab into the game, open the `leveling tracker` menu section, and click `import guide`
 <br>
 
 ## Dynamic Leveling-guide: Usage
@@ -98,8 +98,8 @@
 ## Leveling Timer: Behavior
 - the timer runs independently of the guide or its progress, and instead uses your current location to transition between acts
 
-- there is an option to pause the timer while in hideout (for trades, etc.), and it will automatically resume upon leaving again (as opposed to manual pauses which require manual unpausing)
-- the timer stops while neither the PoE client nor an LLK-UI window/overlay are focused, which means ALT-TAB time will not be logged
+- there is an option to automatically pause the timer while in hideout (for trades, etc.) and resume it upon leaving again
+- the timer pauses while neither the PoE client nor an LLK-UI window/overlay are focused, which means ALT-TAB time will not be logged
 - starting a new session / restarting the script will put the timer into pause-mode, requiring you to click `act` whenever you wish to continue
 - the timer sees a run as completed upon entering the Karui Shores: the timers will pause and turn green
 <br>
@@ -138,9 +138,9 @@
 
   - left-click an item to highlight it in game (for vendors or stash)
 
-  - hold right-click to remove them from the tracker
+  - hold right-click to remove it from the tracker
 
-- the tracker can be closed by pressing ESC
+- the tracker can be closed again by pressing ESC or right-clicking the toggle button
 
 - unlike the leveling-guide overlay, this panel is not meant to be on screen all the time (only open it if the indicator shows that gear is ready)
 <br>
@@ -153,15 +153,15 @@
 - long-pressing the omni-key while hovering over a gem will open a tooltip displaying the note
   - while the tooltip is open, a regular omni-click is enough to open the next tooltip for another gem
 
-  - pressing ESC will close the tooltip
+  - press ESC to close the tooltip
 <br>
 
 ## Gem search-strings
-- upon importing a guide that contains gems, a string for the [search-strings](https://github.com/Lailloken/Lailloken-UI/wiki/Search-strings) feature will be generated and saved
+- when importing a guide that contains gems, a string for the [search-strings](https://github.com/Lailloken/Lailloken-UI/wiki/Search-strings) feature will be generated and saved
 
   - this string highlights every gem from an imported build in the vendor window
 
-  - this is meant to be used for pre-/bulk-purchasing gems when starting a new character
+  - this is meant to be used for bulk-purchasing gems when starting a new character
 
 - the `search-strings` section of the settings menu will have a new search entry for `hideout Lilly` which has to be calibrated and tested first
 <br>
@@ -195,7 +195,7 @@
 ## Skilltree Overlay: Usage
 - holding the omni-key while the in-game skilltree is open will overlay screenshots onto the client, as well as an icon-group with lab icons to the right of it
 ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/08c61428-97b4-470e-b2ab-140c9543cb42)
-  - underneath the screenshot, there's the caption that the user can adds during import and a gray bar that represents how close this image is to the end of the sequence
+  - underneath the screenshot, there's the caption that the user can add during import and a gray bar that represents how close this image is to the end of the sequence
 
   - releasing the omni-key will hide the overlay again
   - right-clicks switch to the next image, long right-clicks to the previous one
