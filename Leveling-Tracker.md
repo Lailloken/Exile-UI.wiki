@@ -76,7 +76,7 @@
   ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/9e29442d-bff2-403a-ab2b-44d16feffc5f)
 <br>
 
-## Leveling Timer: Setup & Usage
+## Timer: Setup & Usage
 - this feature needs to be enabled in the settings menu
 
 - once enabled, the timer will show at the bottom edge of the client 
@@ -97,7 +97,7 @@
   - make sure to not have the file open while running acts, as it may become read-only (depending on the app used)
 <br>
 
-## Leveling Timer: Behavior
+## Timer: Behavior
 - the timer runs independently of the guide or its progress, and instead uses your current location to transition between acts
 
 - there is an option to automatically pause the timer while in hideout (for trades, etc.) and resume it upon leaving again
