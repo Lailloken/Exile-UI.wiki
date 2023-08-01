@@ -55,7 +55,7 @@
 - tab into the game, open the `leveling tracker` menu section, and click `import guide`
 <br>
 
-## Dynamic Leveling-guide: Usage
+## Leveling Guide: Usage
 - after successfully importing a guide, you can left-click the toggle-button to hide/show the overlay:
 
   ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/60d46733-1a98-46b5-8125-6e071b046072)
