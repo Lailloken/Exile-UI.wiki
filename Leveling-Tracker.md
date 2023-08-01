@@ -124,7 +124,7 @@
 
 - it is primarily designed around twink-leveling but can be used in different ways
 
-- you can add items to this UI, and it will notify you once you have reached their level requirements
+- you can add items to this UI, and it will notify you once you have reached their level requirements (flashing toggle button)
 
   ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/a99acf8a-1768-4487-ab1a-1bb1b7e7322f)
 
