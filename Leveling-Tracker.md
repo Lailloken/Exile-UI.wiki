@@ -105,12 +105,12 @@
 <br>
 
 ## Zone Layouts
-- the bottom-left of the leveling tracker overlay shows `X ZL`, which refers to how many zone-layouts are available for the current area
+- the bottom-left of the leveling tracker overlay shows `# ZL`, which refers to how many zone-layouts are available for the current area
 
-- hold tab to display them in an overlay, during which you can:
+- hold TAB to display them in an overlay, during which you can:
   - scroll to change the overlay's size
 
-  - 
+  - press middle mouse-button to show an explanatory image
 
 ## Gear Tracker: Info
 ![image](https://user-images.githubusercontent.com/61888437/184586843-10fe30cb-1825-4d77-8927-62eef5b67505.png)
