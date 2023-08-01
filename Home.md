@@ -19,8 +19,9 @@
 <br>
 
 - in the `general` section of the settings menu, there are options to modify the client window with regards to resolution and/or window-mode
-  - it's important to set these up at the very beginning and to stick with them
+  - these settings will be automatically applied whenever the script is launched, or whenever the game-client is (re)started while the script is already running
 
+  - it's important to set these up at the very beginning and to stick with them
   - changing the resolution in the future may reset the settings of certain features and may require re-doing everything
 <br>
 
