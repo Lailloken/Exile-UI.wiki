@@ -8,79 +8,70 @@
 
 - highlights gems and items from the build-guide in the vendor-window with a single hotkey-press
 - generates [search-strings](https://github.com/Lailloken/Lailloken-UI/wiki/Search-strings) to quickly bulk-buy every gem in the build-guide from vendors (primarily for twink-leveling)
+- includes zone-layout overlays for many campaign-areas
 - optional: tracks your level and notifies you when gems from the guide or manually-added items are ready to be equipped (primarily designed for twink-leveling)
+- optional: displays the effective exp gained in the current area (to prevent over-leveling)
 - optional: import screenshots of your PoB skilltree to access and overlay them on-demand while playing
 - optional: a timer can be set up to record your act and total campaign time which will also be logged in a CSV-file for statistical analysis
 <br>
 
 ## User Interface & Settings
 - main UI-elements:
-  - toggle button ![image](https://user-images.githubusercontent.com/61888437/184589084-0c5bc62c-8602-45f4-89e3-9316ec00ceb6.png) that can be placed anywhere within the client-window by dragging
+  - toggle button ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/e258a6b0-dfec-44ba-8ec6-6141cfb7f59b) that can be placed anywhere on the main monitor by dragging it with the mouse
 
-  - text-panel displaying the guide that can be placed at the top or bottom edge of the screen via the settings menu
-  - gear-tracker panel at the bottom edge of the screen
+  - text-panel displaying the guide, control-bar (back and forward buttons) with zone-layout count and e-exp display
+  - (optional) gear-tracker panel at the bottom edge of the screen
+  - (optional) timer at the bottom edge of the screen
+<br>
 
 - general inputs:
-  - clicking the tracker button will show/hide the guide overlay
+  - clicking the toggle button will show/hide the guide overlay
 
   - right-clicking the tracker button will show/hide the gear tracker
-  - holding TAB when a step in the guide is tagged with [img] will display an illustration of what is described
-  - optional holding the omni-key while the skilltree is open will display the overlay with PoB-skilltree screenshots
+  - holding TAB in an area with available zone-layouts (ZL) displays them in an overlay
+  - optional: hold TAB to display the timer (it's hidden while running)
+  - optional: holding the omni-key while the skilltree is open will display the overlay with PoB-skilltree screenshots
+<br>
 
 - this feature has its own section in the settings menu, with UI and sub-feature settings
-  - this is also where guides are imported
 <br>
 
 ## Initial Setup
-![image](https://user-images.githubusercontent.com/61888437/184589541-63002564-eb8f-4019-b740-35d7da23f968.png)
+- open the settings menu by clicking the `LLK-UI` panel and go to the `leveling tracker` section
 
-- open the LLK-UI settings menu (by clicking the LLK-UI panel or typing .llk into chat) and click leveling tracker
+- after enabling the feature, the toggle button will appear at the bottom edge of the client
 
-- after enabling the feature by checking the box, the toggle button will appear at the bottom edge of the screen
-
-  - this button can be resized in the settings menu and re-positioned by dragging
-
-  - left-clicking the button will toggle the guide-overlay
-
-  - right-clicking the button will toggle the gear tracker
-
-- UI settings can be changed once a guide has been imported
+- UI settings can be changed once a guide has been imported and the overlay is on screen
 <br>
 
-## Dynamic Leveling-guide: Setup
+## Setting up the Guide
 - open [exile-leveling](https://heartofphos.github.io/exile-leveling/)
 
 - if you want to import a PoB-build with gems, click 'build' at the top of the UI and paste the code
 
-- when you're done, click the menu button and '3rd-party export'
+- once you're done, click the menu button and '3rd-party export'
 
   ![image](https://user-images.githubusercontent.com/61888437/214361526-41ea39db-9ec9-40c1-90ce-f0a366975b37.png)
 
-- tab into the game, open the LLK-UI settings menu, go to leveling tracker, and click 'import guide'
+- tab into the game, open the `leveling tracker` menu section, and click 'import guide'
 <br>
 
 ## Dynamic Leveling-guide: Usage
 - after successfully importing a guide, you can left-click the toggle-button to hide/show the overlay:
 
-  ![image](https://user-images.githubusercontent.com/61888437/184589813-90c09f12-af56-4ef9-917e-8bc39806c3aa.png)
+  ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/60d46733-1a98-46b5-8125-6e071b046072)
 
-  - its UI settings (font size/color, opacity) can be changed in the settings menu while it's on screen
-
-- it will show at the bottom edge of the screen by default but can also be set to show at the top
-
-- it does not block clicks (except for the '<<' and '>>' buttons which are used to go to the previous/next page)
+- it does not block clicks (except for the `<` and `>` buttons which are used to go to the previous/next page)
 
 - most of the time, it will show multiple steps of the guide and refer to a specific location in the last line
 
-  - once you enter that specific location the overlay will switch to the next page and show the following steps
+  - once you enter that specific location the overlay will switch to the next page
 
-  - the whole campaign can be played without having to interact with the overlay manually (unless you want to skip certain steps, or have to go back a few steps because you accidentally triggered a switch too early)
-
-- important note: tracking is only active while the overlay is on screen, so it needs to be up permanently (otherwise you'll have to do some manual catching up)
+  - the whole campaign can be played without having to directly interact with the overlay
 
 - if a step includes buying gems or items from vendors, you can long-press the omni-key while the vendor-window is open to highlight them
 
-  ![image](https://user-images.githubusercontent.com/61888437/214867824-db3aaf3f-b252-4166-bd54-743c21444804.png)
+  ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/9e29442d-bff2-403a-ab2b-44d16feffc5f)
 <br>
 
 ## Leveling Timer: Setup & Usage
