@@ -77,33 +77,40 @@
 ## Leveling Timer: Setup & Usage
 - this feature needs to be enabled in the settings menu
 
-- once enabled, the buttons underneath the guide-overlay will include two timers  
-![image](https://user-images.githubusercontent.com/61888437/230151001-e50b889c-ba64-4ca0-9db1-ed796ac022d6.png)
-  - the left timer represents the current act time, the right one the time of the total run
+- once enabled, the timer will show at the bottom edge of the client 
+![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/636f2da1-9270-4a19-b004-e286d4b8de72)
+  
+- click `act` to start/pause the timer
+  - while running, the timer-panel remains hidden and only shows while holding TAB
 
-  - the buttons can still be used to go forward/backward, and right-clicking them will pause the timer (represented by a gray background)  
-  ![image](https://user-images.githubusercontent.com/61888437/230151456-1c7101b0-f443-4dfe-9ba8-798c214abea6.png)
+- how to start a run
+  - create a new character and enter Twilight Strand, pause the timer (if it's running)
 
-- how to set it up / start a run
-  - you need to click "reset progress" in the settings menu in order to return to the first step of the guide
+  - long-click `total` to reset the timer **and** the guide
+  - click `act` to start the timer
 
-  - right-clicking a button while being in the Twilight Strand will start the timers from 00:00
+- there's basic CSV-logging to a `campaign runs.csv` file in the `export` folder of the script
+  - times are added as you transition between acts
 
-- there's basic CSV-logging to a "campaign runs.csv" file in the main folder of the script
-  - times are added as you complete acts
-
-  - **having the file open in the background may make it read-only, preventing the script from adding any more act times**
+  - make sure to not have the file open while running acts, as it may become read-only (depending on the app used)
 <br>
 
 ## Leveling Timer: Behavior
 - the timer runs independently of the guide or its progress, and instead uses your current location to transition between acts
 
-- the timer only runs while the guide-overlay is on screen
-- the timer stops while in hideout (for trades, etc.), but it does NOT enter pause-mode as above, i.e. it will automatically continue without user-input upon leaving the hideout
-- the timer stops while neither the PoE client nor an LLK-UI window/overlay are focused, i.e. while you're alt-tabbed
-- starting a new session / restarting the script will put the timer into pause-mode, requiring you to right-click a button whenever you wish to continue
-- the timer sees a run as completed upon entering the Karui Shores: the buttons will turn green and the timers will stop
+- there is an option to pause the timer while in hideout (for trades, etc.), and it will automatically resume upon leaving again (as opposed to manual pauses which require manual unpausing)
+- the timer stops while neither the PoE client nor an LLK-UI window/overlay are focused, which means ALT-TAB time will not be logged
+- starting a new session / restarting the script will put the timer into pause-mode, requiring you to click `act` whenever you wish to continue
+- the timer sees a run as completed upon entering the Karui Shores: the timers will pause and turn green
 <br>
+
+## Zone Layouts
+- the bottom-left of the leveling tracker overlay shows `X ZL`, which refers to how many zone-layouts are available for the current area
+
+- hold tab to display them in an overlay, during which you can:
+  - scroll to change the overlay's size
+
+  - 
 
 ## Gear Tracker: Info
 ![image](https://user-images.githubusercontent.com/61888437/184586843-10fe30cb-1825-4d77-8927-62eef5b67505.png)
