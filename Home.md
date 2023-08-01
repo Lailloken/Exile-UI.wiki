@@ -36,6 +36,8 @@
 ## General Usage
 - go through the settings menu and enable the features you want to use
 
+  ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/17012f93-34a1-4331-aed1-6abba18a1bfa)
+
 - the help tooltips in a feature's section of the settings menu should give you a rough idea of how to access and set it up.
   - for more detailed information about the feature, use the wiki-links at the top of the section
 <br>
