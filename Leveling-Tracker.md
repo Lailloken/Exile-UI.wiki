@@ -156,18 +156,16 @@
   - pressing ESC will close the tooltip
 <br>
 
-## Gem search-strings: info
+## Gem search-strings
 - upon importing a guide that contains gems, a string for the [search-strings](https://github.com/Lailloken/Lailloken-UI/wiki/Search-strings) feature will be generated and saved
 
-  - this string highlights all required gems for an imported build in the vendor window
+  - this string highlights every gem from an imported build in the vendor window
 
-  - this is meant to be used for pre-/bulk-purchasing gems when starting a new character (or when switching guides halfway through)
+  - this is meant to be used for pre-/bulk-purchasing gems when starting a new character
 
-- the "search-strings" section of the settings menu will have a new search entry for "hideout Lilly" which has to be calibrated and tested first
-  - if you need to access this gem-string before having unlocked Lilly in your hideout, simply calibrate it using a regular vendor (and then disable the "hideout Lilly" search again until you have unlocked her, otherwise regular vendor strings may clash with it)
+- the `search-strings` section of the settings menu will have a new search entry for `hideout Lilly` which has to be calibrated and tested first
 <br>
 
-## Gem search-strings: usage
 - pressing the omni-key when Lilly's gem window is open will paste the search-string into the search-field
 
 - this search-string will highlight gems for each individual gem-tab in the vendor window in sequence
@@ -179,51 +177,29 @@
 <br>
 
 ## Skilltree Overlay: Setup
-- **open the settings menu, go to the screen-checks section, and correctly set up the 'skilltree' image-check**
-  - this step is necessary, otherwise the omni-key will not trigger the overlay
+- requires the `skilltree` image-check to be set up correctly in the `screen-checks` section of the settings menu
 
-- go to the 'leveling tracker' section in the settings menu
-- there are two methods of importing screenshots  
-![image](https://user-images.githubusercontent.com/61888437/215277697-348bba8d-428c-4e72-bc85-28a06ff9720b.png)
+- go to the `leveling tracker` section in the settings menu
+- import images using the `screen-cap menu`
 
-- you can either click 'open skilltree-folder' to open the folder where screenshots are stored, and then put your own screenshots in there
-  - the image-files need to be in .jpg, .bmp, or .png format
+  ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/bb4bf16f-182f-40df-8986-41af12bd4d02)
 
-  - for sorting purposes, file names should start with "[XX] " (make sure to include a 0 if the number is single-digit: 01, 02, 03 ... 09, 10, 11, etc.)
-  - the file-name will also be the caption underneath the image in the overlay, but the "[XX] " will be automatically omitted
-  - images of ascendancy-trees need to be named "[labX]" (you can add up to 5; the fifth is for potential end-game respecs)
-  - the images will be overlaid in 1:1 scaling: so if you download screenshots that are higher resolution than your screen, you'll have to edit and scale them down first
+- images all have their own slots and they are loaded into them by pasting or screen-capping
+  - click paste to insert one or more files from clipboard (copied via file explorer), or raw image data (copied from an image editor or browser)
 
-- or you can check the box for a PoB 'integration', which enables screen-capping via the middle mouse-button in PoB:
-  - [Youtube clip](https://www.youtube.com/watch?v=ooxinrNiVmU)
-
-  - after capping an area, a setup-window with a preview and text-field will open
-  - the edit field underneath can be used to add a caption (it cannot be blank since this text will also be the file-name)
-  - the field will initially be filled with a sample caption/file-name (it's the number this image will take in the sequence)
-  - the field also has a drop-down list that can be used to save the screen-cap with an existing caption/file-name, or to specifically save it as an ascendancy skilltree
-  - right-clicking an entry in the drop-down list will delete the specific screenshot and remove the entry (except lab entries)
-  - the screen-cap can be cropped before saving: left-clicking the preview-image sets the top-left corner of the cropping area, right-clicking the bottom-right corner
-  - press ENTER to complete the import, or ESC to abort
-  - the image-files can be managed by opening the folder via the 'open skilltree-folder' button in the settings menu
-
-- **things to consider when naming/captioning**
-  - it's a good idea to include the masteries in the caption (the video-clip above shows an example)
-
-  - since the caption is also the file-name, you should always keep them short and to the point (there's a limit on how long a file-path can be)
-  - the overlay accesses the files alphabetically, so keep that in mind when naming them
-    - either include the sample text ([xx], when capping in PoB) in your customized caption, or use a consistent pattern (such as "act 1 - yadda yadda", "act 2 - bla bla", etc.)
-  - if numbers are a relevant factor for ordering, a zero has to be added before single-digit numbers so that they will be ordered 01, 02, 03, 04... 10, 11 instead of 1, 10, 11, 2, 3, 4... (even if it's not required in the Windows file-explorer)
-    - the strings "act X" and "actX" will automatically be converted to "act 0X" and "act0X" (as shown in the clip), the user has to take care of the rest
+  - click snip to open a snipping widget with which to capture images directly from your screen
+  - once an image has been loaded, a slot's number can be clicked to add an optional caption
+  ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/875b4cbb-674a-4d2a-8e0a-a9477978a249)
 <br>
 
 ## Skilltree Overlay: Usage
-- holding the omni-key while the in-game skilltree is open will overlay screenshots onto the client, as well as an icon-group with lab icons at the bottom-edge of the client
-![image](https://user-images.githubusercontent.com/61888437/215318439-fac25fa6-4538-47c0-8263-05ab72559426.png)
+- holding the omni-key while the in-game skilltree is open will overlay screenshots onto the client, as well as an icon-group with lab icons to the right of it
+![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/08c61428-97b4-470e-b2ab-140c9543cb42)
   - underneath the screenshot, there's the caption that the user can adds during import and a gray bar that represents how close this image is to the end of the sequence
 
   - releasing the omni-key will hide the overlay again
   - right-clicks switch to the next image, long right-clicks to the previous one
-  - you can use the number-keys 1 to 0 to jump to specific images (1-10)
+  - you can use the number-keys 1 to 0 to jump to specific image slots (1-10)
   - the overlay will always open the image that was last viewed, and this also carries over between sessions
   - hovering over the lab-icons will display the corresponding ascendancy skilltree
 <br>
