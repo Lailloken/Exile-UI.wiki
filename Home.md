@@ -3,7 +3,7 @@
 # To continue using it, you should install the v1.30.6 release from there because it has updated wiki-links for the settings menu that point to the correct wiki
 <br>
 
-## Initial Setup
+## Initial Setup / Quick-start Guide
 - if you're using 3rd-party apps to change the game client's window, disable these (this script can also apply custom resolutions, or remove window borders)
 
 - set the game client to `windowed fullscreen` or `windowed` with a vertical resolution of 720p, 900p, 1080p, 1200p, 1440p, 1600p, 1800p, or 2160p **`and click save`**
@@ -31,3 +31,20 @@
 - open the `hotkeys` section of the settings menu and go through the necessary steps (depending on your in-game settings)
   - in the broadest sense, the script only requires two hotkeys (default: middle mouse-button, TAB) by making use of advanced context-sensitivity
 <br>
+
+## General Usage
+- go through the settings menu and enable the features you want to use
+
+- the help tooltips in a feature's section of the settings menu should give you a rough idea of how to access and set it up.
+  - for more detailed information about the feature, use the wiki-links at the top of the section
+<br>
+
+- many features are activated via the "omni-key" (default: middle mouse-button)
+  - it is a context-sensitive hotkey that uses data from the game-client (gathered via screen-reading or the client-log, **not memory-reading**) to determine why it was pressed and which feature to activate
+
+  - so instead of setting up a hotkey for every feature and having to memorize which does what, you calibrate different screen-checks and let the omni-key figure out which feature is the right one for the current situation
+
+- some features are accessed via a button on screen, e.g. ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/e258a6b0-dfec-44ba-8ec6-6141cfb7f59b) ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/1a46c860-3055-4fd5-8ad0-1bc28b72bab9) ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/74fd83fe-a3a1-452f-b46c-641cb84b013f)
+  - these can be resized in the settings menu, and they can also be dragged and placed (just like the LLK-UI panel)
+
+  - they mostly use quest icons so they blend in better with the in-game interface when placed on top
