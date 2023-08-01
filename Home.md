@@ -4,6 +4,9 @@
 <br>
 
 ## Initial Setup / Quick-start Guide
+- switching from an older version to v1.50+ requires a clean installation
+  - you can rename your old installation and keep it as a backup (just to be safe)
+
 - if you're using 3rd-party apps to change the game client's window, disable these (this script can also apply custom resolutions, or remove window borders)
 
 - set the game client to `windowed fullscreen` or `windowed` with a vertical resolution of 720p, 900p, 1080p, 1200p, 1440p, 1600p, 1800p, or 2160p **`and click save`**
