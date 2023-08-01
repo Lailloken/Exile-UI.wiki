@@ -29,5 +29,5 @@
 <br>
 
 - open the `hotkeys` section of the settings menu and go through the necessary steps (depending on your in-game settings)
-  - in the broadest sense, the script only requires two keys (default: middle mouse-button, TAB) by making use of advanced context-sensitivity
+  - in the broadest sense, the script only requires two hotkeys (default: middle mouse-button, TAB) by making use of advanced context-sensitivity
 <br>
