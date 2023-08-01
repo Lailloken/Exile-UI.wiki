@@ -43,6 +43,7 @@
   - it is a context-sensitive hotkey that uses data from the game-client (gathered via screen-reading or the client-log, **not memory-reading**) to determine why it was pressed and which feature to activate
 
   - so instead of setting up a hotkey for every feature and having to memorize which does what, you calibrate different screen-checks and let the omni-key figure out which feature is the right one for the current situation
+<br>
 
 - some features are accessed via a button on screen, e.g. ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/e258a6b0-dfec-44ba-8ec6-6141cfb7f59b) ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/1a46c860-3055-4fd5-8ad0-1bc28b72bab9) ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/74fd83fe-a3a1-452f-b46c-641cb84b013f)
   - these can be resized in the settings menu, and they can also be dragged and placed (just like the LLK-UI panel)
