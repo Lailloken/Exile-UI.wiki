@@ -58,7 +58,7 @@
 ## Leveling Guide: Usage
 - after successfully importing a guide, you can left-click the toggle-button to hide/show the overlay:
 
-  ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/60d46733-1a98-46b5-8125-6e071b046072)
+  ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/e8ab6407-151c-40db-a968-2ea57cedef94)
 
 - it does not block clicks (except for the `<` and `>` buttons which are used to go to the previous/next page)
   - you can long-click `<` to reset the guide and start over
@@ -191,7 +191,8 @@
 
   - click snip to open a snipping widget with which to capture images directly from your screen
   - once an image has been loaded, a slot's number can be clicked to add an optional caption
-  ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/875b4cbb-674a-4d2a-8e0a-a9477978a249)
+
+    ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/875b4cbb-674a-4d2a-8e0a-a9477978a249)
 <br>
 
 ## Skilltree Overlay: Usage
@@ -204,12 +205,3 @@
   - you can use the number-keys 1 to 0 to jump to specific image slots (1-10)
   - the overlay will always open the image that was last viewed, and this also carries over between sessions
   - hovering over the lab-icons will display the corresponding ascendancy skilltree
-<br>
-
-## Remarks
-- [user-requested](https://github.com/Lailloken/Lailloken-UI/discussions/88), and based on leveling-guides generated via [exile-leveling](https://heartofphos.github.io/exile-leveling/) created by [HeartofPhos](https://github.com/HeartofPhos), who has been a huge help and implemented an export-feature based on this request
-
-- I found this idea interesting enough to persue implementation (I also wanted to do something with the client-log, so this was a good opportunity)
-- this quickly became a trip to Struggle Town because of miscommunication with the creator of exile-leveling, which almost made me drop this implementation
-
-- the gear tracker and gem search-strings were random ideas and kept me going eventually
