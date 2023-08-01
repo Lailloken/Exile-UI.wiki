@@ -4,13 +4,13 @@
 <br>
 
 ## Feature Overview
-- tracks your campaign-progress and dynamically overlays leveling-guides generated via [exile-leveling](https://heartofphos.github.io/exile-leveling/) created by [HeartofPhos](https://github.com/HeartofPhos) onto the game-client
+- tracks your campaign-progress and dynamically overlays leveling-guides generated via [exile-leveling](https://heartofphos.github.io/exile-leveling/) (by [HeartofPhos](https://github.com/HeartofPhos)) onto the game-client
 
 - highlights gems and items from the build-guide in the vendor-window with a single hotkey-press
 - generates [search-strings](https://github.com/Lailloken/Lailloken-UI/wiki/Search-strings) to quickly bulk-buy every gem in the build-guide from vendors (primarily for twink-leveling)
 - includes zone-layout overlays for many campaign-areas
 - optional: tracks your level and notifies you when gems from the guide or manually-added items are ready to be equipped (primarily designed for twink-leveling)
-- optional: displays the effective exp gained in the current area (to prevent over-leveling)
+- optional: displays the effective exp gained in the current area (to prevent overleveling)
 - optional: import screenshots of your PoB skilltree to access and overlay them on-demand while playing
 - optional: a timer can be set up to record your act and total campaign time which will also be logged in a CSV-file for statistical analysis
 <br>
@@ -110,58 +110,35 @@
 - hold TAB to display them in an overlay, during which you can:
   - scroll to change the overlay's size
 
-  - press middle mouse-button to show an explanatory image
+  - press middle mouse-button to show an explanation
+  - click an image to toggle between horizontal/vertical arrangement
+  - drag the overlay to reposition it, right-click it to reset the position
+<br>
 
-## Gear Tracker: Info
-![image](https://user-images.githubusercontent.com/61888437/184586843-10fe30cb-1825-4d77-8927-62eef5b67505.png)
+## Gear Tracker
+- this is an optional feature that has to be enabled first, and it requires specifying your character's name in the `general` section of the settings menu
 
-- this is mainly designed around twink-leveling but can be used in different ways
+  ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/d8732c5f-dcd2-47e6-aef6-55b60afac6e0)
+
+- it is primarily designed around twink-leveling but can be used in different ways
 
 - you can add items to this UI, and it will notify you once you have reached their level requirements
 
-  ![image](https://user-images.githubusercontent.com/61888437/184587152-fa4f10dc-411c-43cc-8a40-34e405ccbce2.png)
+  ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/a99acf8a-1768-4487-ab1a-1bb1b7e7322f)
 
-- importing a build via [exile-leveling](https://heartofphos.github.io/exile-leveling/) will automatically add all gems in that build to the tracker, so you don't have to do it manually
-<br>
+- importing a build via [exile-leveling](https://heartofphos.github.io/exile-leveling/) will automatically add all the gems in that build to the tracker, so you don't have to do it manually
 
-## Gear Tracker: Usage
-- this can be used without importing a guide/PoB-build beforehand
+- it can also be used on its own, without importing a guide/PoB-build
 
 - right-click the toggle-button to show/hide the gear-tracker panel:
+  - this panel will always be positioned at the bottom-edge of the client-window
 
-  ![image](https://user-images.githubusercontent.com/61888437/184593593-7be0bcee-9872-415c-8080-57a2bbadba63.png)
-
-- this panel will always be positioned at the bottom-edge of the client-window
-
-- while this panel is open, a small black square is visible somewhere around where the flashing skill-point button is (might differ from resolution to resolution, especially UltraWide, but it's somewhere in the bottom-left in the client-window):
-
-  ![image](https://user-images.githubusercontent.com/61888437/184594454-19da4166-6968-4eb8-b91b-9583337bcb4c.png)
-
-  - this panel shows the number of items that can now be equipped
-
-  - in this state, this square can be repositioned by dragging (I would recommend putting it somewhere on top of the skill-point button because you look at it so regularly while leveling)
-
-  - once the gear-tracker panel is closed, this small one will switch to only showing the number and being unclickable:
-
-    ![image](https://user-images.githubusercontent.com/61888437/184587152-fa4f10dc-411c-43cc-8a40-34e405ccbce2.png)
-
-- the drop-down list contains the most recent characters found in the client-log; select the one you're going to play
-  - characters have to be at least level 2 to appear in this list
-
-- while the gear tracker is open, omni-clicking items (default: middle mouse-button) will add them to the tracker
-  - it may need additional work regarding which items to accept, so please provide feedback
-
-- by default, the tracker will only show items up to 5 levels above your character's level in order to not be too cluttered
-
-  ![image](https://user-images.githubusercontent.com/61888437/184816697-ec67a9a6-2c5b-4aa3-8117-878101497a9f.png)
-
+- while the gear tracker is open, omni-clicking items will add them to the tracker
   - equippable items will be highlighted in green
 
-  - left-click items to highlight them in game (for vendors or stash)
+  - left-click an item to highlight it in game (for vendors or stash)
 
-  - right-click items to remove them from the tracker
-
-  - click the 'select character' label to highlight all green items (may not work correctly if too many items are green)
+  - hold right-click to remove them from the tracker
 
 - the tracker can be closed by pressing ESC
 
