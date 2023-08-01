@@ -7,10 +7,12 @@
 - switching from an older version to v1.50+ requires a clean installation
   - you can rename your old installation and keep it as a backup (just to be safe)
 
-- if you're using 3rd-party apps to change the game client's window, disable these (this script can also apply custom resolutions, or remove window borders)
+- if you're using 3rd-party apps to change the game client's window, disable them
+
+  - this script can also apply custom resolutions, or remove window borders
 
 - set the game client to `windowed fullscreen` or `windowed` with a vertical resolution of 720p, 900p, 1080p, 1200p, 1440p, 1600p, 1800p, or 2160p **`and click save`**
-  - it's not so important which resolution you pick, but instead that you pick a standardized one (you can force a custom one later on, if preferred)
+  - it's not so important which resolution you pick, only that you pick a standardized one (you can force a custom one later on, if preferred)
 <br>
 
 - launch `Lailloken UI.ahk`
@@ -29,10 +31,12 @@
 <br>
 
 - open the `screen-checks` section of the settings menu and go through the help tooltips on the book icon and the buttons in order to familiarize yourself with the concept of screen-checks (the script uses them here and there)
+
   - set up the `gamescreen` pixel-check by following the instructions
 <br>
 
 - open the `hotkeys` section of the settings menu and go through the necessary steps (depending on your in-game settings)
+
   - in the broadest sense, the script only requires two hotkeys (default: middle mouse-button, TAB) by making use of advanced context-sensitivity
 <br>
 
@@ -54,4 +58,4 @@
 - some features are accessed via a button on screen, e.g. ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/e258a6b0-dfec-44ba-8ec6-6141cfb7f59b) ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/1a46c860-3055-4fd5-8ad0-1bc28b72bab9) ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/74fd83fe-a3a1-452f-b46c-641cb84b013f)
   - these can be resized in the settings menu, and they can also be dragged and placed (just like the LLK-UI panel)
 
-  - they mostly use quest icons so they blend in better with the in-game interface when placed on top
+  - they mostly use quest icons to blend in better with the in-game interface when placed on top of it
