@@ -61,6 +61,9 @@
   ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/60d46733-1a98-46b5-8125-6e071b046072)
 
 - it does not block clicks (except for the `<` and `>` buttons which are used to go to the previous/next page)
+  - you can long-click `<` to reset the guide and start over
+
+  - you can long-click `>` to fast-forward to the current location (as long as there still is at least one mention of it left in the guide)
 
 - most of the time, it will show multiple steps of the guide and refer to a specific location in the last line
 
