@@ -106,7 +106,7 @@
 - the timer sees a run as completed upon entering the Karui Shores: the timers will pause and turn green
 <br>
 
-## Zone Layouts
+## Zone Layouts & Effective Exp
 - the bottom-left of the leveling tracker overlay shows `# ZL`, which refers to how many zone-layouts are available for the current area
 
 - hold TAB to display them in an overlay, during which you can:
@@ -115,6 +115,11 @@
   - press middle mouse-button to show an explanation
   - click an image to toggle between horizontal/vertical arrangement
   - drag the overlay to reposition it, right-click it to reset the position
+
+- the bottom-right of the leveling tracker overlay shows ` x% `, which refers to the effective experience gained from the current area
+  - requires you to specify you character's name in the `general` section of the settings menu
+
+  - keep an eye on this if you want to avoid overleveling and spending too much time
 <br>
 
 ## Gear Tracker
