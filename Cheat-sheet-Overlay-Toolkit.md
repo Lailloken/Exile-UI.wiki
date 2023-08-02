@@ -117,7 +117,7 @@
 
 - these are all the imported images:  
 ![Untitled 3](https://user-images.githubusercontent.com/61888437/223770360-184583a1-d0d9-4118-bf9a-906fbbe51b19.png)
-  - if you now press the overlay-hotkey while the sanctum map is open, the overlay will activate but only show the header (image 00)
+  - if you now press the hotkey-combination while the sanctum map is open, the overlay will activate but only show the header (image 00)
 
   - pressing the number-keys 1 to 4 will add the corresponding images to the overlay, which means that only the most relevant information will be on display (thus making the overlay more compact)  
     ![image](https://user-images.githubusercontent.com/61888437/223989700-be04b5f4-9a41-42a0-b7f7-446a924f9dc1.png)
@@ -146,7 +146,7 @@
   - **NOTE: the window title of browsers changes depending on which tab is active, so it's best to open these websites in a separate window, or to create 'browser apps' that are launched in separate windows**
   - optionally, you can specify an .exe or shortcut file that will be launched if the window isn't already open
 
-- pressing the overlay-hotkey while the syndicate board is open activates the browser window with the web app  
+- pressing the hotkey-combination while the syndicate board is open activates the browser window with the web app  
 ![image](https://user-images.githubusercontent.com/61888437/223783668-56eb423f-2ce9-46fd-9cc3-155efc2166e2.png)
 <br>
 
@@ -192,7 +192,7 @@
 <br>
 
 ## General Usage
-- pressing the overlay-hotkey while a specific in-game UI is on screen will activate overlays
+- pressing the hotkey-combination while a specific in-game UI is on screen will activate overlays
 
 - overlays activated this way can be customized in specific ways, depending on the type of overlay
   - refer to the 'user interface' and 'setup' sections above, as well as to help tooltips in the tool itself
