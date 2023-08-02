@@ -1,4 +1,3 @@
-# under construction for v1.50, which will soon release as beta
 # v1.30.6 has moved to this repo: [Lailloken UI Legacy](https://github.com/Lailloken/Lailloken-UI-Legacy)
 # To continue using it, you should install the v1.30.6 release from there because it has updated wiki-links for the settings menu that point to the correct wiki
 <br>
@@ -7,7 +6,7 @@
 Setup:
 - open the `minor qol tools` section of the settings menu and enable the feature
 
-- choose a font size and color you like
+- pick a font size and color you like
 
 Usage:
 - this widget is inactive (invisible) by default: hold TAB to activate it
@@ -43,15 +42,25 @@ Usage:
 ***
 <br>
 
+## Notepad and Text-widgets
+Setup:
+- open the `minor qol tools` section of the settings menu and enable the feature
+  - this toggle button ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/1a46c860-3055-4fd5-8ad0-1bc28b72bab9), which can be resized and dragged, will appear at the bottom edge of the client
+
+- pick a font size and color you like
+
+Usage:
+- click the toggle button to open the notepad
+
+- the notepad has individual tabs that need to be created first, so type in a name and press enter
+- the size of the text-box always auto-adjusts to its content but can also be increased manually by dragging the bottom-right corner
+- as long as a tab is not empty, you can drag it out of the window to create a floating text widget
+  - once placed, these widgets will be inactive (unclickable) until TAB is held down
+
+  - once activated, they can be dragged again, or right-clicked to be destroyed
+
 ## Orb of Horizons Tooltips
-- long-pressing the omni-key while hovering over an orb of horizons will show a small panel with a list of maps and their natural tier
-  - while holding the omni-key, press a letter to show the list of maps that start with that letter
+- holding the omni-key while hovering over an orb of horizons will show a small panel with a list of maps and their natural tier
+  - press a letter to show the list of maps that start with that letter
 
-- long-pressing the omni-key while hovering over a map will show a small panel with a list of maps this one can change into
-
-- Remarks
-  - before horizon-ing a map I don't like, I use this to check if that map can change into something worse and how probable that would be
-***
-## Improved Beastcrafting Search
-- requires 'bestiary' image-check to be set up
-- pressing the omni-key while the beastcrafting window is open will show a context menu with shortcuts for clearer flask-mod searching
+- holding the omni-key while hovering over a map will show a small panel with a list of maps this one can change into
