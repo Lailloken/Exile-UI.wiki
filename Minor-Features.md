@@ -3,33 +3,45 @@
 # To continue using it, you should install the v1.30.6 release from there because it has updated wiki-links for the settings menu that point to the correct wiki
 <br>
 
-## Alarm-timer Overlay
-- Interface  
-![image](https://user-images.githubusercontent.com/61888437/199679744-aef1e631-8ffa-4c74-a48a-64bae9b2fdca.png) ![image](https://user-images.githubusercontent.com/61888437/182358345-65b3503e-893f-48f8-82fc-7f4a535d2734.png) 
+## Alarm-timer widget
+Setup:
+- open the `minor qol tools` section of the settings menu and enable the feature
 
-- Setup
-  - enable alarm-timer in the settings menu
+- choose a font size and color you like
 
-  - click the ![image](https://user-images.githubusercontent.com/61888437/184832912-ab70c504-34f0-4ef8-8350-e483ba43e89f.png) button
-  - set the timer to X minutes (max. 60) and press ENTER
+Usage:
+- this widget is inactive (invisible) by default: hold TAB to activate it
 
-- Hide/Reset the timer
-  - once the timer is set, clicking the button will toggle between hidden and visible
+- while active, you can drag it with the mouse, or click it to open the text-field and enter a desired countdown time
+- there are many formats you can use:
+  - two minutes can be entered as `120`, `02:00`, `2:00`, or `2:0`
+  - one hour as `3600`, `01:00:00`, `1:00:00`, or `1:0:0`
+- press enter to start the countdown
+<br>
 
-  - once the timer runs out, clicking on the clock icon will terminate it
-  - right-clicking the button or the small square will always terminate the current timer, regardless of its status
+- when the timer hits 0:00, it will start counting up to show how much time has passed, and the widget will activate itself
+  - if you're alt-tabbed, it will still activate and become visible on the desktop to notify you this way
 
-- Timer & Overlay Behavior
-  - the timer can be re-positioned by dragging the small square in one of the corners
-  - once the timer runs out, the overlay will unhide if hidden, start flashing, and start counting up to show how much time has passed since running out
+  - right-click it to set it to 0:00 and hide it
 
-  - the script will not auto-exit when the PoE-client closes while a timer is running, i.e. a running timer will override the 'kill script after X minutes' setting in the settings menu
-  - if the timer runs out while the PoE-client is in the background or not running, the overlay will unhide and turn into a regular window that can be closed normally in order to stop the alarm
-  - loop & beep: if checked, the timer will loop indefinitely and there will be a short beep whenever the countdown hits 00:00
-
-- Remarks
-  - I included this as a quick alternative to setting a timer on the phone because I often lose track of time while playing PoE
+- since it counts up after 0:00, it also has stopwatch functionality if you leave the text-field blank and just press enter
+  - if you left-click it while counting up it will restart at 0:00 (like the lap-feature on a traditional stopwatch)
 ***
+<br>
+
+## Context-menu for items
+- hovering over an item and pressing the 'omni-key' (default: middle mouse-button) will show a context-menu to quickly access related features or websites  
+  | ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/8d373c79-c3f2-476a-a57d-f1cfb50b937f) | ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/7d6042f9-52c7-43b8-9f89-ccc3c5b89ce4) | ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/aa57df28-d088-4a93-aa9a-7d818b290ce5) | ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/61be6e2e-ec20-441b-8baf-9af130c13c3a) |
+  | --- | --- | --- | --- |
+
+
+- accessing websites this way will also copy relevant item-information into the clipboard and have it ready for pasting
+  - poe.db: the item's ilvl can be pasted into search-fields
+
+  - craft of exile: the item's advanced item-info can be pasted into the import-window
+  - vilsol's timeless jewel calculator: the necessary information will be copied and filled in automatically
+***
+<br>
 
 ## Orb of Horizons Tooltips
 - long-pressing the omni-key while hovering over an orb of horizons will show a small panel with a list of maps and their natural tier
