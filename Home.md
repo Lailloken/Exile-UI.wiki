@@ -48,8 +48,8 @@
   - for more detailed information about the feature, use the wiki-links at the top of the section
 <br>
 
-- many features are activated via the "omni-key" (default: middle mouse-button)
-  - it is a context-sensitive hotkey that uses data from the game-client (gathered via screen-reading or the client-log, **not memory-reading**) to determine why it was pressed and which feature to activate
+- many features are activated via the ["omni-key"](https://github.com/Lailloken/Lailloken-UI/wiki/Omni-key) (default: middle mouse-button)
+  - it is a context-sensitive hotkey that uses data from the game-client (gathered via copying item-info, or reading the screen and/or the client-log, **not memory-reading**) to determine why it was pressed and which feature to activate
 
   - so instead of setting up a hotkey for every feature and having to memorize which does what, you calibrate different screen-checks and let the omni-key figure out which feature is the right one for the current situation
 <br>
