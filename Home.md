@@ -30,8 +30,9 @@
 <br>
 
 - open the `screen-checks` section of the settings menu and go through the help tooltips on the book icon and the buttons in order to familiarize yourself with the concept of screen-checks (the script uses them here and there)
-
   - set up the `gamescreen` pixel-check by following the instructions
+
+  - **NOTE: game updates sometimes include changes in textures or interfaces, which makes calibration data outdated. If you notice the omni-key not working correctly anymore, recalibration is the first thing you should try**
 <br>
 
 - open the `hotkeys` section of the settings menu and go through the necessary steps (depending on your in-game settings)
