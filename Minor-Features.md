@@ -89,11 +89,17 @@ Limitations:
 <br>
 
 ## Notepad and Text-widgets
+Features:
+- notepad window specifically for PoE notes
+
+- allows creating individual tabs to better sort notes
+- allows creating free-floating text-widgets that function like sticky-notes on your screen
+
 Setup:
 - open the `minor qol tools` section of the settings menu and enable the feature
   - this toggle button ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/1a46c860-3055-4fd5-8ad0-1bc28b72bab9), which can be resized and dragged, will appear at the bottom edge of the client
 
-- pick a font size and color you like
+- pick a font size, color, and widget-opacity you like
 
 Usage:
 - click the toggle button to open the notepad
@@ -103,10 +109,10 @@ Usage:
   - it doesn't refresh while typing, instead you have to click a tab to refresh the whole window
 
 
-- as long as a tab is not empty, you can drag it out of the window to create a floating text widget
+- as long as a tab is not empty, you can drag it out of the window to create a free-floating text-widget
   - once placed, these widgets will be inactive (unclickable) until TAB is held down
 
-  - once activated, they can be dragged again, or right-clicked to be destroyed
+  - once activated, they can be dragged again, or right-clicked to be removed
 
 - if there are at least two tabs with text, a new `grouped widget` tab will appear
   - drag this tab out to create a widget containing the texts of every tab
