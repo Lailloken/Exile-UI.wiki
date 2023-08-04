@@ -54,13 +54,24 @@ Usage:
 
 - the notepad has individual tabs that need to be created first, so type in a name and press enter
 - the size of the text-box always auto-adjusts to its content but can also be increased manually by dragging the bottom-right corner
+  - it doesn't refresh while typing, instead you have to click a tab to refresh the whole window
+
+
 - as long as a tab is not empty, you can drag it out of the window to create a floating text widget
   - once placed, these widgets will be inactive (unclickable) until TAB is held down
 
   - once activated, they can be dragged again, or right-clicked to be destroyed
+
+- if there are at least two tabs with text, a new `grouped widget` tab will appear
+  - drag this tab out to create a widget containing the texts of every tab
+
+  - while it's active, hover over it and scroll to switch between tabs
+***
+<br>
 
 ## Orb of Horizons Tooltips
 - holding the omni-key while hovering over an orb of horizons will show a small panel with a list of maps and their natural tier
   - press a letter to show the list of maps that start with that letter
 
 - holding the omni-key while hovering over a map will show a small panel with a list of maps this one can change into
+  - if specify your character's name in the `general` section of the settings, it will also show the effective exp you'll get from that tier of map
