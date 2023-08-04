@@ -55,7 +55,7 @@
   - ignored mods will always be listed at the bottom of each group, and they will also be ordered by descending difficulty/rank
 
 - the bottom of the tooltip/panel shows a summary of a map's mod-count, quantity, and pack-size, as well as a color spectrum to represent overall difficulty  
-![image](https://user-images.githubusercontent.com/61888437/229165864-e7a25090-9b95-4178-b2e9-98ecdec7f42d.png)  
+![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/8132bb82-6636-488c-90bb-a4c4457394a9)  
   - this can be used while re-rolling maps in order to determine a map's difficulty at a glance
 
   - ignored mods have an additional white border and are placed to the far right
