@@ -1,4 +1,3 @@
-# under construction for v1.50, which will soon release as beta
 # v1.30.6 has moved to this repo: [Lailloken UI Legacy](https://github.com/Lailloken/Lailloken-UI-Legacy)
 # To continue using it, you should install the v1.30.6 release from there because it has updated wiki-links for the settings menu that point to the correct wiki
 <br>
@@ -133,14 +132,14 @@
   ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/c633c8e7-9025-45b3-bd65-ff59b50f1284)
 <br>
 
-## Shift-click Trigger
+## Shift-click Activation
 - the settings menu has an option to automatically refresh the tooltip while applying currency/crafting items
 
 - how to use:
 
-  - hold shift, right-click a stack of wisdom scrolls, left-click an item to identify it and to refresh the tooltip
+  - hold shift, right-click a crafting/currency item, and then left-click a craftable item to refresh the tooltip
 
-  - right-clicking (after the initial wisdom-scroll right-click) will place a red marker underneath the cursor in order to mark an item as `do not vendor` (while vendoring after a map)
+  - right-clicking (after the initial currency right-click) will place a red marker underneath the cursor in order to mark an item as `do not vendor` (while vendoring after a map)
 
   - the tooltip will automatically hide after releasing the shift-key
 
@@ -149,7 +148,7 @@
 - the primary use-case is vendoring stuff after a map, or mass-identifying multiple items while mapping (e.g. piles of fractured items)
 <br>
 
-## Optional: League-start Mode
+## League-start Mode
 - enabling this feature will track your equipped items and use them as a point of comparison in the tooltip
 
 - it adds a new section to the top of the tooltip (separated by a thicker gray divider) that shows the main stats that matter the most in the early game
@@ -172,7 +171,7 @@
 - once the check is set up, small refresh buttons will appear whenever you hover over a gear-slot in the inventory (make sure the game is focused, and not the settings menu)
 <br>
 
-## Optional: Base-stats Information
+## Base-stats Information
 - enabling this option will display additional information on a given item's ilvl and base attack/defense stats in the top section of the tooltip
 
   ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/85dedcce-a799-41b8-95af-8fa0d1354380)
@@ -193,12 +192,9 @@
 
   - if you want to use a good off-stat item that you just found, this info can help you gauge how much defense you'll lose doing so
 
-- this section will also show the item's base-percentile defense-roll (the one that is re-rolled with sacred orbs)
+- this section also shows the item's base-percentile defense-roll (the one that is re-rolled with sacred orbs)
 
-| ![image](https://user-images.githubusercontent.com/61888437/216639880-f243fd4c-a79c-4b11-b73d-ecbe2a2261fd.png) | ![image](https://user-images.githubusercontent.com/61888437/212052215-7a627336-5272-46f6-ac39-328796df011a.png) |
-|---|---|
-
-- it also shows anoint-recipes for anointed amulets or rings
+- anoint-recipes for anointed amulets or rings are also displayed
 
 | ![image](https://user-images.githubusercontent.com/61888437/216636639-8fa4c7a7-eb44-44cc-8f4a-16f480b0862b.png) | ![image](https://user-images.githubusercontent.com/61888437/216636610-9eeccc7e-5911-4171-b911-9ac8f4a08d97.png) |
 |---|---|
@@ -209,7 +205,6 @@
 
   ![image](https://user-images.githubusercontent.com/61888437/205477722-6ad8a669-e201-41a2-84d1-09dbb9f0c502.png)
 
-
 - the names indicate which mods will be affected, the colors which kind of highlighting will be applied
 <br>
 
@@ -218,17 +213,10 @@
 
 - this option probably caters more to advanced users rather than the average user because it makes the tooltip display more information at once, which may be confusing or overwhelming
 
-  ![image](https://user-images.githubusercontent.com/61888437/205450316-d45a43c3-bb1b-44b2-b3e5-b3076780b5df.png)
+  ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/020c0b63-ddc5-4176-905b-ded29581294d)
 
 - use-case / explanation:
   - some mods are inherently weak even at T1, but the tooltip will highlight them just the same as strong T1 mods
 
   - this option somewhat 'weeds out' these cases and prevents them from being highlighted as good solely based on tier
   - this option does not affect base jewels since they don't have any requirements
-<br>
-
-## Remarks
-- I implemented this after having a streak of bad luck in the Kalandra league (gear-wise)
-
-- my goal is to use this in the future to pick up and ID more loot, while also reducing time invested/wasted
-- generally, the optimal outcome would be to save time ID-ing loot, or to increase chances of finding good loot by picking up more but not investing more time
