@@ -3,6 +3,9 @@
 <br>
 
 ## Alarm-timer widget
+Features:
+- movable, floating widget with alarm/countdown or stopwatch functionality
+
 Setup:
 - open the `minor qol tools` section of the settings menu and enable the feature
 
@@ -39,6 +42,49 @@ Usage:
 
   - craft of exile: the item's advanced item-info can be pasted into the import-window
   - vilsol's timeless jewel calculator: the necessary information will be copied and filled in automatically
+***
+<br>
+
+## Lab-layout overlay and tracker
+Features:
+- overlays an image of the lab-layout onto the client
+
+- optional: tracks your current position and marks completed rooms
+<br>
+
+Setup:
+- this feature is accessible in two ways:
+  - hold TAB while you are in the Aspirants' Plaza, then click the small icon in the top-left corner of the overlay
+
+  - use the context menu of a lab offering
+
+- either way will open poelab.com in your browser
+  - choose the desired layout, right-click the image, and click "copy image" (a notification tooltip will pop up if the import was successful)  
+![image](https://user-images.githubusercontent.com/61888437/219871473-72915348-e309-485d-993d-f32d1c087f04.png)
+
+  - optional: right-click the 'lab compass file' link underneath the image and click 'copy link address' (a notification tooltip will pop up if the import was successful)  
+  ![image](https://user-images.githubusercontent.com/61888437/219876488-bfb3b52f-54da-489f-b20c-c91ca8229fbc.png)
+<br>
+
+Usage:
+- the overlay is displayed while holding down TAB while being in the lab or Aspirants' Plaza
+
+- if the compass-file was imported, colored squares will be placed on the overlay as you progress through the lab  
+  ![image](https://user-images.githubusercontent.com/61888437/219871866-98460a45-06c0-4103-8898-44882052face.png)
+  - the purple square shows your current location, the green ones show the rooms you have previously entered
+
+  - the overlay also shows abbreviations of the neighboring rooms, which may be helpful in specific, obscure layouts
+  
+- the small icon in the top-left corner of the overlay changes its color depending on which features are available
+  - red: neither image- nor compass-file have been imported, or the imported data is outdated
+
+  - yellow: only the image-file has been imported, tracking is unavailable
+  - green: both image and tracking are available
+
+Limitations:
+- you cannot restart the script in the middle of a lab run, or you will lose your progress
+
+- there may be layouts that will be untrackable if you use weird pathing
 ***
 <br>
 
