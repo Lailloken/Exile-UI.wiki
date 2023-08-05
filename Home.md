@@ -19,7 +19,7 @@
   - this can be placed anywhere on the screen by dragging it with the mouse
 
   - click the panel to open the settings menu, right-click it to restart the script
-  - subtle update notifications will be sent through this panel: it will change its color to signal that the script has to be restarted to apply updates
+  - subtle update notifications will be sent through this panel: it will turn green to signal that updates are available in the `updater` section of the settings menu
 <br>
 
 - in the `general` section of the settings menu, there are options to modify the client window with regards to resolution and/or window-mode
@@ -56,6 +56,6 @@
 <br>
 
 - some features are accessed via a button on screen, e.g. ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/e258a6b0-dfec-44ba-8ec6-6141cfb7f59b) ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/1a46c860-3055-4fd5-8ad0-1bc28b72bab9) ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/74fd83fe-a3a1-452f-b46c-641cb84b013f)
-  - these can be resized in the settings menu, and they can also be dragged and placed (just like the LLK-UI panel)
+  - these can be resized in the settings menu, and they can also be dragged and repositioned (just like the LLK-UI panel)
 
   - they mostly use quest icons to blend in better with the in-game interface when placed on top of it
