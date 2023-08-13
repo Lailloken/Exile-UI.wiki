@@ -127,3 +127,11 @@ Usage:
 
 - holding the omni-key while hovering over a map will show a small panel with a list of maps this one can change into
   - if specify your character's name in the `general` section of the settings, it will also show the effective exp you'll get from that tier of map
+***
+<br>
+
+## Essence Tooltips
+- holding the omni-key while hovering over an essence will show a table-tooltip with its effects on applicable gear-types
+
+- if the next tier has additional gear-types, they will be listed with green highlighting
+- hover over individual gear-types to compare the current tier's effects with the next tier's
