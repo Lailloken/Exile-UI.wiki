@@ -30,11 +30,11 @@
   - there is an edit-field next to 'add search:' into which the name of a use-case has to be entered  
   ![image](https://user-images.githubusercontent.com/61888437/227710553-b16c1bf7-60b4-4858-a809-0e140a55605d.png)
 
-  - after entering a name and pressing enter, the new search will be added to the list under `use-cases currently set up:` 
+  - after entering a name and pressing enter, the new search will be added to the list under `use-cases currently set up:`  
   ![image](https://user-images.githubusercontent.com/61888437/227713372-52fe87b2-21c0-45e6-94ec-8de3aedbf050.png)
 
 - each use-case has a built-in screen-check that reads the screen whenever the omni-key is pressed in order to find a specific UI-element
-  - this screen-check has to be calibrated and tested, represented by red highlighting on the buttons
+  - this screen-check has to be calibrated and tested first, which is represented by red highlighting on the buttons
 
   - click `cal` to initiate screen-capping
   - the Windows snipping tool will open with which to screen-cap an area of the in-game UI that is unique to the use-case in question  
