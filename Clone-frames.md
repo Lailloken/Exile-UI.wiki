@@ -21,23 +21,23 @@
 - enter a unique name into the edit-field and click `add new`: the frame will appear in the list underneath
 - click the frame's `edit` button to enter edit-mode:
   - this will activate the section below and make the buttons usable  
-    ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/df19d0cd-deb3-4fb4-a5c9-6fe0202232d3)
+    ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/ee23e9fc-239b-4ed3-9ad0-3198dfedb739)
 
-  - the source frame will appear in the top-left corner of the client, the target frame at the top edge: they now also have colored corners that each correspond to a number-key  
+  - the source frame will appear in the top-left corner of the client, the target frame at the top edge: they now also have colored corners that each correspond to an F-key  
     ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/b6b15cd6-54aa-47d1-88de-e2128f8f981f)
 
 - how to move frames:
-  - move the cursor to the top-left corner of the area you want to clone, then hold 1 to move the blue corner there  
+  - move the cursor to the top-left corner of the area you want to clone, then press F1 to move the blue corner there  
     ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/f27565af-02fd-4b42-b41e-96ceef611da8)
 
-  - use the arrow-keys to move the corner by 1 pixel for fine-tuning, holding control increases the distance to 10 pixels
-  - move the cursor to the bottom-right corner of the area to be cloned and hold 2 to move the red corner there, then use arrow-keys for fine-tuning  
+  - move the cursor to the bottom-right corner of the area to be cloned and press F2 to move the red corner there  
     ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/ef0188bd-8598-4245-88a9-b74cfe61fb50)
 
-  - move the cursor to the destination area and hold 3 to move the yellow corner there, then use arrow-keys for fine-tuning
+  - move the cursor to the destination area and press F3 to move the yellow corner there  
     ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/ba35fdfc-df48-48f1-b281-f6da6c45312b)
 
-  - you can jump back and forth between corners for fine-tuning by (short) pressing their number-keys
+  - for fine-tuning, hover over the edit-fields and scroll the mouse-wheel to change their values by 1: the corresponding corners will move by 1 pixel
+
   - choose scale and opacity settings, then click `save`
 <br>
 
