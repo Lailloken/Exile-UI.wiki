@@ -7,8 +7,9 @@
 
 - the collected data can be viewed via the log viewer while playing, or be exported as .csv files
 - optional statistics to collect:
-  - side-content: lab trials, vaal side areas, abyss
+  - side-areas: lab trials, vaal side areas, abyss
 
+  - optional content/mechanics: bestiary, betrayal, blight, delirium, delve, expedition, harvest, incursion, legion, metamorph, ritual
   - loot dropped in individual map-runs
   - kill-count for individual map-runs
   - effective exp gained in a map
@@ -22,6 +23,11 @@
   - tracker panel (in the corner between exp-bar and inventory)
   - log viewer
 
+- general inputs:
+  - holding TAB in a map will activate the tracker panel
+
+  - optional: holding TAB will scan the screen for optional league content
+
 - this feature has its own section in the settings menu, with customization and sub-feature options
 <br>
 
@@ -29,6 +35,10 @@
 - the game-client has to be set to English (if there's enough demand, I may implement support for other languages)
 
 - optional loot tracking: `stash` image-check has to be set up correctly in the `screen-checks` section of the settings menu
+- optional mechanic tracking:
+  - some mechanics can be tracked via voice-lines in the client.txt, which requires the in-game option `output dialogue to chat` to be enabled (bottom of the UI tab)
+
+  - other mechanics can only be tracked visually via screen-reading, which requires manual calibration for each of those mechanics
 <br>
 
 ## Initial Setup
@@ -38,7 +48,7 @@
 
   - adjust the button and text-size to your liking
 
-  - the panel should be positioned in the corner between inventory and exp-bar
+  - the panel should be positioned in the corner between inventory and exp-bar  
     ![image](https://user-images.githubusercontent.com/61888437/198684532-ff9938fc-48c2-41b8-b39b-e6d7c54af74f.png)
 <br>
 
@@ -99,6 +109,40 @@
   - refreshing the kill-count is only required `once per map`, i.e. when you leave it for the last time and know that you won't enter it again
 
 - entering a new map will save the logged data as usual, and the tooltip will prompt you to press the omni-key again
+<br>
+
+## League-mechanics Tracking
+- if enabled, optional content/mechanics you encounter while mapping will also be tracked
+  - the tracker panel will show icons of league content you found during this map run  
+  ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/433901ad-948a-4c4b-8f97-eef537126fe4)  
+
+  - the log-viewer will list all the content you found during each map run  
+  ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/a4e32dcd-a52a-43bd-80c0-f64e4330ab12)
+
+- you can toggle tracking for each mechanic individually by clicking their buttons in the settings menu
+
+- some mechanics can only be tracked via screen-reading, which requires manual calibration
+  - find the specific content/mechanic in a map and open the `mapping tracker` section of the settings menu
+
+  - right-click the button of said mechanic to open the snipping tool, then screen-cap a unique ui-element  
+  ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/d2b16325-544b-4f00-bb18-24f76a1449c8)
+
+  - left-click the button to enable tracking for it (it will be highlighted green)
+
+  - whenever you encounter this mechanic, hold TAB to activate screen-reading
+  - if the script finds the ui-element, the mapping tracker panel will show a small icon to indicate successful tracking of the content/mechanic  
+![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/923879cd-6130-4449-a3d7-2831186e77a5)
+
+  - **`do not use the buttons in some mechanics for calibration`** because they don't render correctly and are hard to track  
+  ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/bcc8e27c-d2f3-4c9d-a0af-761d9e6d2e33)
+
+  - some examples of alternative ui-elements:  
+  ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/505d0abe-36cc-4b19-b22d-18dd1a2ede9f)  
+  ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/ba9c99fa-666f-446a-8ef6-abc6e7deb40e)
+
+- there's also an option to show a reminder whenever you activate portal scrolls in the map
+  - requires the `inventory` pixel-check to be set up correctly in the `screen-checks` section of the script settings  
+  ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/a0a24c95-6e3b-4917-abb7-bad38e6699a4)
 <br>
 
 ## Accessing Logged Data
