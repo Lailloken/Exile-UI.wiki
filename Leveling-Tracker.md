@@ -26,8 +26,8 @@
 - general inputs:
   - clicking the toggle button will show/hide the guide overlay
 
-  - right-clicking the toggle button will show/hide the gear tracker
-  - holding TAB in an area with available zone-layouts (ZL) will display them in an overlay
+  - right-clicking the toggle button will show/hide the gear tracker (if enabled)
+  - optional: holding TAB in an area with available zone-layouts (ZL) will display them in an overlay
   - optional: hold TAB to display the timer (it's hidden while running)
   - optional: holding the omni-key while the skilltree is open will display the overlay with PoB-skilltree screenshots
 <br>
