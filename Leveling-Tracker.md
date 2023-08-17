@@ -201,12 +201,11 @@
 <br>
 
 ## Skilltree Overlay: Usage
-- holding the omni-key while the in-game skilltree is open will overlay screenshots onto the client, as well as an icon-group with lab icons to the right of it
+- holding the omni-key while the in-game skilltree is open will overlay screenshots onto the client, as well as an icon-group with lab icons to the right of it  
 ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/08c61428-97b4-470e-b2ab-140c9543cb42)
   - underneath the screenshot, there's the caption that you can add during import and a gray bar that represents how close this image is to the end of the sequence
 
   - releasing the omni-key will hide the overlay again
   - right-clicks switch to the next image, long right-clicks to the previous one
-  - you can use the number-keys 1 to 0 to jump to specific image slots (1-10)
   - the overlay will always open the image that was last viewed, and this also carries over between sessions
   - hovering over the lab-icons will display the corresponding ascendancy skilltree
