@@ -49,7 +49,7 @@
   - adjust the button and text-size to your liking
 
   - the panel should be positioned in the corner between inventory and exp-bar  
-    ![image](https://user-images.githubusercontent.com/61888437/198684532-ff9938fc-48c2-41b8-b39b-e6d7c54af74f.png)
+    ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/bd63de6a-1be8-483a-b4af-c18302291b3b)
 <br>
 
 ## General Usage
@@ -72,7 +72,7 @@
 
   - this should be used after finishing a map, knowing you will do something other than mapping afterwards (since only map-changes and closing the script trigger the auto-save)
 
-- you can temporarily pause/disable the tracker by right-clicking the tracker-button (the toggle button and text will turn gray)
+- you can temporarily pause/disable the tracker by right-clicking the toggle-button (the button and the panel-text will turn gray)
 
   - use this if you want to run something in-between without tracking, or when you need to enter someone else's map device and cannot finish your current map
 <br>
@@ -125,11 +125,12 @@
   - find the specific content/mechanic in a map and open the `mapping tracker` section of the settings menu
 
   - right-click the button of said mechanic to open the snipping tool, then screen-cap a unique ui-element  
+  ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/206a6280-4baf-4514-bba5-94778e02bc75)  
   ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/d2b16325-544b-4f00-bb18-24f76a1449c8)
 
   - left-click the button to enable tracking for it (it will be highlighted green)
 
-  - whenever you encounter this mechanic, hold TAB to activate screen-reading
+  - whenever you encounter this mechanic while mapping, hold TAB to activate screen-reading
   - if the script finds the ui-element, the mapping tracker panel will show a small icon to indicate successful tracking of the content/mechanic  
 ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/923879cd-6130-4449-a3d7-2831186e77a5)
 
@@ -143,6 +144,7 @@
 - there's also an option to show a reminder whenever you activate portal scrolls in the map
   - requires the `inventory` pixel-check to be set up correctly in the `screen-checks` section of the script settings  
   ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/a0a24c95-6e3b-4917-abb7-bad38e6699a4)
+  ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/433901ad-948a-4c4b-8f97-eef537126fe4)
 <br>
 
 ## Accessing Logged Data
