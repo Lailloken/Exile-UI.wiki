@@ -20,7 +20,7 @@
 - main UI-elements:
   - toggle button ![image](https://user-images.githubusercontent.com/61888437/198682587-038907a8-2292-4fdf-8731-21cc00e211a8.png) that can be resized and placed anywhere one the screen by dragging it with the mouse
 
-  - tracker panel (in the corner between exp-bar and inventory)
+  - tracker panel (on top of the exp-bar, touching the left edge of the open inventory)
   - log viewer
 
 - general inputs:
