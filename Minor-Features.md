@@ -103,7 +103,7 @@ Features:
 
 Setup:
 - open the `minor qol tools` section of the settings menu and enable the feature
-  - this toggle button ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/1a46c860-3055-4fd5-8ad0-1bc28b72bab9), which can be resized and dragged, will appear at the bottom edge of the client
+  - this toggle button ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/1a46c860-3055-4fd5-8ad0-1bc28b72bab9), which can be resized and dragged, will appear in the game-client's top-left corner
 
 - pick a font size, color, and widget-opacity you like
 
