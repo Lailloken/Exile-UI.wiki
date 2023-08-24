@@ -81,10 +81,14 @@ Usage:
   - yellow: only the image-file has been imported, tracking is unavailable
   - green: both image and tracking are available
 
-Limitations:
-- you cannot restart the script in the middle of a lab run, or you will lose your progress
+Tracking:
+- hovering over rooms shows a tooltip with its name (highlighted in green if it's the same type of room you're currently in)  
+  ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/b06e1046-8d24-4600-aabe-bd5d4cb7f851)
+  - in case the purple marker is placed on an incorrect room, you can long-click a room with green name to place the purple marker there instead
 
-- there may be layouts that will be untrackable if you use weird pathing
+- once you enter an Aspirant's Trial, backwards movement to earlier rooms will no longer be tracked
+- if you have to restart the script mid-run for whatever reason, tracking will be reset and the purple marker will be placed onto the earliest room with the same name as the one you're currently in
+  - if it's not the correct room, manually place the purple marker onto the correct one
 ***
 <br>
 
