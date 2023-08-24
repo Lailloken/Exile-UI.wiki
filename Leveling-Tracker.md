@@ -38,7 +38,7 @@
 ## Initial Setup
 - open the settings menu by clicking the `LLK-UI` panel and go to the `leveling tracker` section
 
-- after enabling the feature, the toggle button will appear at the bottom edge of the client
+- after enabling the feature, the toggle button will appear in the game-client's top-left corner
 
 - UI settings can be changed once a guide has been imported and the overlay is on screen
 <br>
