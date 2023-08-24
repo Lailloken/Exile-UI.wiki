@@ -44,7 +44,7 @@
 ## Initial Setup
 - go the `mapping tracker` section of the settings menu and enable the feature
 
-- the toggle button and panel will appear at the bottom edge of the screen
+- the toggle button will appear in the game-client's top-left coner, and the panel on the bottom edge
 
   - adjust the button and text-size to your liking
 
