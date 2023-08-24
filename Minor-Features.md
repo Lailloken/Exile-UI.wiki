@@ -19,6 +19,8 @@ Usage:
   - two minutes can be entered as `120`, `02:00`, `2:00`, or `2:0`
   - one hour as `3600`, `01:00:00`, `1:00:00`, or `1:0:0`
 - press enter to start the countdown
+- to stop and reset the timer, right-click it while it's active
+  - it can only be stopped, there is no pause feature
 <br>
 
 - when the timer hits 0:00, it will start counting up to show how much time has passed, and the widget will activate itself
