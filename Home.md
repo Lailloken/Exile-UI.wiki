@@ -19,7 +19,7 @@
   - this can be placed anywhere on the screen by dragging it with the mouse
 
   - click the panel to open the settings menu, right-click it to restart the script
-  - subtle update notifications will be sent through this panel (if enabled): it will turn green to signal that updates are available in the `updater` section of the settings menu
+  - subtle update notifications will be sent through this panel: it will turn green to signal that updates are available in the `updater` section of the settings menu (if automatic update-checks are enabled)
 <br>
 
 - in the `general` section of the settings menu, there are options to modify the client window with regards to resolution and/or window-mode
