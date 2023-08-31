@@ -163,6 +163,12 @@
   - press ESC to close the tooltip
 <br>
 
+## Notepad Gem Reminder
+- you can create a notepad tab called `gems` and quickly add gems that you cannot afford during early league-start (as a reminder to buy them later)
+
+- while that tab is open, omni-click gems to add them to the list
+<br>
+
 ## Gem search-strings
 - when importing a guide that contains gems, a string for the [search-strings](https://github.com/Lailloken/Lailloken-UI/wiki/Search-strings) feature will be generated and saved
 
