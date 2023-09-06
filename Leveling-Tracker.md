@@ -7,7 +7,7 @@
 
 - highlights gems and items from the build-guide in the vendor-window with a single hotkey-press
 - generates [search-strings](https://github.com/Lailloken/Lailloken-UI/wiki/Search-strings) to quickly bulk-buy every gem in the build-guide from vendors (primarily for twink-leveling)
-- includes zone-layout overlays for many campaign-areas
+- optional: zone-layout overlays for many campaign-areas
 - optional: tracks your level and notifies you when gems from the guide or manually-added items are ready to be equipped (primarily designed for twink-leveling)
 - optional: displays the effective exp gained in the current area (to prevent overleveling)
 - optional: import screenshots of your PoB skilltree to access and overlay them on-demand while playing
@@ -74,6 +74,14 @@
 - if a step includes buying gems or items from vendors, you can long-press the omni-key while the vendor-window is open to highlight them
 
   ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/9e29442d-bff2-403a-ab2b-44d16feffc5f)
+
+- if additional hints are enabled, the overlay will also offer illustrations to visualize specific hints (highlighted with a book icon)
+
+  ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/799a9fa8-0fb2-43d3-8534-0437a8caa32f)  
+
+  - hold TAB to display the hint image above the guide-overlay
+
+    ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/406bd926-656a-4949-80f9-e6751eb24fd4)  
 <br>
 
 ## Timer: Setup & Usage
