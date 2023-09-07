@@ -87,7 +87,7 @@
 - desired highlighting and base-stat highlighting use `tier 1`
 - class-specific desired highlighting uses `FR`
 - undesired highlighting uses `tier 6`
-- class-specific undesired highlighting uses `ilvl 56`
+- class-specific undesired highlighting uses `ilvl 52`
 - eldritch implicits are highlighted with `tier 4` to `tier 1` for the regular implicits (the one from the embers/ichors), and a special pattern for the two upgraded ranks (red text on white background, imitating NeverSink's T1 pattern)
 <br>
 
