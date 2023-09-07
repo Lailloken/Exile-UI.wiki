@@ -53,7 +53,7 @@
 ## Tooltip Structure
 ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/db69e762-2179-443d-86e3-3cb431fdfa95)  
 
-- the tooltip is laid out in a way that moves the most relevant information to the right side)
+- the tooltip is laid out in a way that moves the most relevant information to the right side
 
 - thicker horizontal lines are used to divide implicits, prefixes, and suffixes in order to make the item's structure more apparent at a glance
   - these lines also represent certain item characteristics by means of color-coding: white (default), red (corrupted), yellow (25%+ quality), teal (mirrored)
