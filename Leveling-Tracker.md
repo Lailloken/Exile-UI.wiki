@@ -14,6 +14,10 @@
 - optional: a timer can be set up to record your act and total campaign time which will also be logged in a CSV-file for statistical analysis
 <br>
 
+## Requirements
+- local game-client (cloud/stream services are not supported)
+<br>
+
 ## User Interface & Settings
 - main UI-elements:
   - toggle button ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/e258a6b0-dfec-44ba-8ec6-6141cfb7f59b) that can be placed anywhere on the main monitor by dragging it with the mouse
