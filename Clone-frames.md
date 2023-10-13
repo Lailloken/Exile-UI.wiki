@@ -1,7 +1,3 @@
-# v1.30.6 has moved to this repo: [Lailloken UI Legacy](https://github.com/Lailloken/Lailloken-UI-Legacy)
-# To continue using it, you should install the v1.30.6 release from there because it has updated wiki-links for the settings menu that point to the correct wiki
-<br>
-
 ## Feature Overview
 - set up pixel-precise frames to 'project' the enclosed screen-area onto a different part of the screen
 
