@@ -120,7 +120,7 @@
 - hold TAB to display them in an overlay, during which you can:
   - scroll to change the overlay's size
 
-  - press middle mouse-button to show an explanation
+  - hold middle mouse-button to show an explanation
   - click an image to toggle between horizontal/vertical arrangement
   - drag the overlay to reposition it, right-click it to reset the position
 
