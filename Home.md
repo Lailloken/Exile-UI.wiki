@@ -39,7 +39,7 @@
 ## General Usage
 - go through the settings menu and enable the features you want to use
 
-![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/17012f93-34a1-4331-aed1-6abba18a1bfa)
+  ![settings](https://github.com/Lailloken/Lailloken-UI/assets/61888437/90afdd1c-5ab7-489e-bc92-07852cd3c476)
 
 - the help tooltips in a feature's section of the settings menu should give you a rough idea of how to access and set it up.
   - for more detailed information about the feature, use the wiki-links at the top of the section
@@ -51,7 +51,8 @@
   - so instead of setting up a hotkey for every feature and having to memorize which does what, you calibrate different screen-checks and let the omni-key figure out which feature is the right one for the current situation
 <br>
 
-- some features are accessed via a button on screen, e.g. ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/e258a6b0-dfec-44ba-8ec6-6141cfb7f59b) ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/1a46c860-3055-4fd5-8ad0-1bc28b72bab9) ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/74fd83fe-a3a1-452f-b46c-641cb84b013f)
+- some features are accessed via a button on screen, e.g. ![leveltracker](https://github.com/Lailloken/Lailloken-UI/assets/61888437/e39f24a3-6a95-476f-8bcc-6c4068c05f33) ![maptracker](https://github.com/Lailloken/Lailloken-UI/assets/61888437/76681403-1b23-4adc-b03d-3be6d791f7f3) ![notepad](https://github.com/Lailloken/Lailloken-UI/assets/61888437/6a2cfbe6-acec-42f5-ad8e-03ab8a887aa9)
+
   - these can be resized in the settings menu, and they can also be dragged and repositioned (just like the LLK-UI panel)
 
   - they mostly use quest icons to blend in better with the in-game interface when placed on top of it
