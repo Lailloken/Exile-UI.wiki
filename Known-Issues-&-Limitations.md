@@ -4,6 +4,13 @@
 - if issues like these occur on your system, you will have to disable or close your mouse software to continue using this tool
 <br>
 
+## Screen-checks / Omni-key: inconsistent behavior
+- there's an incompatibility with Windows 11 when running the game-client using DX11/Vulkan
+
+- this makes screen-checks unreliable, causing omni-key features to not activate consistently (or at all)
+- switching to DX12 usually fixes this
+<br>
+
 ## AutoHotkey error messages on launch
 - make sure you have extracted the downloaded zip-file correctly
 
@@ -16,12 +23,6 @@
 
 - to make it read an alternative user's config-file, you have to manually edit the config.ini file found in the scripts ini-folder
   - in the [settings] section, add/edit the following line with the desired file-path: PoE config-file="X:\some file path\Path of Exile\production_Config.ini"
-<br>
-
-## Item-info Tooltip: Overlay vanishes after a split-second
-- the tooltip automatically closes whenever the inventory is closed
-
-- if it vanishes even though the inventory is open, the pixel-check for the inventory has to be recalibrated in the "screen-checks" section of the settings menu
 <br>
 
 ## Error message: write-permission issues
