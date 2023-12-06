@@ -1,6 +1,5 @@
 ## Initial Setup / Quick-start Guide
-- switching from an older version to v1.50+ requires a clean installation
-  - you can rename your old installation and keep it as a backup (just to be safe)
+- switching from v1.30 or older to v1.50+ requires a clean installation
 
 - if you're using 3rd-party apps to change the game client's window, disable them
 
