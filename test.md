@@ -1,0 +1,1 @@
+![img](https://github.com/Lailloken/Lailloken-UI/blob/e65c89b472eb8dabc1f9a41040aa5bf6f0021afe/img/readme/releases.png)
