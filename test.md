@@ -1,1 +1,2 @@
-![img](https://github.com/Lailloken/Lailloken-UI/blob/e65c89b472eb8dabc1f9a41040aa5bf6f0021afe/img/readme/releases.png)
+![img](https://github.com/Lailloken/Lailloken-UI/blob/e65c89b472eb8dabc1f9a41040aa5bf6f0021afe/img/readme/releases.png)  
+![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/dc784f89-b8d0-4916-b718-79704f7aec3f)
