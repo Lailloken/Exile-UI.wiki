@@ -13,9 +13,8 @@
 - a toolbar will appear in the top-left corner of the client  
   ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/e65289b8-78a3-438f-8a0a-b07b7af111e9)
 
-  - this can be placed anywhere on the screen by dragging the cogwheel icon
+  - click the cogwheel icon to open the settings menu, drag it to move the toolbar, or right-click it to toggle the toolbar's orientation between horizontal and vertical
 
-  - click the cogwheel icon to open the settings menu, right-click it to toggle the toolbar's orientation between horizontal and vertical
   - long-click the green button to restart the tool, long-click the red button to close it
   - subtle update notifications will be sent through this toolbar: it will turn green to signal that updates are available in the `updater` section of the settings menu (if automatic update-checks are enabled)
 <br>
