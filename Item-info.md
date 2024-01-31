@@ -5,11 +5,14 @@
   - also supports class-specific highlighting, e.g. flat ele-dmg on claws only
 
 - visualizes the tier of each item-mod (rares) and how well they are rolled
+
+- shows the drop-tier of unique items, as well as individual and overall roll-percentages
+
 - provides additional information on a given item:
   - DPS-values for weapons
 
-  - strength of defense-stats compared to other bases within the item-class
-  - base-percentile roll (sacred orb value)
+  - strength of defense-stats compared to the highest values within the item-class
+  - base-percentile defense roll
 - optional league-start feature: compares a given item to the one you have currently equipped
 <br>
 
