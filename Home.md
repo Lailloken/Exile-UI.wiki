@@ -10,11 +10,13 @@
 <br>
 
 - launch `Lailloken UI.ahk`
-- a small `LLK-UI` panel will appear in the top-left corner of the client
-  - this can be placed anywhere on the screen by dragging it with the mouse
+- a toolbar will appear in the top-left corner of the client  
+  ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/e65289b8-78a3-438f-8a0a-b07b7af111e9)
 
-  - click the panel to open the settings menu, right-click it to restart the script
-  - subtle update notifications will be sent through this panel: it will turn green to signal that updates are available in the `updater` section of the settings menu (if automatic update-checks are enabled)
+  - this can be placed anywhere on the screen by dragging the cogwheel icon
+
+  - click the panel to open the settings menu, right-click it to toggle the toolbar's orientation between horizontal and vertical
+  - subtle update notifications will be sent through this toolbar: it will turn green to signal that updates are available in the `updater` section of the settings menu (if automatic update-checks are enabled)
 <br>
 
 - in the `general` section of the settings menu, there are options to modify the client window with regards to resolution and/or window-mode
@@ -50,8 +52,4 @@
   - so instead of setting up a hotkey for every feature and having to memorize which does what, you calibrate different screen-checks and let the omni-key figure out which feature is the right one for the current situation
 <br>
 
-- some features are accessed via a button on screen, e.g. ![leveltracker](https://github.com/Lailloken/Lailloken-UI/assets/61888437/e39f24a3-6a95-476f-8bcc-6c4068c05f33) ![maptracker](https://github.com/Lailloken/Lailloken-UI/assets/61888437/76681403-1b23-4adc-b03d-3be6d791f7f3) ![notepad](https://github.com/Lailloken/Lailloken-UI/assets/61888437/6a2cfbe6-acec-42f5-ad8e-03ab8a887aa9)
-
-  - these can be resized in the settings menu, and they can also be dragged and repositioned (just like the LLK-UI panel)
-
-  - they mostly use quest icons to blend in better with the in-game interface when placed on top of it
+- some features are accessed via specific buttons on the toolbar, e.g. ![leveltracker](https://github.com/Lailloken/Lailloken-UI/blob/main/img/GUI/leveltracker.png) ![maptracker](https://github.com/Lailloken/Lailloken-UI/blob/main/img/GUI/maptracker.png) ![notepad](https://github.com/Lailloken/Lailloken-UI/blob/main/img/GUI/notepad.png)
