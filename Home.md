@@ -15,7 +15,8 @@
 
   - this can be placed anywhere on the screen by dragging the cogwheel icon
 
-  - click the panel to open the settings menu, right-click it to toggle the toolbar's orientation between horizontal and vertical
+  - click the cogwheel icon to open the settings menu, right-click it to toggle the toolbar's orientation between horizontal and vertical
+  - long-click the green button to restart the tool, long-click the red button to close it
   - subtle update notifications will be sent through this toolbar: it will turn green to signal that updates are available in the `updater` section of the settings menu (if automatic update-checks are enabled)
 <br>
 
