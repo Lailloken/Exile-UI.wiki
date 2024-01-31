@@ -52,4 +52,4 @@
   - so instead of setting up a hotkey for every feature and having to memorize which does what, you calibrate different screen-checks and let the omni-key figure out which feature is the right one for the current situation
 <br>
 
-- some features are accessed via specific buttons on the toolbar, e.g. ![leveltracker](https://github.com/Lailloken/Lailloken-UI/blob/main/img/GUI/leveltracker.png) ![maptracker](https://github.com/Lailloken/Lailloken-UI/blob/main/img/GUI/maptracker.png) ![notepad](https://github.com/Lailloken/Lailloken-UI/blob/main/img/GUI/notepad.png)
+- some features are accessed via specific buttons on the toolbar, e.g. ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/8dc7b19e-6564-43bd-9353-35d10e47ae9b)
