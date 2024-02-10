@@ -31,11 +31,15 @@
 
 - additionally, that member and their position will be tracked and automatically placed into the right spot in the overview
 - the overview uses text-highlighting to show whether current constellations are good or not
-  - green highlighting on a member means that they are in the optimal position, and that there is no spot with a better reward
+  - green: the member is in the optimal position and there is no spot with a better reward (only equal at best)
 
-  - red highlighting on a member means that they have better rewards elsewhere
-  - green highlighting on a division means that it has reached its optimal state, and that each preferred T1 position is "occupied"
-  - NOTE: neutral (white) rewards have no weighting, i.e. they are not worse than T1 but also not better than T3
+  - red: the member has better rewards elsewhere
+  - white: the current position is as good as any
+  - green highlighting on a division-name (first row) means that it has reached its optimal state, and that each preferred T1 position is "occupied"
+
+- NOTE: setting/leaving a reward on a member neutral (white) will leave it without weighting
+
+  - if a member is currently in a red division and every other division is white, the overview will highlight that member white (i.e. position is as good as any)
 <br>
 
 ## Image recognition: setup & calibration
@@ -44,16 +48,10 @@
 - hold right-click and press the omni-key **`while hovering over a syndicate member`** to initiate screen-capping
 
 - the Windows snipping tool will open with which to screen-cap a specific part of the member's 'display card'  
-![image](https://user-images.githubusercontent.com/61888437/170977692-8d649452-4934-4445-ab1a-c53bf10d3b93.png) ![image](https://user-images.githubusercontent.com/61888437/170977542-56fdaf0e-57a7-4d79-bfff-be43cfb0430f.png)  
-![image](https://user-images.githubusercontent.com/61888437/175092431-427106f0-cb84-4d67-a9f6-418c95cac51f.png)  
 
-  - don't screen-cap the character themselves because the background is different depending on whether they are leader or not
-
-  - if a name on the 'display card' has two lines, screen-cap the second line
-
-  - try to screen-cap parts of the name that don't overlap with the image (yellow area in picture 2), while also avoiding the side-edges (use the discoloration of the parchment as a guide and add a little more distance to be safe)
-
-  - from my testing, screen-capping parts of an area within the yellow box in the second picture is enough for image recognition to succeed
+| rough guiding rules | example |
+|---|---|
+| 1. never go past the width of the division-name (blue)<br><br>2. if the name takes two lines, screen-cap the second line (yellow)<br><br>3. if the name only takes one line, avoid the picture and only<br>screen-cap the bottom part of the name (green)<br><br>4. each division-name has to be screen-capped once as well (orange) | ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/17e15ba7-90f9-465b-9ec6-424d328f649c) |
 
 - a new window will open with a preview of the screen-cap and a dropdown-menu to select the corresponding member/division from  
 ![image](https://user-images.githubusercontent.com/61888437/175093074-98625f3f-8b38-487f-bd4c-e6a3d5b198d1.png)  
