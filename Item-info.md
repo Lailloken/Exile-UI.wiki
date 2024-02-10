@@ -1,10 +1,7 @@
 ## Feature Overview
-- compact and customizable item-tooltip to determine loot quality at a glance
-
 - highlights specific item-mods as (un)desired based on your preferences
-  - also supports class-specific highlighting, e.g. flat ele-dmg on claws only
 
-- visualizes the tier of each item-mod (rares) and how well they are rolled
+- adds colored highlighting to mod-tiers, making it easy to spot low/high-tier items at a glance
 
 - shows the drop-tier of unique items, as well as individual and overall roll-percentages
 
@@ -19,23 +16,14 @@
 ## Requirements
 - for users with non-standard in-game keybinds: go to the `hotkeys` section in the settings menu and do the required configuration
 
-- the item-comparison (league-start mode) feature requires setting up the inventory pixel-check in the `screen-checks` section of the settings menu
+- the item-comparison feature (league-start mode) and shift-click activation require setting up the inventory pixel-check in the `screen-checks` section of the settings menu
 <br>
 
 ## User Interface & Settings
 - optional UI-element: red markers that can be placed while shift-clicking wisdom scrolls on items
-  - these can be placed via right-clicks while the shift-trigger is active
+  - these can be placed via right-clicks while using shift-click activation
 
 - this feature has its own section in the settings menu, with customization and sub-feature options
-<br>
-
-## Customization Options
-- to change colors for tiers or ilvl, copy an RGB hex-code into clipboard and click the field you want to apply that color to under `highlight customization`
-  - to reset a color to the default one, right-click the field
-
-- (un)desired mods can be saved in up to five individual profiles, which allows build-specific highlighting
-- there are two buttons to reset the lists of (un)desired mods in the current profile
-- if the tooltip is already open, UI and feature settings will automatically apply
 <br>
 
 ## General Usage
@@ -43,10 +31,6 @@
 
 - pressing ESC or clicking into the game will close the tooltip
 - if the tooltip is already open, a normal press of the omni-key is enough to open the tooltip for the next item (to make it easier to cycle between multiple items)
-- you can highlight the listed modifiers in the tooltip by clicking the small rectangles right next to them
-  - left-clicking will highlight a mod with the T1 color, right-clicking will highlight it with the T6 color
-
-  - long clicks will highlight a mod specifically for the given class (e.g. rune dagger, one-handed sword, etc.)
 <br>
 
 ## Tooltip Structure
