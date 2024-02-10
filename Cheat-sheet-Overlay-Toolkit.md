@@ -45,7 +45,7 @@
   - click 'test' to see if the screen-capped image can be found on screen
   - the button in the list will remain red until a test has returned a positive result
 
-- after successful calibration, pressing the cheat-sheet hotkey while the Sanctum map is open should show this tooltip near the cursor  
+- after successful calibration, pressing the cheat-sheet hotkey-combination while the Sanctum map is open should show this tooltip near the cursor  
   ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/40d10d5e-8aef-4c57-8b59-63f7a3e245b6)
   - this means the cheat-sheet can generally be accessed and is merely missing content
 <br>
@@ -71,7 +71,7 @@
 - after importing the image, slot 01 will show additional options, and slot 02 will be highlighted as the new lowest free slot  
   ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/0a24fc89-21a7-4c52-b094-e0f8e92adda6)
 
-- if you now press ALT + omni-key (or whichever combination you chose) while the sanctum map is open, the image will be overlaid in the center of the screen  
+- if you now press the hotkey-combination while the sanctum map is open, the image will be overlaid in the center of the screen  
   ![image](https://user-images.githubusercontent.com/61888437/223756256-1e5577a6-2690-41bc-8de9-2ac8bf66816b.png)
   - while the overlay is active, you can use the arrow keys to change its position, F1/F2 to resize it, and F3 to reset the size
 
