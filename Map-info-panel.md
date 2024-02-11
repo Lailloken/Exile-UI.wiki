@@ -7,12 +7,16 @@
 <br>
 
 ## User Interface & Settings
-- main UI-elements:
-  - map-info tooltip: accessed via omni-clicking (default: middle mouse) a map
-
-  - (optional) map-info panel: accessed via holding down TAB
-
 - this feature has its own section in the settings menu, with customization and sub-feature options
+
+| main UI-elements &<br>user interaction | screenshots |
+|---|---|
+| **map-info tooltip for rolling maps:**<br><br>1. categorized map mods<br>- hover over a mod and press 1-4 to apply highlighting, or space to strike it out<br><br>2. mod-count \| quantity \| pack size<br><br>3. summary of the overall map difficulty | ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/caa56565-22ed-4f3d-aa91-aed6d5aaf955) |
+| **map-info panel to re-check mods (optional):**<br><br>- hold TAB to show this panel on the right edge of the client<br><br>- hides mods that were struck out<br><br>- hides mod values to be even more compact<br><br>- this panel is unclickable and can no longer be customized | ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/84c83c91-4dc4-4ebb-8f39-7c7b83146549) |
+<br>
+
+## Requirements
+- the shift-click refresh feature requires the `inventory` pixel-check to be set up correctly in the `screen-checks` section of the settings menu
 <br>
 
 ## Setup
@@ -20,27 +24,19 @@
 
 - omni-click a map to show the tooltip, then adjust the text-size to your liking
 
-- font-colors can also be changed from here
-  - copy an RGB-hexcode into the clipboard, then click one of the five buttons to apply it to that rank
+- font-colors can also be changed from here by clicking the `header` or number buttons
+
+  - you can decide for yourself how many tiers of difficulty you want to use
 <br>
 
 ## General Use
 - omni-clicking a map will show the map-info tooltip above the cursor
 
-- the individual map-mods can be highlighted with different colors
-  - hover over a mod, then press keys 1-4 to apply the corresponding color set up in the settings menu
-
-  - it's up to the user to decide how many colors to use, i.e. it's not necessary to use all 4
-  - press space while overing over a mod to strike it out and ignore it
+- hover over mods and press 1-4 to apply colors, or space to strike out a mod
 
 - pressing ESC or clicking into the game will close the tooltip
-<br>
 
 - optional: holding down TAB will show the map-info panel on the right side of the screen
-  - the text is now right-aligned, and the mod-values are hidden
-
-  - mods that have been ignored will no longer be shown
-  - the panel is no longer clickable, and the mods' highlighting cannot be modified
 <br>
 
 ## Tooltip/Panel Structure
@@ -48,7 +44,7 @@
   - currently implemented groups: player, monsters, bosses, area, heist, expedition
 
 - the mods will be ordered by descending difficulty/rank (4 -> 1, the keys pressed to apply highlighting)
-  - ignored mods will always be listed at the bottom of each group, and they will also be ordered by descending difficulty/rank
+  - mods you struck out will always be listed at the bottom of each group, and they will also be ordered by descending difficulty/rank
 
 - the bottom of the tooltip/panel shows a summary of a map's mod-count, quantity, and pack-size, as well as a color spectrum to represent overall difficulty  
 ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/8132bb82-6636-488c-90bb-a4c4457394a9)  
