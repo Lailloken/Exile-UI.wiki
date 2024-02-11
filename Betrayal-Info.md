@@ -9,8 +9,8 @@
 ## User Interface & Settings
 | main UI-elements &<br>user interaction | example |
 |---|---|
-| **syndicate overview:**<br><br>1. hover over a name to show the reward overview<br><br>2. hold right-click over a name to kick them out<br><br>3. hold right-click over a division-name to kick everyone out<br><br>4. hold right-click over `unassigned` to set everyone to unassigned | ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/b84e6bc6-5571-4a82-b1f9-597ee2c2daf8) |
-| **reward overview:**<br><br>1. hover over a reward and press 1-3 to add highlighting, or space to reset to white<br><br>2. hold right-click over the name to set the member to unassigned | ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/c2b18fc8-0fb6-47ce-8246-8e4fa35d2e95) |
+| **syndicate overview:**<br><br>- hover over a name to show the reward overview<br><br>- hold right-click over a name to kick them out<br><br>- hold right-click over a division-name to kick everyone out<br><br>- hold right-click over `unassigned` to set everyone to unassigned | ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/b84e6bc6-5571-4a82-b1f9-597ee2c2daf8) |
+| **reward overview:**<br><br>- hover over a reward and press 1-3 to add highlighting, or space to reset to white<br><br>- hold right-click over the name to set the member to unassigned | ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/c2b18fc8-0fb6-47ce-8246-8e4fa35d2e95) |
 
 
 - this feature has its own section in the settings menu, with UI and customization options
