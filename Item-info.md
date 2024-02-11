@@ -20,6 +20,11 @@
 <br>
 
 ## User Interface & Settings
+| main UI-elements &<br>user interaction | example |
+|---|---|
+| **unique items:**<br><br>1. roll-% of individual mods (same value as the bar under the mod-text)<br><br>2. combined roll-%, i.e. how close the item is to being perfectly-rolled<br><br>3. drop-tier/category: `T0-5`, `league`, `limited`, `uber`, `pinnacle`, `boss`, `vaal`, `recipe` | **abyssus, ezomyte burgonet:**<br>![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/f557246e-0eda-4eca-ad14-6a188e073510) |
+| **non-unique items:** | |
+
 - optional UI-element: red markers that can be placed while shift-clicking wisdom scrolls on items
   - these can be placed via right-clicks while using shift-click activation
 
