@@ -24,33 +24,14 @@
 |---|---|
 | **toggle button on the main toolbar:**<br>- click to toggle the main guide-overlay<br>- right-click to toggle the gear tracker | ![img](https://github.com/Lailloken/Lailloken-UI/blob/main/img/GUI/leveltracker.png) |
 | **main guide-overlay:**<br>1. step-by-step guide text<br><br>2. drag to move overlay, right-click to reset overlay position<br><br>3. click: go to previous page, long-click: reset guide-progress<br><br>4. click: go to next page, long-click: fast-forward to current area<br><br>5. **optional campaign timer (`total time` \| `act #` \| `act time`):**<br>- click `act #` to pause/resume<br>- long-right-click `act #` to reset timer & guide-progress<br><br>6. **number of zone-layouts (optional):**<br>- hold TAB to view available layouts for the current zone<br><br>7. **effective exp gained in the current zone (optional)**<br>- requires your character name in the `general` settings | ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/40ec9c76-28df-4024-93bd-e4db70f909ab) |
-| **gear tracker (optional twink-leveling feature):** | |
-- main UI-elements:
-  - toggle button ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/e258a6b0-dfec-44ba-8ec6-6141cfb7f59b) that can be placed anywhere on the main monitor by dragging it with the mouse
-
-  - text-panel displaying the guide, control-bar (back and forward buttons) with zone-layout count and e-exp display
-  - (optional) gear-tracker panel at the bottom edge of the screen
-  - (optional) timer at the bottom edge of the screen
-<br>
-
-- general inputs:
-  - clicking the toggle button will show/hide the guide overlay
-
-  - right-clicking the toggle button will show/hide the gear tracker (if enabled)
-  - optional: holding TAB in an area with available zone-layouts (ZL) will display them in an overlay
-  - optional: hold TAB to display the timer (it's hidden while running)
-  - optional: holding the omni-key while the skilltree is open will display the overlay with PoB-skilltree screenshots
-<br>
-
-
 <br>
 
 ## Initial Setup
-- open the settings menu by clicking the `LLK-UI` panel and go to the `leveling tracker` section
+- open the settings menu by clicking the cogwheel icon on the toolbar and go to the `leveling tracker` section
 
-- after enabling the feature, the toggle button will appear in the game-client's top-left corner
+- after enabling the feature, the toggle button will appear in the tool's main toolbar
 
-- UI settings can be changed once a guide has been imported and the overlay is on screen
+- UI settings can be changed once a guide has been imported and the guide overlay is on screen
 <br>
 
 ## Setting up the Guide
@@ -70,10 +51,7 @@
 
   ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/e8ab6407-151c-40db-a968-2ea57cedef94)
 
-- it does not block clicks (except for the `<` and `>` buttons which are used to go to the previous/next page)
-  - you can long-click `<` to reset the guide and start over
-
-  - you can long-click `>` to fast-forward to the current location (as long as there still is at least one mention of it left in the guide)
+- it generally does not block clicks, except for the `<` and `>` buttons
 
 - most of the time, it will show multiple steps of the guide and refer to a specific location in the last line
 
@@ -89,7 +67,7 @@
 
   ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/799a9fa8-0fb2-43d3-8534-0437a8caa32f)  
 
-  - hold TAB to display the hint image above the guide-overlay
+  - hold TAB to display the hint illustration
 
     ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/406bd926-656a-4949-80f9-e6751eb24fd4)  
 <br>
@@ -97,17 +75,14 @@
 ## Timer: Setup & Usage
 - this feature needs to be enabled in the settings menu
 
-- once enabled, the timer will show at the bottom edge of the client 
-![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/636f2da1-9270-4a19-b004-e286d4b8de72)
-  
-- click `act` to start/pause the timer
-  - while running, the timer-panel remains hidden and only shows while holding TAB
+- once enabled, the timer will show between the guide text and the control buttons  
+![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/4bf91cdc-b003-4342-9195-212b5989791e)
 
-- how to start a run
-  - create a new character and enter Twilight Strand, pause the timer (if it's running)
+- how to (re)start a run
+  - create a new character and enter Twilight Strand `(this step is important for correct CSV-logging)`
 
-  - long-click `total` to reset the timer **and** the guide
-  - click `act` to start the timer
+  - long-click `act #` to reset the timer **and** the guide progress
+  - click `act #` to start the timer
 
 - there's basic CSV-logging to a `campaign runs.csv` file in the `export` folder of the script
   - times are added as you transition between acts
@@ -118,9 +93,11 @@
 ## Timer: Behavior
 - the timer runs independently of the guide or its progress, and instead uses your current location to transition between acts
 
+  - `act #` will change to `act # + 1` whenever you enter a zone of that act (not when skipping through the guide by using the ` > ` button
+
 - there is an option to automatically pause the timer while in hideout (for trades, etc.) and resume it upon leaving again
 - the timer pauses while neither the PoE client nor an LLK-UI window/overlay are focused, which means ALT-TAB time will not be logged
-- starting a new session / restarting the script will put the timer into pause-mode, requiring you to click `act` whenever you wish to continue
+- starting a new session / restarting the tool will put the timer into pause-mode (grayed out), requiring you to click `act #` whenever you wish to continue
 - the timer sees a run as completed upon entering the Karui Shores: the timers will pause and turn green
 <br>
 
@@ -137,7 +114,7 @@
 - the bottom-right of the leveling tracker overlay shows ` x% `, which refers to the effective experience gained from the current area
   - requires you to specify you character's name in the `general` section of the settings menu
 
-  - keep an eye on this if you want to avoid overleveling and spending too much time
+  - keep an eye on this if you want to avoid over-leveling/pacing
 <br>
 
 ## Gear Tracker
@@ -147,16 +124,14 @@
 
 - it is primarily designed around twink-leveling but can be used in different ways
 
-- you can add items to this UI, and it will notify you once you have reached their level requirements (flashing toggle button)
-
-  ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/a99acf8a-1768-4487-ab1a-1bb1b7e7322f)
+- you can add items to this UI, and it will notify you once you have reached their level requirements: the toggle button in the toolbar will show a green number
 
 - importing a build via [exile-leveling](https://heartofphos.github.io/exile-leveling/) will automatically add all the gems in that build to the tracker, so you don't have to do it manually
 
 - it can also be used on its own, without importing a guide/PoB-build
 
 - right-click the toggle-button to show/hide the gear-tracker panel:
-  - this panel will always be positioned at the bottom-edge of the client-window
+  - this panel will be positioned in the center of the client-window
 
 - while the gear tracker is open, omni-clicking items will add them to the tracker
   - equippable items will be highlighted in green
@@ -215,7 +190,7 @@
 
   ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/bb4bf16f-182f-40df-8986-41af12bd4d02)
 
-- images all have their own slots and they are loaded into them by pasting or screen-capping
+- images all have their own slots into which they are loaded via pasting or screen-capping
   - click paste to insert one or more files from clipboard (copied via file explorer), or raw image data (copied from an image editor or browser)
 
   - click snip to open a snipping widget with which to capture images directly from your screen
