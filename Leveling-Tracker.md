@@ -1,20 +1,30 @@
 ## Feature Overview
 - tracks your campaign-progress and dynamically overlays leveling-guides generated via [exile-leveling](https://heartofphos.github.io/exile-leveling/) (by [HeartofPhos](https://github.com/HeartofPhos)) onto the game-client
 
-- highlights gems and items from the build-guide in the vendor-window with a single hotkey-press
-- generates [search-strings](https://github.com/Lailloken/Lailloken-UI/wiki/Search-strings) to quickly bulk-buy every gem in the build-guide from vendors (primarily for twink-leveling)
-- optional: zone-layout overlays for many campaign-areas
-- optional: tracks your level and notifies you when gems from the guide or manually-added items are ready to be equipped (primarily designed for twink-leveling)
-- optional: displays the effective exp gained in the current area (to prevent overleveling)
-- optional: import screenshots of your PoB skilltree to access and overlay them on-demand while playing
+- highlights gems and items from the build-guide in the vendor-window with a single keypress
+- optional: zone-layout overlays for many campaign-areas, exp-penalty calculation to prevent over-leveling/pacing
+- twink-leveling features:
+  - generates [search-strings](https://github.com/Lailloken/Lailloken-UI/wiki/Search-strings) to quickly bulk-buy every gem in the build-guide from vendors
+
+  - tracks your level and notifies you when gems from the guide or manually-added items are ready to be equipped
+- optional: import screenshots of your PoB skilltree to access and overlay them with a single keypress
 - optional: a timer can be set up to record your act and total campaign time which will also be logged in a CSV-file for statistical analysis
 <br>
 
 ## Requirements
 - local game-client (cloud/stream services are not supported)
+
+- skill-tree overlays require the `skilltree` image-check to be set up correctly in the `screen-checks` section of the settings menu
 <br>
 
 ## User Interface & Settings
+- this feature has its own section in the settings menu, with UI and sub-feature settings
+
+| main UI-elements &<br>user interaction  | screenshot |
+|---|---|
+| **toggle button on the main toolbar:**<br>- click to toggle the main guide-overlay<br>- right-click to toggle the gear tracker | ![img](https://github.com/Lailloken/Lailloken-UI/blob/main/img/GUI/leveltracker.png) |
+| **main guide-overlay:**<br>1. step-by-step guide text<br><br>2. drag to move overlay, right-click to reset overlay position<br><br>3. click: go to previous page, long-click: reset guide-progress<br><br>4. click: go to next page, long-click: fast-forward to current area<br><br>5. **optional campaign timer (`total time` \| `act #` \| `act time`):**<br>- click `act #` to pause/resume<br>- long-right-click `act #` to reset timer & guide-progress<br><br>6. **number of zone-layouts (optional):**<br>- hold TAB to view available layouts for the current zone<br><br>7. **effective exp gained in the current zone (optional)**<br>- requires your character name in the `general` settings | ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/40ec9c76-28df-4024-93bd-e4db70f909ab) |
+| **gear tracker (optional twink-leveling feature):** | |
 - main UI-elements:
   - toggle button ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/e258a6b0-dfec-44ba-8ec6-6141cfb7f59b) that can be placed anywhere on the main monitor by dragging it with the mouse
 
@@ -32,7 +42,7 @@
   - optional: holding the omni-key while the skilltree is open will display the overlay with PoB-skilltree screenshots
 <br>
 
-- this feature has its own section in the settings menu, with UI and sub-feature settings
+
 <br>
 
 ## Initial Setup
