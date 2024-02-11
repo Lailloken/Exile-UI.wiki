@@ -7,9 +7,11 @@
 <br>
 
 ## User Interface & Settings
-- main UI-elements:
-  - syndicate overview as an overlay while holding the omni-key on the syndicate board
-    ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/b84e6bc6-5571-4a82-b1f9-597ee2c2daf8)
+| main UI-elements &<br>user interaction | example |
+|---|---|
+| **syndicate overview:**<br><br>1. hover over a name to show the reward overview<br><br>2. hold right-click over a name to kick them out<br><br>3. hold right-click over a division-name to kick everyone out<br><br>4. hold right-click over `unassigned` to set everyone to unassigned | ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/b84e6bc6-5571-4a82-b1f9-597ee2c2daf8) |
+| **reward overview:**<br><br>1. hover over a reward and press 1-3 to add highlighting, or space to reset to white<br><br>2. hold right-click over the name to set the member to unassigned | ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/c2b18fc8-0fb6-47ce-8246-8e4fa35d2e95) |
+
 
 - this feature has its own section in the settings menu, with UI and customization options
 <br>
@@ -18,16 +20,13 @@
 - the `betrayal` image-check has to be set up in the `screen-checks` section of the settings menu
 <br>
 
-## Usage without calibration
-- the overlay is accessed by holding the omni-key (default: middle mouse) when the syndicate board is up
-
-- hover over a name in the overview to display that member's rewards underneath
-- hover over a specific reward and press 1-3 to apply highlighting, or space to remove it
+## General Usage
+- the syndicate overview is accessed by holding the omni-key (default: middle mouse) when the syndicate board is on screen
 <br>
 
 ## Usage with calibration
 - if you have calibrated the image-recognition for every member and each division, the rewards will show underneath the cursor while hovering over a members display-card (and the current division will be highlighted in gray)  
-  ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/27d75ef4-a6b2-4772-be93-2599af1ccd5e)
+  ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/0b133da9-fba9-4427-8e7d-9375dbb22b32)
 
 - additionally, that member and their position will be tracked and automatically placed into the right spot in the overview
 - the overview at the top uses text-highlighting to show whether current constellations are good or not
@@ -59,7 +58,7 @@
 
   - upon clicking an item on the list, the screen-cap will be saved and that member/division should be detectable via image recognition
 
-- [example video](https://www.youtube.com/watch?v=TtrOUQWSDkE) of this process
+- [example video](https://www.youtube.com/watch?v=TtrOUQWSDkE) of this process `(NOTE: it's an older version that doesn't use the rules stated above, but the general process is still the same)`
 <br>
 
 ## Compatibility: older Windows versions
