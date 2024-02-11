@@ -6,10 +6,13 @@
 - shows the drop-tier of unique items, as well as individual and overall roll-percentages
 
 - provides additional information on a given item:
-  - DPS-values for weapons
+  - DPS breakdown for weapons
 
-  - strength of defense-stats compared to the highest values within the item-class
+  - how base-stats compare to the best possible value within the item-class
   - base-percentile defense roll
+  - anoint-recipes on anointed jewelry
+  - required ilvl to roll every possible mod
+
 - optional league-start feature: compares a given item to the one you have currently equipped
 <br>
 
