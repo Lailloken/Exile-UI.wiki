@@ -20,15 +20,14 @@
 <br>
 
 ## User Interface & Settings
+- this feature has its own section in the settings menu, with customization and sub-feature options
+<br>
+
 | main UI-elements &<br>user interaction | example |
 |---|---|
 | **unique items:**<br><br>1. roll-% of individual mods (same value as the bar under the mod-text)<br><br>2. combined roll-%, i.e. how close the item is to being perfectly-rolled<br><br>3. drop-tier/category: `T0-5`, `league`, `limited`, `uber`, `pinnacle`, `boss`, `vaal`, `recipe` | **abyssus, ezomyte burgonet:**<br>![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/f557246e-0eda-4eca-ad14-6a188e073510) |
-| **non-unique items:** | |
-
-- optional UI-element: red markers that can be placed while shift-clicking wisdom scrolls on items
-  - these can be placed via right-clicks while using shift-click activation
-
-- this feature has its own section in the settings menu, with customization and sub-feature options
+| **non-unique items:**<br><br>1. mod-tiers with customizable highlighting<br><br>2. (un)desired highlighting:<br>- click to mark mod as desired, long-click to mark mod as desired on this specific item-class<br>- right-click to mark as undesired, long-right-click to mark as undesired on this specific item-class<br><br>3. item-level & item-level required to roll every mod in the pool<br><br>4. base-stats (e.g. armor, evasion, flat phys, crit, attack speed) and how they compare to the best-in-class value | **jewelled foil:**<br>![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/e8fd2492-33e4-45d0-8e9a-5207d409d8c4) |
+| **shared UI-elements:**<br><br>A. base-percentile roll (sacred orb)<br><br>B. explicit mods:<br>- click to swap the min/max values to better reflect which is better or more desired (e.g. `increased phys-dmg taken`)<br><br>C. DPS breakdown & total DPS | |
 <br>
 
 ## General Usage
@@ -38,45 +37,17 @@
 - if the tooltip is already open, a normal press of the omni-key is enough to open the tooltip for the next item (to make it easier to cycle between multiple items)
 <br>
 
-## Tooltip Structure
-![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/db69e762-2179-443d-86e3-3cb431fdfa95)  
-
-- the tooltip is laid out in a way that moves the most relevant information to the right side
-
-- thicker horizontal lines are used to divide implicits, prefixes, and suffixes in order to make the item's structure more apparent at a glance
-  - these lines also represent certain item characteristics by means of color-coding: white (default), red (corrupted), yellow (25%+ quality), teal (mirrored)
-<br>
-
-- the right-most column (purple box) shows colored cells that visualize the item's affix-tiers: high (green) -> low (red)
-  - if you see a lot of green, the item's affixes are generally high-tier
-
-  - cells with a ` # ` indicate special/untiered mods (e.g. veiled, delve, incursion, etc.)
-<br>
-
-- the slim column (blue box) contains cells that indicate your preference towards the mod in question
-  - click a cell to apply the T1 color and to mark the associated mod as preferred/desired
-
-  - right-click a cell to apply the T6 color and to mark the associated mod as undesired
-  - if you see a lot of green, the item's affixes are generally preferred/desired
-<br>
-
-- the top row (yellow box) is optional and shows general information about the item-base, i.e. ilvl and attack/defense stats
-  - again, the most important information is placed towards the right
-
-  - the ilvl-cell will be highlighted if the item meets the highest required ilvl for its class
-  - individual base-stat cells will be highlighted if the item is the best-in-class for a given stat
-  - the percentage-values indicate how close a defense/attack stat is to the best-in-class item of that stat
-<br>
-
 ## Colors
-- the colors that the tooltip uses can be customized by means of RGB hex-codes  
+- the colors that the tooltip uses can be customized by clicking the corresponding fields shown below  
 ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/54d95784-8f69-4098-bc95-7c74df089ecf)
 
-- desired highlighting and base-stat highlighting use `tier 1`
-- class-specific desired highlighting uses `FR`
-- undesired highlighting uses `tier 6`
-- class-specific undesired highlighting uses `ilvl 52`
-- eldritch implicits are highlighted with `tier 4` to `tier 1` for the regular implicits (the one from the embers/ichors), and a special pattern for the two upgraded ranks (red text on white background, imitating NeverSink's T1 pattern)
+- some colors are re-used in certain situations
+
+| color | use-case | color | use-case |
+|---|---|---|---|
+| `tier 1` | desired mods, best-in-class base stat, 99-100% base-percentile, max ilvl requirement | `FR` | desired mods (item-class-specific) |
+| `tier 6` | undesired mods | `ilvl 52` | undesired mods (item-class-specific) |
+| `tier 1-4` | regular eldritch implicits (from embers/ichors) | | |
 <br>
 
 ## Implicits and Cluster/Blight enchants
@@ -123,6 +94,8 @@
 ## Shift-click Activation
 - the settings menu has an option to automatically refresh the tooltip while applying currency/crafting items
 
+  - this option requires the `inventory` pixel-check to be calibrated correctly in the `screen-checks` section of the settings menu
+
 - how to use:
 
   - hold shift, right-click a crafting/currency item, and then left-click a craftable item to refresh the tooltip
@@ -131,7 +104,7 @@
 
   - the tooltip will automatically hide after releasing the shift-key
 
-  - pressing ESC or clicking into the game will hide the red markers
+  - pressing ESC or clicking into the game (i.e. clicking `accept` while vendoring) will hide the red markers
 
 - the primary use-case is vendoring stuff after a map, or mass-identifying multiple items while mapping (e.g. piles of fractured items)
 <br>
@@ -154,7 +127,7 @@
 <br>
 
 ## League-start Mode: Setup
-- this feature requires correctly setting up the `inventory` pixel-check in the `screen-checks` section of the settings menu
+- this feature requires the `inventory` pixel-check to be set up correctly in the `screen-checks` section of the settings menu
 
 - once the check is set up, small refresh buttons will appear whenever you hover over a gear-slot in the inventory (make sure the game is focused, and not the settings menu)
 <br>
@@ -166,7 +139,7 @@
 
   - this shows the stats of a general's brigandine (STR/DEX body armor)
 
-  - its combined armor and evasion reaches 90% of the value on the best STR/DEX body armor, while the individual stats reach 50% of the best STR and 45% of the best DEX body armor, respectively  
+  - its combined armor and evasion reaches 90% of the value on the best STR/DEX body armor (at 100% base-percentile), while the individual stats reach 50% of the best STR and 45% of the best DEX body armor, respectively  
 
   ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/255e27e2-633b-4bad-b1e6-85885ffaf402)
 
