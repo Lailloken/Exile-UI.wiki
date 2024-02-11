@@ -30,7 +30,8 @@
   ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/27d75ef4-a6b2-4772-be93-2599af1ccd5e)
 
 - additionally, that member and their position will be tracked and automatically placed into the right spot in the overview
-- the overview uses text-highlighting to show whether current constellations are good or not
+- the overview at the top uses text-highlighting to show whether current constellations are good or not
+  ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/b84e6bc6-5571-4a82-b1f9-597ee2c2daf8)
   - green: the member is in the optimal position and there is no spot with a better reward (only equal at best)
 
   - red: the member has better rewards elsewhere
@@ -53,7 +54,7 @@
 |---|---|
 | 1. never go past the width of the division-name (blue)<br><br>2. if the name takes two lines, screen-cap the second line (yellow)<br><br>3. if the name only takes one line, avoid the picture and only<br>screen-cap the bottom part of the name (green)<br><br>4. each division-name has to be screen-capped once as well (orange) | ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/17e15ba7-90f9-465b-9ec6-424d328f649c) |
 
-- a new window will open with a preview of the screen-cap and a dropdown-menu to select the corresponding member/division from  
+- a new window will open with a preview of the screen-cap and a dropdown-menu from which to select the corresponding member/division  
 ![image](https://user-images.githubusercontent.com/61888437/175093074-98625f3f-8b38-487f-bd4c-e6a3d5b198d1.png)  
 
   - upon clicking an item on the list, the screen-cap will be saved and that member/division should be detectable via image recognition
