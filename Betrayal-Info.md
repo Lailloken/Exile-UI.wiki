@@ -25,17 +25,16 @@
 <br>
 
 ## Usage with calibration
-- if you have calibrated the image-recognition for every member and each division, the rewards will show underneath the cursor while hovering over a members display-card (and the current division will be highlighted in gray)  
+- if you have calibrated image-recognition for every member and each division, the rewards will show underneath the cursor while hovering over a members display-card (and the current division will be highlighted in gray): you can switch back and forth between syndicate members while holding the omni-key, you don't have to press it again every time  
   ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/0b133da9-fba9-4427-8e7d-9375dbb22b32)
 
-- additionally, that member and their position will be tracked and automatically placed into the right spot in the overview
-- the overview at the top uses text-highlighting to show whether current constellations are good or not
+- additionally, that member and their position will be tracked and automatically placed into the right spot in the overview at the top which uses text-highlighting to show whether current constellations are good or not  
   ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/b84e6bc6-5571-4a82-b1f9-597ee2c2daf8)
   - green: the member is in the optimal position and there is no spot with a better reward (only equal at best)
 
   - red: the member has better rewards elsewhere
   - white: the current position is as good as any
-  - green highlighting on a division-name (first row) means that it has reached its optimal state, and that each preferred T1 position is "occupied"
+  - green highlighting on a `division-name (first row)` means that it has reached its optimal state, and that each preferred T1 position is "occupied"
 
 - NOTE: setting/leaving a reward on a member neutral (white) will leave it without weighting
 
