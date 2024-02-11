@@ -11,7 +11,7 @@
 
 | main UI-elements &<br>user interaction | screenshots |
 |---|---|
-| **map-info tooltip for rolling maps:**<br><br>1. categorized map mods<br>- hover over a mod and press 1-4 to apply highlighting, or space to strike it out<br><br>2. mod-count \| quantity \| pack size<br><br>3. summary of the overall map difficulty | ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/caa56565-22ed-4f3d-aa91-aed6d5aaf955) |
+| **map-info tooltip for rolling maps:**<br><br>1. categorized map mods<br>- hover over a mod and press 1-4 to apply highlighting, or space to strike it out<br><br>2. mod-count \| quantity \| pack size<br><br>3. summary of the overall map difficulty | ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/2b07fecf-5407-4627-a084-47d67c491c03) |
 | **map-info panel to re-check mods (optional):**<br><br>- hold TAB to show this panel on the right edge of the client<br><br>- hides mods that were struck out<br><br>- hides mod values to be even more compact<br><br>- this panel is unclickable and can no longer be customized | ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/84c83c91-4dc4-4ebb-8f39-7c7b83146549) |
 <br>
 
