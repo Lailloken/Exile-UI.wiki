@@ -18,9 +18,8 @@
 
 ## Usage
 - this feature is accessed via the context-menu of timeless jewels
-  - accessing it via the context-menu will automatically load the clicked jewel
 
-  - while the explorer is open, new jewels can be loaded by omni-clicking them, or by clicking 'import' to load one from the clipboard
+  - while the explorer is open, new jewels can be loaded by omni-clicking them, or by clicking 'import' to load one from the clipboard (e.g. trade-site)
 
 - the jewel sockets on the skill-tree overview can be clicked to show a list of resulting modifications to the notables around it
 
@@ -33,11 +32,11 @@
 
   - it is recommended to do that in the list on the right side (when no socket is selected) since it shows all modifications of a jewel type at once
 
-  - marking mods as desired makes the passive-tree overview show number labels (teal) next to the jewel sockets which indicate how many notables around them will be affected by these mods with the current seed
+  - marking mods as desired adds teal numbers to jewel sockets on to the passive-tree overview which indicate how many notables around them will be affected by (or turned into) these mods with the current seed
 
 - right-clicking skill-tree notables in the right list will mark them as prioritized and highlight them in green
 
-  - marking notables as prioritized makes the passive-tree overview show number labels (yellow) next to the jewel sockets which indicate how many prioritized notables will be affected by desired/prioritized legion notables with the current seed
+  - marking notables as prioritized adds yellow numbers to jewels sockets on the passive-tree overview which indicate how many prioritized notables will be affected by desired/prioritized legion notables with the current seed
 
 - it's possible to save different configurations of highlighting in up to five different profiles
 
