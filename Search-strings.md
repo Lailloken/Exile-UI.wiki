@@ -19,8 +19,7 @@
 <br>
 
 ## Setup: Simple Searches
-- use-cases have to be defined, set up, and calibrated in the settings menu before the script can access search-specific strings
-  - in this example, search-strings for Gwennen's gamble window will be set up
+- use-cases have to be defined, set up, and calibrated in the settings menu before the script can access search-specific strings: `in this example, search-strings for Gwennen's gamble window will be set up`
 
 - open the `settings menu` and go to the `search-strings` section
   - there is an edit-field next to 'add search:' into which the name of a use-case has to be entered  
@@ -30,7 +29,7 @@
   ![image](https://user-images.githubusercontent.com/61888437/227713372-52fe87b2-21c0-45e6-94ec-8de3aedbf050.png)
 
 - each use-case has a built-in screen-check that reads the screen whenever the omni-key is pressed in order to find a specific UI-element
-  - this screen-check has to be calibrated and tested first, which is represented by red highlighting on the buttons
+  - red text highlights that this screen-check has to be calibrated and tested first
 
   - click `cal` to initiate screen-capping
   - the Windows snipping tool will open with which to screen-cap an area of the in-game UI that is unique to the use-case in question  
