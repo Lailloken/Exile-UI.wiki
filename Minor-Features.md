@@ -1,9 +1,9 @@
 ## Alarm/Timer widget
-Features:
+**Features:**
 - movable, floating widget with alarm/countdown or stopwatch functionality
 ***
 
-Setup:
+**Setup:**
 - open the `minor qol tools` section of the settings menu and enable the feature
 
 - hold TAB to make the widget appear in the center of the top edge, then click it
@@ -13,7 +13,7 @@ Setup:
 - while the stopwatch is running, pick a font size and colors you like, then right-click the widget to stop and hide it
 ***
 
-Usage:
+**Usage:**
 - this widget is inactive (invisible) by default: hold TAB to activate it
 
 - while active, you can drag it with the mouse, or click it to open the text-field and enter a desired countdown time
@@ -48,13 +48,13 @@ Usage:
 <br>
 
 ## Lab-layout overlay and tracker
-Features:
+**Features:**
 - overlays an image of the lab-layout onto the client
 
 - optional: tracks your current position and marks completed rooms
-<br>
+***
 
-Setup:
+**Setup:**
 - this feature is accessible in two ways:
   - hold TAB while you are in the Aspirants' Plaza, then click the small icon in the top-left corner of the overlay
 
@@ -67,9 +67,8 @@ Setup:
 |- choose the desired layout, right-click the image, and click `copy image`<br><br>- a notification tooltip will pop up if the import was successful | ![image](https://user-images.githubusercontent.com/61888437/219871473-72915348-e309-485d-993d-f32d1c087f04.png) |
 | - optional: right-click the `lab compass file` link underneath the image and click `copy link address`<br><br>- a notification tooltip will pop up if the import was successful | ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/47cb83b8-8b16-4783-8e73-fbc2edfbf83e) |
 ***
-<br>
 
-Usage:
+**Usage:**
 - the overlay is displayed while holding down TAB in the lab or Aspirants' Plaza
 
 - if the compass-file was imported, colored squares will be placed on the overlay as you progress through the lab  
@@ -85,7 +84,7 @@ Usage:
   - green: both image and tracking are available
 ***
 
-Tracking:
+**Potential Tracking Issues:**
 - hovering over rooms shows a tooltip with its name (highlighted in green if it's the same type of room you're currently in)  
   ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/b06e1046-8d24-4600-aabe-bd5d4cb7f851)
   - in case the purple marker is placed on an incorrect room, you can long-click a room with green name to place the purple marker there instead
@@ -96,18 +95,18 @@ Tracking:
 <br>
 
 ## Notepad and Text-widgets
-Features:
+**Features:**
 - notepad window specifically for PoE notes
 
 - allows creating individual tabs to better sort notes
 - allows creating free-floating text-widgets that function like sticky-notes on your screen
 ***
 
-Setup:
+**Setup:**
 - open the `minor qol tools` section of the settings menu and enable the feature: this toggle button ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/1a46c860-3055-4fd5-8ad0-1bc28b72bab9) will appear in the main toolbar
 ***
 
-Usage:
+**Usage:**
 - click the toggle button to open the notepad
 
 - the notepad has individual tabs that need to be created first, so type in a name and press enter
