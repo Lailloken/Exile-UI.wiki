@@ -1,11 +1,17 @@
-## Alarm-timer widget
+## Alarm/Timer widget
 Features:
 - movable, floating widget with alarm/countdown or stopwatch functionality
+***
 
 Setup:
 - open the `minor qol tools` section of the settings menu and enable the feature
 
-- pick a font size and color you like
+- hold TAB to make the widget appear in the center of the top edge, then click it
+
+  - an edit-field will open: leave it blank and press ENTER to start the stopwatch
+
+- while the stopwatch is running, pick a font size and colors you like, then right-click the widget to stop and hide it
+***
 
 Usage:
 - this widget is inactive (invisible) by default: hold TAB to activate it
@@ -26,7 +32,6 @@ Usage:
 
 - since it counts up after 0:00, it also has stopwatch functionality if you leave the text-field blank and just press enter
   - if you left-click it while counting up it will restart at 0:00 (like the lap-feature on a traditional stopwatch)
-***
 <br>
 
 ## Context-menu for items
@@ -40,7 +45,6 @@ Usage:
 
   - craft of exile: the item's advanced item-info can be pasted into the import-window
   - vilsol's timeless jewel calculator: the necessary information will be copied and filled in automatically
-***
 <br>
 
 ## Lab-layout overlay and tracker
@@ -54,18 +58,19 @@ Setup:
 - this feature is accessible in two ways:
   - hold TAB while you are in the Aspirants' Plaza, then click the small icon in the top-left corner of the overlay
 
-  - use the context menu of a lab offering
+  - use the context-menu of a lab offering
 
 - either way will open poelab.com in your browser
-  - choose the desired layout, right-click the image, and click "copy image" (a notification tooltip will pop up if the import was successful)  
-![image](https://user-images.githubusercontent.com/61888437/219871473-72915348-e309-485d-993d-f32d1c087f04.png)
 
-  - optional: right-click the 'lab compass file' link underneath the image and click 'copy link address' (a notification tooltip will pop up if the import was successful)  
-  ![image](https://user-images.githubusercontent.com/61888437/219876488-bfb3b52f-54da-489f-b20c-c91ca8229fbc.png)
+| how to import layout data | screenshot |
+|---|---|
+|- choose the desired layout, right-click the image, and click `copy image`<br><br>- a notification tooltip will pop up if the import was successful | ![image](https://user-images.githubusercontent.com/61888437/219871473-72915348-e309-485d-993d-f32d1c087f04.png) |
+| - optional: right-click the `lab compass file` link underneath the image and click `copy link address`<br><br>- a notification tooltip will pop up if the import was successful | ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/47cb83b8-8b16-4783-8e73-fbc2edfbf83e) |
+***
 <br>
 
 Usage:
-- the overlay is displayed while holding down TAB while being in the lab or Aspirants' Plaza
+- the overlay is displayed while holding down TAB in the lab or Aspirants' Plaza
 
 - if the compass-file was imported, colored squares will be placed on the overlay as you progress through the lab  
   ![image](https://user-images.githubusercontent.com/61888437/219871866-98460a45-06c0-4103-8898-44882052face.png)
@@ -78,6 +83,7 @@ Usage:
 
   - yellow: only the image-file has been imported, tracking is unavailable
   - green: both image and tracking are available
+***
 
 Tracking:
 - hovering over rooms shows a tooltip with its name (highlighted in green if it's the same type of room you're currently in)  
@@ -87,7 +93,6 @@ Tracking:
 - once you enter an Aspirant's Trial, backwards movement to earlier rooms will no longer be tracked
 - if you have to restart the script mid-run for whatever reason, tracking will be reset and the purple marker will be placed onto the earliest room with the same name as the one you're currently in
   - if it's not the correct room, manually place the purple marker onto the correct one
-***
 <br>
 
 ## Notepad and Text-widgets
@@ -96,40 +101,42 @@ Features:
 
 - allows creating individual tabs to better sort notes
 - allows creating free-floating text-widgets that function like sticky-notes on your screen
+***
 
 Setup:
-- open the `minor qol tools` section of the settings menu and enable the feature
-  - this toggle button ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/1a46c860-3055-4fd5-8ad0-1bc28b72bab9), which can be resized and dragged, will appear in the game-client's top-left corner
-
-- pick a font size, color, and widget-opacity you like
+- open the `minor qol tools` section of the settings menu and enable the feature: this toggle button ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/1a46c860-3055-4fd5-8ad0-1bc28b72bab9) will appear in the main toolbar
+***
 
 Usage:
 - click the toggle button to open the notepad
 
 - the notepad has individual tabs that need to be created first, so type in a name and press enter
-- the size of the text-box always auto-adjusts to its content but can also be increased manually by dragging the bottom-right corner
-  - it doesn't refresh while typing, instead you have to click a tab to refresh the whole window
+- the size of the window always auto-adjusts to its content but can also be increased manually by dragging the bottom-right corner
+  - it doesn't refresh/resize while typing: instead, you have to click a tab to refresh the whole window
 
+- type in some text, then open the settings menu to change the font-size until you find the right size
 
-- as long as a tab is not empty, you can drag it out of the window to create a free-floating text-widget
-  - once placed, these widgets will be inactive (unclickable) until TAB is held down
+- as long as the text in a tab is not blank, you can drag it out of the window to create a free-floating text-widget
+  - by default, these are inactive (unclickable) and TAB needs to be held down to activate them
 
   - once activated, they can be dragged again, or right-clicked to be removed
 
+  - while a widget is on screen, you can adjust color and opacity settings to your liking
+
 - if there are at least two tabs with text, a new `grouped widget` tab will appear
-  - drag this tab out to create a widget containing the texts of every tab
+  - drag this tab out to create a unified widget that contains the texts of every tab
 
   - while it's active, hover over it and scroll to switch between tabs
-***
 <br>
 
 ## Orb of Horizons Tooltips
-- holding the omni-key while hovering over an orb of horizons will show a small panel with a list of maps and their natural tier
-  - press a letter to show the list of maps that start with that letter
+- holding the omni-key while hovering over a map will show a small panel with a list of natural maps of this tier
 
-- holding the omni-key while hovering over a map will show a small panel with a list of maps this one can change into
-  - if specify your character's name in the `general` section of the settings, it will also show the effective exp you'll get from that tier of map
-***
+  - if you specify your character's name in the `general` section of the settings, it will also show the effective exp you'll get from that tier of map
+
+- holding the omni-key while hovering over an orb of horizons (or pressing a letter-key after opening the map-tooltip mentioned above) will show a small panel with an alphabetical list of maps and their natural tier
+
+  - press a letter-key to show the list of maps with that initial letter
 <br>
 
 ## Essence Tooltips
