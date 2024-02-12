@@ -6,31 +6,23 @@
   - side-areas: lab trials, vaal side areas, abyss
 
   - optional content/mechanics: bestiary, betrayal, blight, delirium, delve, expedition, harvest, incursion, legion, metamorph, ritual
-  - loot dropped in individual map-runs
-  - kill-count for individual map-runs
+  - dropped loot & kill-count in individual map-runs
   - effective exp gained in a map
   - map mods rolled on a map
 <br>
 
 ## User Interface & Settings
-- main UI-elements:
-  - toggle button ![image](https://user-images.githubusercontent.com/61888437/198682587-038907a8-2292-4fdf-8731-21cc00e211a8.png) that can be resized and placed anywhere one the screen by dragging it with the mouse
-
-  - tracker panel (on top of the exp-bar, touching the left edge of the open inventory)
-  - log viewer
-
-- general inputs:
-  - holding TAB in a map will activate the tracker panel
-
-  - optional: holding TAB will scan the screen for optional league content
-
 - this feature has its own section in the settings menu, with customization and sub-feature options
+
+| main UI-elements & `user interaction` | screenshot |
+|---|---|
+| **toggle button on the main toolbar:**<br>- `click` to open the log-viewer, `right-click` to pause tracking | ![img](https://github.com/Lailloken/Lailloken-UI/blob/main/img/GUI/maptracker.png) |
+| **tracker panel**<br>- hidden while mapping, `hold TAB` to view<br><br>1. in hideout: `drag` to move the panel, `right-click` to reset position to default<br><br>2. map-name (tier) run-time<br>- `click` when it flashes red to update kill-tracker (optional)<br>- `long-click` when in hideout to manually log the run and "clear" the panel<br><br>3. side-content encountered in the map (optional) | ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/0b414f08-68fe-4a62-9b5b-28ad720b2c15) |
 <br>
 
 ## Requirements
-- the game-client has to be set to English (if there's enough demand, I may implement support for other languages)
-
 - optional loot tracking: `stash` image-check has to be set up correctly in the `screen-checks` section of the settings menu
+
 - optional mechanic tracking:
   - some mechanics can be tracked via voice-lines in the client.txt, which requires the in-game option `output dialogue to chat` to be enabled (bottom of the UI tab)
 
@@ -40,12 +32,7 @@
 ## Initial Setup
 - go the `mapping tracker` section of the settings menu and enable the feature
 
-- the toggle button will appear in the game-client's top-left coner, and the panel on the bottom edge
-
-  - adjust the button and text-size to your liking
-
-  - the panel should be positioned in the corner between inventory and exp-bar  
-    ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/bd63de6a-1be8-483a-b4af-c18302291b3b)
+- the toggle button will appear in the main toolbar, and the tracker panel on the bottom edge of the client
 <br>
 
 ## General Usage
@@ -58,15 +45,12 @@
   - the timer will also pause when the game-client is out of focus, so you can tab out or press the Windows key once to avoid logging AFK time (if you don't want to TP out, or need leave quickly)
 
 - entering a new instance will save the logged data of the previous one, and the panel will be updated with the new name, tier, and timer
-  - note: this also works if the new instance is using the same map-type as before (e.g. when running the same map-type over and over for target-farming)
-
-  - this means the tracker runs passively in the background and doesn't require user input
 
 - the logged data will also be saved automatically when the script closes, e.g. when you close the client at the end of a session
 
-- you can manually mark the map run as completed and save the data by long-clicking the name on the panel (a green progress-bar will fill underneath while holding)
+- you can manually log the map-run and "clear" the panel by long-clicking the map-name while in a hideout
 
-  - this should be used after finishing a map, knowing you will do something other than mapping afterwards (since only map-changes and closing the script trigger the auto-save)
+  - this can be used after finishing a map, knowing you will do something else, so there's no "pending" map in the tracker
 
 - you can temporarily pause/disable the tracker by right-clicking the toggle-button (the button and the panel-text will turn gray)
 
@@ -102,7 +86,7 @@
 - whenever you leave the map device, the panel will flash red as a reminder that the kill-count needs to be refreshed
   - clicking the map-name will trigger the /kill command again and calculate the kill-count difference
 
-  - refreshing the kill-count is only required `once per map`, i.e. when you leave it for the last time and know that you won't enter it again
+  - refreshing the kill-count is only required when you leave the map for the last time and know you won't enter it again: if you leave the map for trading or stashing only, you can ignore the flashing (it will stop once you re-enter)
 
 - entering a new map will save the logged data as usual, and the tooltip will prompt you to press the omni-key again
 <br>
