@@ -1,14 +1,15 @@
 ## Feature Overview
-- collect and record mapping-related statistics (maps per day, net run-time, effective exp, kills, content, etc.)
+- collect and record mapping-related statistics (maps per day, net run-time, effective exp, kills, side-content, etc.)
 
 - the collected data can be viewed via the log viewer while playing, or be exported as .csv files
 - optional statistics to collect:
-  - side-areas: lab trials, vaal side areas, abyss
+  - side-areas: lab trials, vaal side areas, abyssal depths
 
   - optional content/mechanics: bestiary, betrayal, blight, delirium, delve, expedition, harvest, incursion, legion, metamorph, ritual
   - dropped loot & kill-count in individual map-runs
   - effective exp gained in a map
   - map mods rolled on a map
+  - custom notes, and map-device stats (scarabs, sextants, Kirac mods)
 <br>
 
 ## User Interface & Settings
