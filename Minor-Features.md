@@ -122,10 +122,11 @@
 
   - while a widget is on screen, you can adjust color and opacity settings to your liking
 
-- if there are at least two tabs with text, a new `grouped widget` tab will appear
-  - drag this tab out to create a unified widget that contains the texts of every tab
+- you can also create a segmented version of a widget by dividing a tab's text into paragraphs
+  - insert a line with a single hash-sign (` # `) between paragraphs to divide a text
 
-  - while it's active, hover over it and scroll to switch between tabs
+  - drag this tab out to create a widget that only shows one paragraph at a time
+  - while it's active, hover over it and scroll to switch between paragraphs
 <br>
 
 ## Orb of Horizons Tooltips
