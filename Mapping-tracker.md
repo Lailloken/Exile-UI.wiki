@@ -130,17 +130,13 @@
 
 ## Accessing Logged Data
 - clicking the toggle button will open an interface to view logged data (pressing ESC will close it)  
-  ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/ede73a20-c735-44b2-9df9-18e9e53047d0)
+  ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/fc804290-4739-4539-870b-1b356905754b)
 
-- the drop-down menu lists all dates with available logged data, and selecting a date will display all runs from that day underneath
+- click the button next to `logs:` in the top left to open the date selector which shows dates and league periods with available runs  
+  ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/db10ada2-c3bf-4a93-ae37-3848bdbfbfae)
 
-- long-clicking the 'del'-button will delete the selected day (a red progress-bar will fill while holding)
+- you can export logged data into csv-files: long-click `export` to save the runs that are currently loaded into the log-viewer
 
-- you can export logged data into csv-files: long-click 'day' to export the selected day, and 'all' to export the complete data
+  - the csv-files will be stored in the `export` folder within the script's install folder
 
-  - the csv-files will be stored in the `export` folder within the script's install folder, either as `mapping tracker YYYY-MM-DD.csv` or `mapping tracker.csv`
-
-- some columns don't have text but simply colored cells to indicate stored data
-  - long-click these cells to view it in a tooltip
-
-- map names can be clicked to edit them (in case you want to add additional info), or long-right-clicked to be removed
+- some columns don't have text but simply highlighted cells to indicate stored data: click these cells to view it in a tooltip
