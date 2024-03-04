@@ -18,7 +18,7 @@
 | main UI-elements & `user interaction` | screenshot |
 |---|---|
 | **toggle button on the main toolbar:**<br>- `click` to open the log-viewer, `right-click` to pause tracking | ![img](https://github.com/Lailloken/Lailloken-UI/blob/main/img/GUI/maptracker.png) |
-| **tracker panel**<br>- hidden while mapping, `hold TAB` to view<br><br>1. in hideout: `drag` to move the panel, `right-click` to reset position to default<br><br>2. map-name (tier) run-time<br>- `click` when it flashes red to update kill-tracker (optional)<br>- `long-click` when in hideout to manually log the run and "clear" the panel<br><br>3. side-content encountered in the map (optional) | ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/0b414f08-68fe-4a62-9b5b-28ad720b2c15) |
+| **tracker panel**<br>- hidden while mapping, `hold TAB` to view<br><br>1. in hideout: `drag` to move the panel, `right-click` to reset position to default<br><br>2. map-name (tier) run-time<br>- `click` when it flashes red to update kill-tracker (optional)<br>- `long-click` when in hideout to manually log the run and "clear" the panel<br><br>3. side-content encountered in the map (optional)<br><br>4. custom notes (optional)<br>- `click` to add notes for the map runs | ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/ccf4add6-e898-4d61-a20d-673ab4b33f20) |
 <br>
 
 ## Requirements
