@@ -127,6 +127,11 @@
 
   - drag this tab out to create a widget that only shows one paragraph at a time
   - while it's active, hover over it and scroll to switch between paragraphs
+
+- the toggle button can be right-clicked to create a quick-note widget (i.e. a single-use reminder widget)
+  - this will open a small window with a single-line edit field: type in your quick-note and press ENTER
+
+  - a separate widget with that note will be created: its position is saved across sessions, but its content is not
 <br>
 
 ## Orb of Horizons Tooltips
