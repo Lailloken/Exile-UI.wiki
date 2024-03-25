@@ -17,9 +17,9 @@
 <br>
 
 ## Usage
-- this feature is accessed via the context-menu of timeless jewels
+- this feature is accessed via the context-menu when omni-clicking (default: middle mouse-button) timeless jewels
 
-  - while the explorer is open, new jewels can be loaded by omni-clicking them, or by clicking 'import' to load one from the clipboard (e.g. trade-site)
+  - if the explorer is already open, new jewels can be loaded by omni-clicking them, or by clicking 'import' to load one from the clipboard (e.g. trade-site)
 
 - the jewel sockets on the skill-tree overview can be clicked to show a list of resulting modifications to the notables around it
 
