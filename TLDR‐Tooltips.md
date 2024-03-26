@@ -1,5 +1,3 @@
-# UNDER CONSTRUCTION
-
 ## Feature Overview
 - **`important: this feature is currently still in its experimental stages`**
 
