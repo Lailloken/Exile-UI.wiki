@@ -21,8 +21,9 @@
 ## Setup: Simple Searches
 - use-cases have to be defined, set up, and calibrated in the settings menu before the script can access search-specific strings
 
-  - `in this example, search-strings for Gwennen's gamble window will be set up`
-  - setting up different use-cases is the same, you only have to replace the screen element that is unique to the use-case/vendor in question
+  - in this example, search-strings for Gwennen's gamble window will be set up
+
+  - setting up different use-cases is the same, you only have to replace the screen element that is unique to the specific use-case/vendor
 
 - open the `settings menu` and go to the `search-strings` section
   - there is an edit-field next to 'add search:' into which the name of a use-case has to be entered  
