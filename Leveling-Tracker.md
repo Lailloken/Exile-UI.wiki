@@ -81,7 +81,7 @@
 - how to (re)start a run
   - create a new character and enter Twilight Strand `(this step is important for correct CSV-logging)`
 
-  - long-click `act #` to reset the timer **and** the guide progress
+  - long-right-click `act #` to reset the timer **and** the guide progress
   - click `act #` to start the timer
 
 - there's basic CSV-logging to a `campaign runs.csv` file in the `export` folder of the script
