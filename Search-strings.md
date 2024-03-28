@@ -11,7 +11,7 @@
 - this feature does not have any UI-elements other than context-menus
 
 - general inputs:
-  - omni-key: triggers the context-menu (or search) when a specific in-game UI is open
+  - omni-key (**`tap, not hold`**): triggers the context-menu (or search) when a specific in-game UI is open
 
   - scroll-wheel: switches between sub-strings, or modifies a number (if a search has been set up this way)
 
@@ -50,7 +50,7 @@
   - click an entry to make the big edit-field on the right accessible, then paste the string you want to use into it  
   ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/a448a208-4906-433f-ac46-37070564f006)
 
-- pressing the omni-key while Gwennen's gamble window is on screen should now activate the search-strings feature
+- pressing (**`tap, not hold`**) the omni-key while Gwennen's gamble window is on screen should now activate the search-strings feature
   - if only one entry has been set up (as in this example), the string will be immediately pasted into the in-game search field, without showing the context-menu
 
   - if multiple entries have been set up, a context menu will appear from which an entry can be selected  
@@ -80,7 +80,7 @@
 <br>
 
 ## General Usage
-- context-menus are activated by pressing the omni-key (default: middle mouse-button) while a supported window is open
+- context-menus are activated by pressing (**`tap, not hold`**) the omni-key (default: middle mouse-button) while a supported window is open
 
   - if only one search-string is set up for a specific window, the context-menu will not show and the search-string is immediately pasted instead
 <br>
