@@ -20,7 +20,7 @@
 | main UI-elements & `user interaction` | screenshot |
 |---|---|
 | **scan area:**<br>- `hold the hotkey` to see a visualization of the screen-area that will be scanned<br><br>- `scroll the mouse-wheel` to resize it | ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/a81778f7-3faa-4503-aef8-ae7ecfb5af27) |
-| **main tooltip:**<br>- `hover over` individual lines and press `number-keys 1-5` or `SPACE` to apply customizable color patterns<br><br>- `click` the tooltip, or press `ESC or the hotkey` to close it | ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/f1dfc0ac-69b6-4898-af69-54a6274dcb0d) |
+| **main tooltip:**<br>- `hover over` individual lines and press `number-keys 1-5` or `SPACE` to apply customizable color patterns<br><br>- `hold shift` to hide the tooltip for the duration of the key-press<br><br>- `click` the tooltip, or press `ESC or the hotkey` to close it | ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/f1dfc0ac-69b6-4898-af69-54a6274dcb0d) |
 <br>
 
 ## Initial Setup
@@ -53,6 +53,7 @@
 - if the scan was successful and the text was clear, the tooltip will open near the cursor
   - hover over individual lines and press number-keys 1-5 or SPACE to apply customizable color patterns
 
+  - hold shift to hide the tooltip for the duration of the key-press
   - click the tooltip, or press ESC or the hotkey to close it
 
 - if the scan was not successful, an error message will appear `inside the tooltip`
