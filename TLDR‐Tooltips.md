@@ -24,6 +24,9 @@
 <br>
 
 ## Initial Setup
+- this is an OCR-based feature that requires a compatibility test first
+  - OCR-features share this test, so if you have already completed it for a different feature, you can skip this section
+
 - open the character-stats screen in game (default: C)
 
 - open the settings menu by clicking the cogwheel icon on the toolbar and go to the `TLDR-tooltips` section
