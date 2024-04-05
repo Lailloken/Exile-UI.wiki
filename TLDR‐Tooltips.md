@@ -36,7 +36,8 @@
 
   - use it to screen-cap 4 to 5 lines of text from the character-stats screen
   - a new window will open, asking you to transcribe a certain number of unique words on the image
-  - if this compatibility test succeeds, the checkbox can be ticked to enable the feature
+  - if this compatibility test succeeds, the checkbox can be ticked to enable the feature  
+  ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/60fa91f6-8552-42e3-85c5-a1fac0b68ad3)
 
 - if you have moved the in-game action `toggle highlighting` (default: Z) to a different key, you'll have specify it in the settings
 
