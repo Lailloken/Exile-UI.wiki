@@ -122,6 +122,13 @@
 
   - while a widget is on screen, you can adjust color and opacity settings to your liking
 
+- you can color-code individual text strings for widgets by highlighting/selecting text and right-clicking it
+  - the color palette will open, and selecting a color will paste the RGB-code into the text  
+  ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/ec139c22-b662-4849-99d5-d08984f19ce9)  
+  ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/c4634585-fe59-4637-ade2-436653ed3b74)
+
+  - to remove or change a color, select the text (including §-signs) and right-click it
+
 - you can also create a segmented version of a widget by dividing a tab's text into paragraphs
   - insert a line with a single hash-sign (` # `) between paragraphs to divide a text
 
