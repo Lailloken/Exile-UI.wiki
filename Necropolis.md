@@ -34,7 +34,7 @@
 
 | lantern UI plaque | lantern UI enter-button |
 |---|---|
-| ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/ea2e4a85-3b4b-4ca3-9c4b-f9e677250dee) | ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/191036c3-98fc-45c6-a8be-4161cbc7b2d9) |
+| ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/cabae436-915f-4304-9d94-33bf329704b9) | ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/191036c3-98fc-45c6-a8be-4161cbc7b2d9) |
 
 - open the settings menu by clicking the cogwheel icon on the toolbar and go to the ` screen-checks ` section
 
