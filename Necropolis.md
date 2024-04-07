@@ -2,7 +2,7 @@
 - **`important: this feature is currently still in its experimental stages`**
 
 - scans the necropolis lantern UI and overlays customizable colored panels onto the individual mods  
-![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/c40dc200-3cd9-4397-ae78-6e0fd9451509)
+![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/bdec5e77-b065-404e-9f1d-eb178f15084e)
 <br>
 
 ## User Interface & Settings
@@ -10,7 +10,7 @@
 
 | main UI-elements & **`user interaction`** | screenshot |
 |---|---|
-| **highlight panels:**<br>- `hover` over these and `press SPACE or number-keys` to apply customizable colors<br><br>- `drag` to rearrange them (just like in the game, but single clicks are not supported)<br><br><br>**enter button:**<br>- `click` to enter the zone and close the overlay | ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/c40dc200-3cd9-4397-ae78-6e0fd9451509) |
+| **highlight panels:**<br>- `hover` over these and `press SPACE or number-keys` to apply customizable colors<br><br>- `drag` to rearrange them (just like in the game, but single clicks are not supported)<br><br><br>**enter button:**<br>- `click` to enter the zone and close the overlay | ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/c29a9539-5657-4c23-a862-52061a0760e7) |
 <br>
 
 ## Initial Setup: Compatibility Test
