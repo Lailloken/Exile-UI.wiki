@@ -30,23 +30,14 @@
 <br>
 
 ## Initial Setup: Screen-Checks
-- this feature requires setting up two different screen-checks:
-
-| lantern UI plaque | lantern UI enter-button |
-|---|---|
-| ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/cabae436-915f-4304-9d94-33bf329704b9) | ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/191036c3-98fc-45c6-a8be-4161cbc7b2d9) |
+- this feature requires setting up a screencheck so the tool can find the lantern UI on screen:  
+  ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/cabae436-915f-4304-9d94-33bf329704b9)
 
 - open the settings menu by clicking the cogwheel icon on the toolbar and go to the ` screen-checks ` section
 
-- click the ` cal ` button next to ` necro: enter `, and the Windows Snipping Tool will open
-  - screen-cap the button as shown above
-
-  - click the ` test ` button to confirm that the screen-check works correctly
-
 - click the ` cal ` button next to ` necro: lantern `, and the Windows Snipping Tool will open
-  - screen-cap the plaque as shown above: start slightly above the top-left corner of the first text-box and drag the snipping tool to the top-right
+  - screen-cap the plaque as shown above
 
-  - this screen-check requires a bit more precision than usual because this feature's overlay will be anchored right underneath it
   - click the ` test ` button to confirm that the screen-check works correctly
 <br>
 
@@ -65,8 +56,6 @@
   - however, it only supports dragging them, and single clicks will be completely ignored
 
   - there is a very short delay between clicking and the game registering the drag, but I don't think you have be super careful, just make sure you don't flick your mouse immediately after clicking
-
-- the ` enter ` button at the bottom of the in-game UI will also be highlighted: clicking it to enter the zone will also close the overlay
 <br>
 
 ## Fine-Tuning the Overlay's Position on Screen
