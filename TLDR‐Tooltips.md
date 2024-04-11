@@ -2,10 +2,11 @@
 - **`important: this feature is currently still in its experimental stages`**
 
 - scans part of the screen for specific text and displays a summary in a customizable tooltip overlay
-  - currently supports: eldritch altars
-  ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/14788f41-daab-4ac0-b7a5-d46f3641bc2e)
 
-  - future plans: vaal side areas, essences
+| currently supported: | default | TLDR |
+|---|---|---|
+| eldritch altars | ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/017c5c26-9ff4-46d9-8c1a-cf2d549742f5) | ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/14788f41-daab-4ac0-b7a5-d46f3641bc2e) |
+| vaal side areas | ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/8f96bd2b-a476-4836-adfa-2bda453fd230) | ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/b35ca366-046c-475e-bd1b-103c126a526d) |
 <br>
 
 ## Requirements
@@ -48,10 +49,10 @@
 <br>
 
 ## General Usage
-- whenever you find an eldritch altar, move the cursor into the center of its circular buttons and tap the hotkey
+- whenever you find a supported mechanic, move the cursor into the center of the text-box (altars: center of the circle) and tap the hotkey
   - **`first-time usage:`** instead of tapping the hotkey, hold it in order to check if the scan area is visible and correctly follows the cursor (the cursor should be right in the center of the square and rectangle)
 
-  - try to position the camera in a way that puts the altar near the center of the screen (in order to avoid scanning game-UI as well)
+  - try to position the camera in a way that puts the text-box near the center of the screen (in order to avoid scanning game-UI as well)
   - make sure the HP/Mana bars above your character don't block the text
 
 - if the scan was successful and the text was clear, the tooltip will open near the cursor
@@ -61,7 +62,7 @@
   - click the tooltip, or press ESC or the hotkey to close it
 
 - if the scan was not successful, an error message will appear `inside the tooltip`
-  - this message will not disappear by itself, it has to be closed like the regular tooltip
+  - this message will not disappear by itself, it has to be closed as if it was the TLDR-tooltip itself
 <br>
 
 ## Finding out why Scans Fail
