@@ -24,9 +24,9 @@
 
 - omni-click a map to show the tooltip, then adjust the text-size to your liking
 
-- font-colors can also be changed from here by clicking the `header` or number buttons
+- font-colors can also be changed from here by clicking the number buttons
 
-  - you can decide for yourself how many tiers of difficulty you want to use
+  - you don't have to use all four tiers, you can decide for yourself how many you want to use
 <br>
 
 ## General Use
