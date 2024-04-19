@@ -11,8 +11,8 @@
 
 | main UI-elements & `user interaction` | screenshots |
 |---|---|
-| **map-info tooltip for rolling maps:**<br><br>1. categorized map mods<br>- `hover` over a mod and `press 1-4` to apply highlighting, or `space` to strike it out<br><br>2. mod-count \| quantity \| pack size<br><br>3. summary of the overall map difficulty | ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/2b07fecf-5407-4627-a084-47d67c491c03) |
-| **map-info panel to re-check mods (optional):**<br><br>- `hold TAB` to show this panel on the right edge of the client<br><br>- hides mods that were struck out<br><br>- hides mod values to be even more compact<br><br>- this panel is unclickable and can no longer be customized | ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/84c83c91-4dc4-4ebb-8f39-7c7b83146549) |
+| **map-info tooltip for rolling maps:**<br><br>1. categorized map mods<br>- `hover` over a mod and `press 1-4` to apply highlighting, or `space` to strike it out<br><br>2. mod-count \| quantity \| rarity \| pack size &<br>T17 drop-multipliers: maps \| scarabs \| currency<br><br>3. visual summary of the overall map difficulty | ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/aca67cb2-a38a-4ade-9189-a00c5a9acc93) |
+| **map-info panel to re-check mods (optional):**<br><br>- `hold TAB` to show this panel on the right edge of the client<br><br>- hides mods that were struck out<br><br>- hides mod values to be even more compact<br><br>- this panel is unclickable and can no longer be customized | ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/bd8fb0bd-5d94-46e6-82b8-ed3326508651) |
 <br>
 
 ## Requirements
@@ -46,8 +46,8 @@
 - the mods will be ordered by descending difficulty/rank (4 -> 1, the keys pressed to apply highlighting)
   - mods you struck out will always be listed at the bottom of each group, and they will also be ordered by descending difficulty/rank
 
-- the bottom of the tooltip/panel shows a summary of a map's mod-count, quantity, and pack-size, as well as a color spectrum to represent overall difficulty  
-![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/8132bb82-6636-488c-90bb-a4c4457394a9)  
+- the bottom of the tooltip/panel shows a summary of a map's mod-count, quantity, rarity, pack-size and T17 drop-multipliers (maps, scarabs, currency), as well as a color spectrum to represent overall difficulty  
+![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/fc6a429a-1db1-4812-98c5-094640529b02)  
   - this can be used while re-rolling maps in order to determine a map's difficulty at a glance
 
   - ignored mods have an additional white border and are placed to the far right
