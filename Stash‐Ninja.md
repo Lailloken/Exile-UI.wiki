@@ -1,1 +1,1 @@
-PLACEHOLDER
+Under construction, refer to the [v1.53.1 release notes](https://github.com/Lailloken/Lailloken-UI/releases/tag/v1.53.1) for the time being.
