@@ -1,1 +1,57 @@
-Under construction, refer to the [v1.53.1 release notes](https://github.com/Lailloken/Lailloken-UI/releases/tag/v1.53.1) for the time being.
+## Feature Overview
+- fetches poe.ninja prices and overlays price-tags onto the grid of specific in-game stash tabs
+
+- allows seamless switching between up to 5 customizable profiles with different price-limit ranges
+
+- hovering over highlighted items will show the current conversion rates
+
+- the overlay will (un)hide automatically according to mouse movement/actions and try to avoid blocking in-game text/UIs
+
+- pressing TAB while the overlay is on screen will toggle an in-game search using the  ` "note:" ` string in order to highlight items that have already been priced
+<br>
+
+## User Interface & Settings
+- this feature has its own section in the settings menu, with UI and pricing settings
+
+| main UI-elements & **`user interaction`** | screenshot |
+|---|---|
+| **profile panel (bottom):**<br>- press `number-keys 1 to 5` to switch between the displayed profiles<br><br><br>**price-tags (across the grid):**<br>- `hover` over tagged item-slots to see the currency conversion rates | ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/7059bf9f-847a-455e-bbfb-af9e8763cb74) |
+<br>
+
+## Initial Setup
+- open the settings menu by clicking the cogwheel-icon on the main toolbar
+
+- select `stash-ninja` on the left, then click the enable-checkbox on the right
+
+- under `stash tab configuration`, select the stash tab you want to set up, and also open it in game  
+![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/3a787422-14f0-4d76-8a32-5266682ad0e9)
+
+  - long-click `preview` to show the overlay with every single tag enabled
+
+  - check if the tags more or less align with the in-game grid
+
+  - if they don't quite match up, you can fine-tune the ` gap ` value on the right and re-check until they align correctly
+<br>
+
+## Setting Up Price-Range Limits
+- near the bottom of the settings window, there are five groups of text-boxes
+
+- the left box shows the profile-number (and hence the number-hotkey)
+
+- the top box is used to set the max value for the price-range
+
+  - setting a value ` x ` will highlight items up to ` x ` and filter out anything above
+
+  - leaving this blank treats the max value as unlimited (basically 999999)
+
+- the bottom box is used to set the min value for the price-range
+
+  - setting a value ` x ` will highlight items starting from ` x ` and filter out anything below
+
+  - leaving this blank treats the min value as unlimited (basically 0)
+
+- the right box is used to set the currency-type (` C `, ` E `, ` D `)
+
+  - specifying the currency-type will convert every price-tag to that specific currency
+
+  - leaving this blank will disable the profile entirely
