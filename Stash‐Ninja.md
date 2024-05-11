@@ -55,3 +55,23 @@
   - specifying the currency-type will convert every price-tag to that specific currency
 
   - leaving this blank will disable the profile entirely
+<br>
+
+## General Usage
+- open a stash tab in game and then long-press the omni-key (default: middle mouse-button) while hovering over an item inside the stash
+
+- the overlay will open and display the profile panel below the stash
+
+- it will automatically highlight items according to the most-recently selected profile (or #1 if opened for the first time in the current session)
+
+- while the overlay is active, it will automatically adapt to mouse movement & actions (e.g. hide if it would otherwise block in-game text)
+
+- while the overlay is active, press number-keys 1 to 5 to switch between profiles
+
+- hovering over an item that is highlighted by the overlay will display a panel with current conversion rates
+
+- shift/right-clicking stacks to split/price them will temporarily hide the overlay **`until you press ENTER or ESC`**
+
+  - it is important to avoid using the in-game cancel/confirm buttons when splitting/pricing
+
+  - if you accidentally use the cancel/confirm button, you can long-press the omni-key over a scarab to activate the overlay again
