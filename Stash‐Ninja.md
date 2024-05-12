@@ -19,13 +19,13 @@
 <br>
 
 ## Initial Setup
-- make sure your in-game stash has at least one tab-folder
+- **`make sure your in-game stash has at least one tab-folder`**
 
   - the whole stash UI shifts down a bit if a folder is present (and scaling calculations are based on this configuration)
 
   - the overlay's item-slot grid will be misaligned if there aren't any folders
 
-- the overlay cannot be used with stashes that are within tab-folders (because these also shift down, leading to misalignment)
+- **`the overlay cannot be used with stashes that are within tab-folders`** (because these also shift down, leading to misalignment)
 
 - open the settings menu by clicking the cogwheel-icon on the main toolbar
 
