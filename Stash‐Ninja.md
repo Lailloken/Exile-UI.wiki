@@ -19,6 +19,12 @@
 <br>
 
 ## Initial Setup
+- make sure your in-game stash has at least one tab-folder
+
+  - the whole stash UI shifts down a bit if a folder is present (and scaling calculations are based on this configuration)
+
+  - the overlay's item-slot grid will be misaligned if there aren't any folders
+
 - open the settings menu by clicking the cogwheel-icon on the main toolbar
 
 - select `stash-ninja` on the left, then click the enable-checkbox on the right
