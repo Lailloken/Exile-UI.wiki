@@ -1,6 +1,12 @@
 ## Feature Overview
 - fetches poe.ninja prices and overlays price-tags onto the grid of specific in-game stash tabs
 
+- despite its focus on pricing, it is also somewhat relevant for SSF:
+
+  - high prices can correlate with an item's relevance in the current meta (so better not use it without preparation/research)
+
+  - low prices can tell you which items are safe to vendor (e.g. 3:1 scarab recipe)
+
 - allows seamless switching between up to 5 customizable profiles with different price-limit ranges
 
 - hovering over highlighted items will show the current conversion rates
