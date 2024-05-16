@@ -22,6 +22,7 @@
 | main UI-elements & **`user interaction`** | screenshot |
 |---|---|
 | **profile panel (bottom):**<br>- press `number-keys 1 to 5` to switch between the displayed profiles<br><br><br>**price-tags (across the grid):**<br>- `hover` over tagged item-slots to see the currency conversion rates | ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/7059bf9f-847a-455e-bbfb-af9e8763cb74) |
+| **bulk-sale suggestions when pricing items:**<br>- `select a target margin` at the top, then `click a price` in the table to paste it into the game's UI | ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/79e83e94-dbaf-4463-9726-23681523965f) |
 <br>
 
 ## Initial Setup
@@ -64,7 +65,7 @@
 
   - leaving this blank treats the min value as unlimited (basically 0)
 
-- the right box is used to set the currency-type (` C `, ` E `, ` D `)
+- the right box is used to set the measuring unit (` C `, ` E `, ` D `, ` % `)
 
   - specifying the currency-type will convert every price-tag to that specific currency
 
@@ -89,3 +90,43 @@
   - it is important to avoid using the in-game cancel/confirm buttons when splitting/pricing
 
   - if you accidentally use the cancel/confirm button, you can long-press the omni-key over a scarab to activate the overlay again
+<br>
+
+## Bulk-Sale Suggestions/Management
+- there's an optional setting that displays an additional panel when pricing items  
+![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/79e83e94-dbaf-4463-9726-23681523965f)
+
+- at the top, there are buttons to select a preferred target margin which are fully customizable (defaults: 0, 5, 10, 15, 20%)
+
+- on the left, it shows the rough total market value of your stock, as well as rough unit prices
+
+- the rest of the panel is a table divided into columns with different bulk-sizes
+
+- **`as with splitting stacks, it is very important to press <ESC> when cancelling/discarding, instead of clicking the in-game cancel button`**
+***
+- the bulk-sales table in more detail:  
+![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/c511bfc3-98ca-425c-8833-3e50a0fa8387)
+
+  - the header-line shows different bulk-sizes you can use to sell your stock: ascending from left to right, it basically gives you the options to sell everything in a single trade, in two trades, in three trades, etc.
+
+  - some options will leave you with left-over stock, represented by the values in parentheses
+
+  - the lines underneath each bulk-size display its price at the chosen target margin ("target" because these are rounded to the closest "convenience price" that doesn't involve change) and the actual margin in parentheses underneath
+
+  - you can click a price, and it will be pasted into the game and locked in  
+    ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/37a872f0-ba65-461f-b5e3-746dd3a2d9dd)
+***
+- when right-clicking an item that is already priced, a reminder will show telling you to switch to ` note ` first  
+![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/17619cbe-2eba-4571-a2f4-5641eb4b355f)
+
+  - it refers to this:  
+  ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/944c5f45-db8c-4559-be7c-36b0f0fd9c12)
+
+  - the other pricing modes don't support pasting without having to click into the field first
+***
+- there is an optional setting in the menu to set a `minimum trade value (chaos)`
+
+  - basically, it lets you specify "I only want to do trades of at least X chaos", which limits the bulk-sale suggestions
+
+  - example no minimum value vs 20 chaos: after setting the value, the table only shows `sell 30 scarabs for 41c` and `sell 15 scarabs for 21c`  
+    ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/202216f8-d8ff-4fd3-81af-7c08e5d685d3)
