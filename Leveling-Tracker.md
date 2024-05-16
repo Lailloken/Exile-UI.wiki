@@ -93,7 +93,9 @@
 ## Timer: Behavior
 - the timer runs independently of the guide or its progress, and instead uses your current location to transition between acts
 
-  - `act #` will change to `act # + 1` whenever you enter a zone of that act (not when skipping through the guide by using the ` > ` button
+  - **`NOTE: the timer has to be running/ticking in order to track the current act`**
+
+  - `act #` will change to `act # + 1` whenever you enter any zone of act # + 1 (not when skipping through the guide by using the ` > ` button
 
 - there is an option to automatically pause the timer while in hideout (for trades, etc.) and resume it upon leaving again
 - the timer pauses while neither the PoE client nor an LLK-UI window/overlay are focused, which means ALT-TAB time will not be logged
