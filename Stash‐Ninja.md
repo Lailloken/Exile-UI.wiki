@@ -34,7 +34,7 @@
 
   - the overlay's item-slot grid will be misaligned if there aren't any folders
 
-- **`the overlay cannot be used with stashes that are within tab-folders`** (because these also shift down, leading to misalignment)
+- **`the overlay cannot be used with tabs that are within tab-folders`** (because these also shift down, leading to misalignment)
 
 - open the settings menu by clicking the cogwheel-icon on the main toolbar
 
