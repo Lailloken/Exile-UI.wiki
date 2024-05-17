@@ -41,7 +41,7 @@
 - select `stash-ninja` on the left, then click the enable-checkbox on the right
 
 - under `stash tab configuration`, select the stash tab you want to set up, and also open it in game  
-![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/3a787422-14f0-4d76-8a32-5266682ad0e9)
+![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/5f0e98c2-ad10-410b-8d0d-583ddca6cb62)
 
   - long-click `preview` to show the overlay with every single tag enabled
 
@@ -51,7 +51,8 @@
 <br>
 
 ## Setting Up Price-Range Limits
-- near the bottom of the settings window, there are five groups of text-boxes
+- near the bottom of the settings window, there are five groups of text-boxes  
+![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/914e52f0-6bbd-457d-a1ca-2cbcd878a5b6)
 
 - the left box shows the profile-number (and hence the number-hotkey)
 
