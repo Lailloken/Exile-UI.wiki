@@ -13,6 +13,8 @@
 
 - the overlay will (un)hide automatically according to mouse movement/actions and try to avoid blocking in-game text/UIs
 
+- optional: offers bulk-sale suggestions/management when pricing items
+
 - pressing TAB while the overlay is on screen will toggle an in-game search using the  ` "note:" ` string in order to highlight items that have already been priced
 <br>
 
@@ -67,9 +69,11 @@
 
 - the right box is used to set the measuring unit (` C `, ` E `, ` D `, ` % `)
 
-  - specifying the currency-type will convert every price-tag to that specific currency
+  - specifying the measuring unit will set every price-tag to that specific unit
 
   - leaving this blank will disable the profile entirely
+
+  - ` % ` refers to change in price compared to one week ago
 <br>
 
 ## General Usage
@@ -104,8 +108,14 @@
 
 - **`as with splitting stacks, it is very important to press <ESC> when cancelling/discarding, instead of clicking the in-game cancel button`**
 ***
-- the bulk-sales table in more detail:  
+- the bulk-sales table in more detail, and what it means:  
+
 ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/c511bfc3-98ca-425c-8833-3e50a0fa8387)
+
+| sell all 7 for: | sell stacks of 3 (+1 unit left-over) for: | sell stacks of 2 (+1 unit left-over) for: | sell 1 unit for: |
+|---|---|---|---|
+| 301 chaos | 129 chaos | 86 chaos | 43 chaos |
+| 2 divines | 1 divine | 1 divine ||  
 
   - the header-line shows different bulk-sizes you can use to sell your stock: ascending from left to right, it basically gives you the options to sell everything in a single trade, in two trades, in three trades, etc.
 
