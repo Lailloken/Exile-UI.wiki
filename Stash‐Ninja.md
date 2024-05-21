@@ -17,6 +17,12 @@
 
 - optional: offers bulk-sale suggestions/management when pricing items
 
+- optional: lets you specify a minimum trade value (i.e. an "I don't want to do trades below X chaos" value)
+
+  - bulk-sale suggestions will adapt to this value
+
+  - there's also an option to automatically configure profiles in a way that facilitates finding (stacks of) items that meet/exceed this value
+
 - pressing TAB while the overlay is on screen will toggle an in-game search using the  ` "note:" ` string in order to highlight items that have already been priced
 <br>
 
