@@ -1,6 +1,8 @@
 ## Feature Overview
 - fetches poe.ninja prices and overlays price-tags onto the grid of specific in-game stash tabs
 
+  - currently supported tabs: ` fragment `, ` scarab `, and ` breach `
+
 - despite its focus on pricing, it is also somewhat relevant for SSF:
 
   - high prices can correlate with an item's relevance in the current meta (so better not use it without preparation/research)
@@ -40,47 +42,51 @@
 
 - select `stash-ninja` on the left, then click the enable-checkbox on the right
 
-- under `stash tab configuration`, select the stash tab you want to set up, and also open it in game  
-![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/5f0e98c2-ad10-410b-8d0d-583ddca6cb62)
+- within the game, open the tab you want to set up and long-press the omni-key (default: middle mouse-button) while hovering over an item in the tab
 
-  - long-click `preview` to show the overlay with every single tag enabled
+  - as soon as the overlay is active, the settings menu should detect which tab is active  
+  ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/693f53f7-9fd3-42b0-89f1-9e4ec0369196)
 
-  - check if the tags more or less align with the in-game grid
-
-  - if they don't quite match up, you can fine-tune the ` gap ` value on the right and re-check until they align correctly
+  - fine-tune the ` gap ` value on the right until all the price-tags more or less align with the in-game stash
 <br>
 
 ## Setting Up Price-Range Limits
 - near the bottom of the settings window, there are five groups of text-boxes  
-![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/914e52f0-6bbd-457d-a1ca-2cbcd878a5b6)
+![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/50d90a51-3d12-4213-af8d-b1dce294b2fc)
 
-- the left box shows the profile-number (and hence the number-hotkey)
+- the top-left box shows the profile-number (and hence the number-hotkey)
 
-- the top box is used to set the max value for the price-range
-
-  - setting a value ` x ` will highlight items up to ` x ` and filter out anything above
-
-  - leaving this blank treats the max value as unlimited (basically 999999)
-
-- the bottom box is used to set the min value for the price-range
-
-  - setting a value ` x ` will highlight items starting from ` x ` and filter out anything below
-
-  - leaving this blank treats the min value as unlimited (basically 0)
-
-- the right box is used to set the measuring unit (` C `, ` E `, ` D `, ` % `)
+- the bot-left box is used to set the measuring unit (` C `, ` E `, ` D `, ` % `)
 
   - specifying the measuring unit will set every price-tag to that specific unit
 
   - leaving this blank will disable the profile entirely
 
   - ` % ` refers to change in price compared to one week ago
+
+- the top-right box is used to set the max value for the price-range
+
+  - setting a value ` x ` will highlight items up to ` x ` and filter out anything above
+
+  - leaving this blank treats the max value as unlimited (basically 999999)
+
+- the bot-right box is used to set the min value for the price-range
+
+  - setting a value ` x ` will highlight items starting from ` x ` and filter out anything below
+
+  - leaving this blank treats the min value as unlimited (basically 0, or -999 for ` % `)
 <br>
 
 ## General Usage
 - open a stash tab in game and then long-press the omni-key (default: middle mouse-button) while hovering over an item inside the stash
 
-- the overlay will open and display the profile panel below the stash
+- the overlay will open and display the profile panel below the stash  
+![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/8a951477-b0b0-43cc-ba6d-5124575560a9)
+
+  - if the tab is divided into sub-tabs, their selection-boxes will be highlighted by additional overlay-buttons  
+  ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/52c4062c-ed96-4fec-964a-b21b39cdc6dc)
+
+  - if you click a button to switch sub-tabs in game, the stash-ninja overlay will also switch accordingly
 
 - it will automatically highlight items according to the most-recently selected profile (or #1 if opened for the first time in the current session)
 
@@ -88,7 +94,8 @@
 
 - while the overlay is active, press number-keys 1 to 5 to switch between profiles
 
-- hovering over an item that is highlighted by the overlay will display a panel with current conversion rates
+- hovering over an item that is highlighted by the overlay will display a panel with current conversion rates  
+![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/663b426c-7e00-469f-bb87-31bb44ebb552)
 
 - shift/right-clicking stacks to split/price them will temporarily hide the overlay **`until you press ENTER or ESC`**
 
@@ -135,9 +142,41 @@
 
   - the other pricing modes don't support pasting without having to click into the field first
 ***
+- there are some items that don't stack outside of specific tabs, which means the feature cannot read the stack-size
+
+- in that case, the suggested bulk-sizes will be highlighted in a faint red  
+![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/2d605ec0-acc4-4713-ab67-781135276228)
+
+- since the feature cannot read your available stock, the suggested bulk-sizes will be placeholder-values ranging from 5 to 1, and you'll have to figure out yourself which one applies the best
+***
 - there is an optional setting in the menu to set a `minimum trade value (chaos)`
 
   - basically, it lets you specify "I only want to do trades of at least X chaos", which limits the bulk-sale suggestions
 
   - example no minimum value vs 20 chaos: after setting the value, the table only shows `sell 30 scarabs for 41c` and `sell 15 scarabs for 21c`  
     ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/202216f8-d8ff-4fd3-81af-7c08e5d685d3)
+<br>
+
+## Optional setting: automatic profiles based on minimum trade value
+- there is an option to automatically configure profiles 1 to 4 based on the specified `minimum trade value (chaos),` i.e. the "I don't want to do trades under X chaos" value
+
+  - the main goal is to make it easier to find (stacks of) items that meet that minimum trade value (i.e. that are worthwhile to sell)
+
+  - how it works: activating profile X will highlight item-slots according to a specific price-range, and stacks of X (same number as the profile) or greater will meet the minimum trade value
+
+  - rough rule of thumb: **`highlighted items meet the trade value if: stack-size >= profile #`** (more detailed example below)
+
+- profile 5 will be left untouched, in case a vendor/trash tier profile is applicable
+
+- price-range customization will be grayed out if this option is enabled  
+![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/77021ae2-4852-476c-b062-2d193a09b8a4)
+***
+### example: 20c minimum trade value  
+![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/a6385f6d-ee02-4b0b-94b1-539c80c8efae)
+
+| explanation | screenshot |
+|---|---|
+| profile ` 1 `:<br>- every item-slot worth at least 20c will be highlighted<br><br>- any stack of at least ` 1 ` meets the minimum trade value | ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/0169473c-7af9-4938-9251-a03142c5b29f) |
+| profile ` 2 `:<br>- every item-slot worth between 10 and 19.99c will be highlighted<br><br>- any stack of at least ` 2 ` meets the minimum trade value | ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/0e92004e-38a6-4955-a1d4-157bcbedc716) |
+| etc. | |
+<br>
