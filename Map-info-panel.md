@@ -39,6 +39,16 @@
 - optional: holding down TAB will show the map-info panel on the right side of the screen
 <br>
 
+## Adjusting mod tiering/highlighting for different builds
+- the settings menu has a dedicated section for "pinned" map mods, and five mods that are significant but usually build-specific are pinned by default  
+![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/d3aacfe3-bef8-4203-98ed-9c1521a57a1b)
+
+- you can hover over these mods and press the hotkeys to change their highlighting on the fly (just like within the map-info panel itself)
+
+- there is a mod search at the bottom that can be used to search for, customized, and pin additional mods that may affect your typical builds  
+![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/94ad82eb-4a72-45da-add6-405f745ed1c7)
+<br>
+
 ## Tooltip/Panel Structure
 - the map-mods will be grouped according to their effect
   - currently implemented groups: player, monsters, bosses, area, heist, expedition
