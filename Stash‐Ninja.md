@@ -1,7 +1,7 @@
 ## Feature Overview
 - fetches poe.ninja prices and overlays price-tags onto the grid of specific in-game stash tabs
 
-  - currently supported tabs: ` fragment `, ` scarab `, and ` breach `
+  - currently supported tabs: ` general `, ` scarab `, and ` breach ` within the fragment stash-tab
 
 - despite its focus on pricing, it is also somewhat relevant for SSF:
 
