@@ -117,15 +117,20 @@
 
 - it adds a new section to the top of the tooltip (separated by a thicker gray divider) that shows the main stats that matter the most in the early game
 
-  - for weapons, the first line shows DPS and attack-speed values as either percentages (if the currently-equipped item also has that stat) or flat values (if it doesn't)
+  - for weapons, the first line shows DPS and attack-speed values as either percentages (if the currently-equipped item also has that stat) or flat values (if it doesn't)  
+  ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/0716b305-8a49-45a4-859a-813c86deab0a)
 
-  - for defensive items, it shows life and resists in a fixed order (the most important being on the right)
 
-- underneath that section, the tooltips lists all the stats that are in your `desired` pool that you would lose if you switched to the new item
+  - for defensive items, it shows life and resists in a fixed order (the most important being on the right)  
+  ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/fb76111b-2e71-478d-876e-63f84e258115)
+
+- underneath that section, the tooltips lists all the stats that are in your `desired` pool that you would lose if you switched to the new item  
+  ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/9f5cac11-cd8a-4b5d-9c5e-b9df7e0f8057)
 
   - this excludes any stats that influence DPS or resistances since the top section already takes care of them
 
-- whenever you hover over a gear-slot in the inventory, a small refresh button will appear in its top-left corner
+- whenever you hover over a gear-slot in the inventory, a small refresh button will appear in its top-left corner  
+![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/8d53fed4-a781-41fa-b742-946774cabd99)
   - long-click it to copy the equipped item and store the data, long-right-click it to clear the gear-slot
 <br>
 
