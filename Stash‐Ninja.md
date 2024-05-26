@@ -1,7 +1,5 @@
 ## Feature Overview
-- fetches poe.ninja prices and overlays price-tags onto the grid of specific in-game stash tabs
-
-  - currently supported tabs: ` general `, ` scarab `, and ` breach ` within the fragment stash-tab
+- fetches poe.ninja prices and overlays price-tags onto the grid of every fixed-structure stash tab in the game
 
 - despite its focus on pricing, it is also somewhat relevant for SSF:
 
@@ -13,7 +11,7 @@
 
 - hovering over highlighted items will show the current conversion rates
 
-- the overlay will (un)hide automatically according to mouse movement/actions and try to avoid blocking in-game text/UIs
+- the overlay will (un)hide automatically according to mouse movement/actions and try to avoid blocking in-game text
 
 - optional: offers bulk-sale suggestions/management when pricing items
 
@@ -36,13 +34,13 @@
 <br>
 
 ## Initial Setup
-- **`make sure your in-game stash has at least one tab-folder`**
+- **`make sure your in-game stash has at least one stash-folder`**
 
   - the whole stash UI shifts down a bit if a folder is present (and scaling calculations are based on this configuration)
 
-  - the overlay's item-slot grid will be misaligned if there aren't any folders
+  - the overlay's item-slot grid will be misaligned slightly if there aren't any folders
 
-- **`the overlay cannot be used with tabs that are within tab-folders`** (because these also shift down, leading to misalignment)
+  - you can simply put a random tab (e.g. dump tab) into a folder
 
 - open the settings menu by clicking the cogwheel-icon on the main toolbar
 
@@ -52,6 +50,9 @@
 
   - as soon as the overlay is active, the settings menu should detect which tab is active  
   ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/693f53f7-9fd3-42b0-89f1-9e4ec0369196)
+
+  - if you want to use this features for tabs within a stash folder, you'll have to check the box shown below (the overlay has to be offset in order to align correctly)  
+  ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/b389a1f6-4512-4f66-9451-7c98f85ec724)
 
   - fine-tune the ` gap ` value on the right until all the price-tags more or less align with the in-game stash
 <br>
@@ -154,6 +155,12 @@
 ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/2d605ec0-acc4-4713-ab67-781135276228)
 
 - since the feature cannot read your available stock, the suggested bulk-sizes will be placeholder-values ranging from 5 to 1, and you'll have to figure out yourself which one applies the best
+***
+- suggested bulk-sales will be grayed out if the price exceeds a full inventory of a specific currency  
+![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/68d7e29d-6244-4414-a074-c9be6622d639)
+
+- if your stock exceeds a full inventory, bulk-sizes will be adjusted accordingly and highlighted in a blue-ish gray  
+![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/496d5bff-2abe-4daf-898c-cb61262cd140)
 ***
 - there is an optional setting in the menu to set a `minimum trade value (chaos)`
 
