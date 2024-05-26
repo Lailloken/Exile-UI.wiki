@@ -105,7 +105,7 @@
 
 - shift/right-clicking stacks to split/price them will temporarily hide the overlay **`until you press ENTER or ESC`**
 
-  - it is important to avoid using the in-game cancel/confirm buttons when splitting/pricing
+  - **`it is important to avoid using the in-game cancel/confirm buttons when splitting/pricing`**
 
   - if you accidentally use the cancel/confirm button, you can long-press the omni-key over a scarab to activate the overlay again
 <br>
