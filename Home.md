@@ -9,7 +9,10 @@
   - it's not so important which resolution you pick, only that you pick a standardized one (you can force a custom one later on, if preferred)
 <br>
 
+- make sure to have [AutoHotkey v1.1.36](https://www.autohotkey.com/) or newer (**`not v2`**) installed on your system
+
 - launch `Lailloken UI.ahk`
+
 - a toolbar will appear in the top-left corner of the client  
   ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/e65289b8-78a3-438f-8a0a-b07b7af111e9)
 
