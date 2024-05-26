@@ -149,6 +149,8 @@
 - holding the omni-key while hovering over an orb of horizons (or pressing a letter-key after opening the map-tooltip mentioned above) will show a small panel with an alphabetical list of maps and their natural tier
 
   - press a letter-key to show the list of maps with that initial letter
+
+  - **`if the Stash-Ninja feature is enabled, this tooltip can only be accessed via maps`**
 <br>
 
 ## Essence Tooltips
@@ -156,3 +158,4 @@
 
 - if the next tier has additional gear-types, they will be listed with green highlighting
 - hover over individual gear-types to compare the current tier's effects with the next tier's
+- **`if the Stash-Ninja feature is enabled, this tooltip can only be accessed by holding ALT before holding the omni-key`** (you can let go of ALT after the tooltip has appeared)
