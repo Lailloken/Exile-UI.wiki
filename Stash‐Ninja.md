@@ -24,6 +24,21 @@
 - pressing TAB while the overlay is on screen will toggle an in-game search using the  ` "note:" ` string in order to highlight items that have already been priced
 <br>
 
+## GeForce Now Differences
+- the omni-key can't access clipboard data, so the feature is activated via a dedicated hotkey (default: F2)
+
+  - pressing the hotkey will open a selection menu of the supported stash tabs  
+  ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/09dafa0f-23eb-425c-8639-ff580e3d5970)
+
+  - click an entry to open the overlay for a specific tab
+
+- bulk-sale management can't read your stock, so bulk-sizes will always be displayed using placeholder-values: type your actual stock into the first column and press ` ENTER `
+
+  | before | after |
+  |---|---|
+  | ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/5f4e8576-fbda-4801-a130-779da4e529fe) | ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/8c81b948-da37-44b9-a31e-889a9db3754f) |
+<br>
+
 ## User Interface & Settings
 - this feature has its own section in the settings menu, with UI and pricing settings
 
