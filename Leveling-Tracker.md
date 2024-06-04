@@ -11,12 +11,6 @@
 - optional: a timer can be set up to record your act and total campaign time which will also be logged in a CSV-file for statistical analysis
 <br>
 
-## Requirements
-- local game-client (cloud/stream services are not supported)
-
-- skill-tree overlays require the `skilltree` image-check to be set up correctly in the `screen-checks` section of the settings menu
-<br>
-
 ## User Interface & Settings
 - this feature has its own section in the settings menu, with UI and sub-feature settings
 
@@ -24,6 +18,14 @@
 |---|---|
 | **toggle button on the main toolbar:**<br>- `click` to toggle the main guide-overlay<br>- `right-click` to toggle the gear tracker | ![img](https://github.com/Lailloken/Lailloken-UI/blob/main/img/GUI/leveltracker.png) |
 | **main guide-overlay:**<br>1. step-by-step guide text<br><br>2. `drag` to move overlay, `right-click` to reset overlay position<br><br>3. `click`: go to previous page, `long-click`: reset guide-progress<br><br>4. `click`: go to next page, `long-click`: fast-forward to current area<br><br>5. **optional: campaign timer (total time \| act # \| act time):**<br>- `click` "act #" to pause/resume<br>- `long-right-click` "act #" to reset timer & guide-progress<br><br>6. **optional: number of zone-layouts:**<br>- `hold TAB` to view available layouts for the current zone<br><br>7. **optional: effective exp gained in the current zone**<br>- requires your character name in the \<general\> settings<br>- when red: number in parentheses indicates if the current area is too low/high to receive 100% e-exp<br>- when green: shows `min \| current \| max` area-levels to receive 100% exp | ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/10ac4013-e614-4b18-ae1e-4bd4a25aa52b) |
+<br>
+
+## GeForce Now Differences
+- the leveling tracker doesn't have access to the client.txt log-file, so it can't track your progress
+
+  - you have to manually switch guide pages via hotkeys (default: F3 & F4)
+
+  - some sub-features that require the log-file (e.g. timer, gear tracker, zone-layouts) are not available
 <br>
 
 ## Initial Setup
@@ -43,7 +45,8 @@
 
   ![image](https://user-images.githubusercontent.com/61888437/214361526-41ea39db-9ec9-40c1-90ce-f0a366975b37.png)
 
-- tab into the game, open the `leveling tracker` menu section, and click `import guide`
+- tab into the game, open the `leveling tracker` menu section, and click `import` on one of three available slots  
+![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/95bdb96c-8010-4ef8-a737-6660c17b0188)
 <br>
 
 ## Leveling Guide: Usage
@@ -61,7 +64,7 @@
 
 - if a step includes buying gems or items from vendors, you can long-press the omni-key while the vendor-window is open to highlight them
 
-  ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/9e29442d-bff2-403a-ab2b-44d16feffc5f)
+  ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/247f4318-08e2-41fb-93d1-a1fe0bc33648)
 
 - if additional hints are enabled, the overlay will also offer illustrations to visualize specific hints (highlighted with a book icon)
 
@@ -82,7 +85,7 @@
   - create a new character and enter Twilight Strand `(this step is important for correct CSV-logging)`
 
   - long-right-click `act #` to reset the timer **and** the guide progress
-  - click `act #` to start the timer
+  - click `act 1` to start the timer
 
 - there's basic CSV-logging to a `campaign runs.csv` file in the `export` folder of the script
   - times are added as you transition between acts
