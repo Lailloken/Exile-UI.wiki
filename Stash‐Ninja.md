@@ -187,8 +187,8 @@
 
 - price-range customization will be grayed out if this option is enabled  
 ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/77021ae2-4852-476c-b062-2d193a09b8a4)
-***
-### example: 20c minimum trade value  
+
+**example: 20c minimum trade value**  
 ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/a6385f6d-ee02-4b0b-94b1-539c80c8efae)
 
 | explanation | screenshot |
