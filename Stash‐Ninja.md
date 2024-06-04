@@ -151,15 +151,19 @@
 ***
 - there are some items that don't stack outside of specific tabs, which means the feature cannot read the stack-size
 
-- in that case, the suggested bulk-sizes will be highlighted in a faint red  
-![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/2d605ec0-acc4-4713-ab67-781135276228)
+- in that case, the suggested bulk-sizes will be highlighted in red and use placeholder-values ranging from 5 to 1
 
-- since the feature cannot read your available stock, the suggested bulk-sizes will be placeholder-values ranging from 5 to 1, and you'll have to figure out yourself which one applies the best
+- the first bulk-size can be edited in order to set your available stock manually: type a number and press ` ENTER `
+
+| before | after |
+|---|---|
+| ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/5f4e8576-fbda-4801-a130-779da4e529fe) | ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/8c81b948-da37-44b9-a31e-889a9db3754f) |
+
 ***
 - suggested bulk-sales will be grayed out if the price exceeds a full inventory of a specific currency  
 ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/68d7e29d-6244-4414-a074-c9be6622d639)
 
-- if your stock exceeds a full inventory, bulk-sizes will be adjusted accordingly and highlighted in a blue-ish gray  
+- if your stock exceeds a full inventory, bulk-sizes will be adjusted accordingly and highlighted in blue  
 ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/496d5bff-2abe-4daf-898c-cb61262cd140)
 ***
 - there is an optional setting in the menu to set a `minimum trade value (chaos)`
