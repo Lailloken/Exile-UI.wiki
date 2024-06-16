@@ -150,8 +150,6 @@
   - hold right-click to remove it from the tracker
 
 - the tracker can be closed again by pressing ESC or right-clicking the toggle button
-
-- unlike the leveling-guide overlay, this panel is not meant to be on screen all the time (only open it if the indicator shows that gear is ready)
 <br>
 
 ## PoB Gem Notes
