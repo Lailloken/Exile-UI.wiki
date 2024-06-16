@@ -25,7 +25,7 @@
 <br>
 
 ## GeForce Now Differences
-- the leveling tracker doesn't have access to the client.txt log-file, so it can't track your progress
+- the act-tracker doesn't have access to the client.txt log-file, so it can't track your progress
 
   - you have to manually switch guide pages via hotkeys (default: F3 & F4)
 
@@ -33,7 +33,7 @@
 <br>
 
 ## Initial Setup
-- open the settings menu by clicking the cogwheel icon on the toolbar and go to the `leveling tracker` section
+- open the settings menu by clicking the cogwheel icon on the toolbar and go to the `act-tracker` section
 
 - after enabling the feature, the toggle button will appear in the tool's main toolbar
 
@@ -49,7 +49,7 @@
 
   ![image](https://user-images.githubusercontent.com/61888437/214361526-41ea39db-9ec9-40c1-90ce-f0a366975b37.png)
 
-- tab into the game, open the `leveling tracker` menu section, and click `import` on one of three available slots  
+- tab into the game, open the `act-tracker` menu section, and click `import` on one of three available slots  
 ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/95bdb96c-8010-4ef8-a737-6660c17b0188)
 <br>
 
@@ -111,7 +111,7 @@
 <br>
 
 ## Zone Layouts & Effective Exp
-- the bottom-left of the leveling tracker overlay shows `# ZL`, which refers to how many zone-layouts are available for the current area
+- the bottom-left of the act-tracker overlay shows `# ZL`, which refers to how many zone-layouts are available for the current area
 
 - hold TAB to display them in an overlay, during which you can:
   - scroll to change the overlay's size
@@ -120,7 +120,7 @@
   - click an image to toggle between horizontal/vertical arrangement
   - drag the overlay to reposition it, right-click it to reset the position
 
-- the bottom-right of the leveling tracker overlay shows ` x% `, which refers to the effective experience gained from the current area
+- the bottom-right of the act-tracker overlay shows ` x% `, which refers to the effective experience gained from the current area
   - requires you to specify you character's name in the `general` section of the settings menu
 
   - keep an eye on this if you want to avoid over-leveling/pacing
@@ -194,7 +194,7 @@
 ## Skilltree Overlay: Setup
 - requires the `skilltree` image-check to be set up correctly in the `screen-checks` section of the settings menu
 
-- go to the `leveling tracker` section in the settings menu
+- go to the `act-tracker` section in the settings menu
 - import images using the `screen-cap menu`
 
   ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/bb4bf16f-182f-40df-8986-41af12bd4d02)
