@@ -99,7 +99,7 @@
 
 - cluster jewels have an extra cell in the top-right that displays the jewel's passives-count (it is highlighted if that value is in the optimal, most cost-effective range)
 
-  ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/c633c8e7-9025-45b3-bd65-ff59b50f1284)
+  ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/44b1b25f-1ce7-4d29-8514-6c1717ab6316)
 <br>
 
 ## Shift-click Activation
