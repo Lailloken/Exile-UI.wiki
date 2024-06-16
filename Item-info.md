@@ -53,13 +53,13 @@
 
 - some colors are re-used in certain situations
 
-| color | use-case |
-|---|---|
-| `tier 1` | desired mods, best-in-class base stat, 99-100% base-percentile, max ilvl requirement |
-| `FR` | desired mods (item-class-specific) |
-| `tier 6` | undesired mods |
-| `ilvl 52` | undesired mods (item-class-specific) |
-| `tier 1-4` | regular eldritch implicits (from embers/ichors) | | |
+  | color | use-case |
+  |---|---|
+  | `tier 1` | desired mods, best-in-class base stat, 99-100% base-percentile, max ilvl requirement |
+  | `FR` | desired mods (item-class-specific) |
+  | `tier 6` | undesired mods |
+  | `ilvl 52` | undesired mods (item-class-specific) |
+  | `tier 1-4` | regular eldritch implicits (from embers/ichors) | | |
 <br>
 
 ## Implicits and Cluster/Blight enchants
@@ -152,20 +152,22 @@
 ## Base-stats Information
 - enabling this option will display additional information on a given item's ilvl and base attack/defense stats in the top section of the tooltip
 
-  ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/85dedcce-a799-41b8-95af-8fa0d1354380)
+- this shows the stats of a general's brigandine (STR/DEX body armor):
 
-  - this shows the stats of a general's brigandine (STR/DEX body armor)
+  ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/85dedcce-a799-41b8-95af-8fa0d1354380)
 
   - its combined armor and evasion reaches 90% of the value on the best STR/DEX body armor (at 100% base-percentile), while the individual stats reach 50% of the best STR and 45% of the best DEX body armor, respectively  
 
+- this shows the stats of a cardinal round shield (STR/DEX shield):
+
   ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/255e27e2-633b-4bad-b1e6-85885ffaf402)
 
-  - this shows the stats of a cardinal round shield (STR/DEX shield)
-
   - its combined armor and evasion is highlighted because it's the base with the highest combined value among STR/DEX shields
+
   - its ilvl value is also highlighted because it meets the highest requirement of any shield mod
 
 - this information is mostly for farming/finding crafting-bases, but there are additional situations in which it might come in handy:
+
   - if you find a base that would normally be filtered out but wasn't this time because of a certain characteristic (six-linked, fractured, synth implicit, etc), you can check if it's worth investing currency into
 
   - if you want to use a good off-stat item that you just found, this info can help you gauge how much defense you'll lose doing so
@@ -174,8 +176,8 @@
 
 - anoint-recipes for anointed amulets or rings are also displayed
 
-| ![image](https://user-images.githubusercontent.com/61888437/216636639-8fa4c7a7-eb44-44cc-8f4a-16f480b0862b.png) | ![image](https://user-images.githubusercontent.com/61888437/216636610-9eeccc7e-5911-4171-b911-9ac8f4a08d97.png) |
-|---|---|
+  | ![image](https://user-images.githubusercontent.com/61888437/216636639-8fa4c7a7-eb44-44cc-8f4a-16f480b0862b.png) | ![image](https://user-images.githubusercontent.com/61888437/216636610-9eeccc7e-5911-4171-b911-9ac8f4a08d97.png) |
+  |---|---|
 <br>
 
 ## Global Rules and Overrides
