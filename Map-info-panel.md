@@ -11,8 +11,10 @@
 
 | main UI-elements & `user interaction` | screenshots |
 |---|---|
-| **map-info tooltip for rolling maps:**<br><br>1. categorized map mods<br>- `hover` over a mod and `press 1-4` to apply highlighting, or `space` to strike it out<br><br>2. mod-count \| quantity \| rarity \| pack size &<br>T17 drop-multipliers: maps \| scarabs \| currency<br><br>3. visual summary of the overall map difficulty | ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/aca67cb2-a38a-4ade-9189-a00c5a9acc93) |
-| **map-info panel to re-check mods (optional):**<br><br>- `hold TAB` to show this panel on the right edge of the client<br><br>- hides mods that were struck out<br><br>- hides mod values to be even more compact<br><br>- this panel is unclickable and can no longer be customized | ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/bd8fb0bd-5d94-46e6-82b8-ed3326508651) |
+| **categorized map mods, sorted by difficulty:**<br>- `hover` over a mod and `press 1-4` to apply highlighting, or `space` to strike it out| ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/d7ddcbd4-0dca-4b6a-96d5-3673aa7350aa) |
+| **general rolls: mod count \| quantity \| rarity \| packsize** | ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/09c7c2c4-5f2b-4e58-8d52-4363e30af3c8) |
+| **T17 drop-multipliers: maps \| scarabs \| currency** | ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/c2107d21-8572-4850-97ef-73ed4e1ccadc) |
+| visual representation of the overall difficult | ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/77e4390b-fce1-47ed-8787-3138d2ce1f73) |
 <br>
 
 ## Requirements
