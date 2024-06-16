@@ -64,4 +64,3 @@
   - upon clicking an item on the list, the screen-cap will be saved and that member/division should be detectable via image recognition
 
 - [example video](https://www.youtube.com/watch?v=TtrOUQWSDkE) of this process `(NOTE: it's an older version that doesn't use the rules stated above, but the general process is still the same)`
-<br>
