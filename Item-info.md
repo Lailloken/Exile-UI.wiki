@@ -34,7 +34,7 @@
 | | |
 | **<ins>non-unique items:</ins>** | |
 | base-stats comparison to the best-in-class item | ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/17e12543-23eb-4162-9dbf-94678361f89e)<br>![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/610c41cf-34d1-4c42-9850-044dfe3ea499) |
-| (un)desired highlighting for individual mods:<br>- `click`: desired<br>- `right-click`: undesired<br>- `long-click`: desired on this item-base<br>- `long-right-click`: undesired on this item-base | ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/053dd382-eed6-4377-8fe9-3d2bfb5a1c1c) |
+| (un)desired highlighting for individual mods:<br>- `click`: desired<br>- `right-click`: undesired<br>- `long-click`: desired on this item-base<br>- `long-r-click`: undesired on this item-base | ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/053dd382-eed6-4377-8fe9-3d2bfb5a1c1c) |
 | **<ins>unique items:</ins>** | |
 | percentile of individual rolls<br>(same as the bar underneath the text) | ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/9732de97-fc67-4759-9a9a-ce9be5f9711c) |
 | drop tier/class & combined percentile | ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/cfaa7555-ee2e-474d-8379-cb99d5adea5c) |
