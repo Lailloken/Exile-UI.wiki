@@ -24,7 +24,18 @@
 
 ## User Interface & Settings
 - this feature has its own section in the settings menu, with customization and sub-feature options
-<br>
+
+| main UI-elements & `user interaction` | general |
+|---|---|
+| DPS breakdown for weapons | ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/dd300175-0fb5-4863-b6e0-482cc326e7e9) |
+| base-percentile roll for defensive items | ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/f83326aa-e329-4233-86ce-5f51fc3b56cf) |
+| visualized mod-roll:<br>- `click` to invert min & max rolls (bottom img)<br>- `right-click` to reset | ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/7ff7785d-e534-4b8d-91a1-09dcd96af909)<br>![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/274cd1f3-cbb0-4205-8c94-0e20ea801ff0) |
+***
+| main UI-elements & `user interaction` | non-unique items |
+|---|---|
+| base-stats comparison to the best-in-class item | ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/17e12543-23eb-4162-9dbf-94678361f89e)<br>![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/610c41cf-34d1-4c42-9850-044dfe3ea499) |
+
+
 
 | main UI-elements & `user interaction` | example |
 |---|---|
