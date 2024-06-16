@@ -34,11 +34,14 @@
 
   - for fine-tuning, hover over the edit-fields and scroll the mouse-wheel to change their values by 1: the corresponding corners will move by 1 pixel
 
+    ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/0c8306bb-38c1-4717-a069-8a5448c428b8)
+
+
   - choose scale and opacity settings, then click `save`
 <br>
 
 - important notes:
   - theoretically, you can create as many frames as you want, but that will obviously have performance implications
 
-  - optimize your layouts in the game first before cloning (example: if you only need to clone two flasks/skills, put them next to each other in game and clone them with a single frame, instead of using two separate ones)
+  - optimize your layouts before cloning: if you only clone two flasks/skills, put them next to each other in game and clone them with a single frame, instead of using two separate ones
 <br>
