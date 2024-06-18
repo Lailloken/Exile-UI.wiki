@@ -151,3 +151,9 @@
 - some columns don't have text but simply highlighted cells to indicate stored data: click these cells to view it in a tooltip
 
   ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/9691fcb2-1356-4489-9011-210c398267af)
+
+- each column has its own search bar that can be used to search for specific data within that column
+
+  - simply type text-strings or number-values into one or more search bars and press <ENTER>
+
+  - you can hover over each search bar to view help tooltips with supported inputs
