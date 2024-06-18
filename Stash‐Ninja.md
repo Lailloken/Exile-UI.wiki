@@ -137,8 +137,11 @@
 - the rest of the panel is a table divided into columns with different bulk-sizes
 
 - **`as with splitting stacks, it is very important to press <ESC> when cancelling/discarding, instead of clicking the in-game cancel button`**
+
+  - if you accidentally cancel it via the in-game buttons, you can click the ` x ` button in the top-left
 ***
-- the bulk-sales table in more detail, and what it means:  
+
+**the bulk-sales table in more detail, and what it means:**
 
 ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/c511bfc3-98ca-425c-8833-3e50a0fa8387)
 
@@ -157,7 +160,7 @@
     ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/37a872f0-ba65-461f-b5e3-746dd3a2d9dd)
 ***
 - when right-clicking an item that is already priced, a reminder will show telling you to switch to ` note ` first  
-![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/17619cbe-2eba-4571-a2f4-5641eb4b355f)
+  ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/17619cbe-2eba-4571-a2f4-5641eb4b355f)
 
   - it refers to this:  
   ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/944c5f45-db8c-4559-be7c-36b0f0fd9c12)
@@ -170,22 +173,25 @@
 
 - the first bulk-size can be edited in order to set your available stock manually: type a number and press ` ENTER `
 
-| before | after |
-|---|---|
-| ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/5f4e8576-fbda-4801-a130-779da4e529fe) | ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/8c81b948-da37-44b9-a31e-889a9db3754f) |
+  | before | after |
+  |---|---|
+  | ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/5f4e8576-fbda-4801-a130-779da4e529fe) | ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/8c81b948-da37-44b9-a31e-889a9db3754f) |
 
 ***
-- suggested bulk-sales will be grayed out if the price exceeds a full inventory of a specific currency  
-![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/68d7e29d-6244-4414-a074-c9be6622d639)
+- suggested bulk-sales will be grayed out if the price exceeds a full inventory of a specific currency
 
-- if your stock exceeds a full inventory, bulk-sizes will be adjusted accordingly and highlighted in blue  
-![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/496d5bff-2abe-4daf-898c-cb61262cd140)
+  ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/68d7e29d-6244-4414-a074-c9be6622d639)
+
+- if your stock exceeds a full inventory, bulk-sizes will be adjusted accordingly and highlighted in blue
+
+  ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/5d5e4bc0-78dd-440b-be30-c8fc6824ef13)
 ***
 - there is an optional setting in the menu to set a `minimum trade value (chaos)`
 
   - basically, it lets you specify "I only want to do trades of at least X chaos", which limits the bulk-sale suggestions
 
-  - example no minimum value vs 20 chaos: after setting the value, the table only shows `sell 30 scarabs for 41c` and `sell 15 scarabs for 21c`  
+  - example no minimum value vs 20 chaos: after setting the value, the table only shows `sell 30 scarabs for 41c` and `sell 15 scarabs for 21c`
+
     ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/202216f8-d8ff-4fd3-81af-7c08e5d685d3)
 <br>
 
@@ -194,7 +200,7 @@
 
   - the main goal is to make it easier to find (stacks of) items that meet that minimum trade value (i.e. that are worthwhile to sell)
 
-  - how it works: activating profile X will highlight item-slots according to a specific price-range, and stacks of X (same number as the profile) or greater will meet the minimum trade value
+  - how it works: activating profile ` X ` will highlight item-slots according to a specific price-range, and stacks of ` X ` (same number as the profile) or greater will meet the minimum trade value
 
   - rough rule of thumb: **`highlighted items meet the trade value if: stack-size >= profile #`** (more detailed example below)
 
@@ -203,7 +209,8 @@
 - price-range customization will be grayed out if this option is enabled  
 ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/77021ae2-4852-476c-b062-2d193a09b8a4)
 
-**example: 20c minimum trade value**  
+**example: 20c minimum trade value**
+
 ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/a6385f6d-ee02-4b0b-94b1-539c80c8efae)
 
 | explanation | screenshot |
