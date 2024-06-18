@@ -56,6 +56,8 @@
 ***
 
 **Setup:**
+- open the `minor qol tools` section of the settings menu and enable the feature
+
 - this feature is accessible in two ways:
   - hold TAB while you are in the Aspirants' Plaza, then click the small icon in the top-left corner of the overlay
 
