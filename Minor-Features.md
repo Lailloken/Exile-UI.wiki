@@ -5,33 +5,31 @@
 
 **Setup:**
 - open the `minor qol tools` section of the settings menu and enable the feature
-
-- hold TAB to make the widget appear in the center of the top edge, then click it
-
-  - an edit-field will open: leave it blank and press ENTER to start the stopwatch
-
-- while the stopwatch is running, pick a font size and colors you like, then right-click the widget to stop and hide it
 ***
 
 **Usage:**
 - this widget is inactive (invisible) by default: hold TAB to activate it
 
 - while active, you can drag it with the mouse, or click it to open the text-field and enter a desired countdown time
-- there are many formats you can use:
-  - two minutes can be entered as `120`, `02:00`, `2:00`, or `2:0`
-  - one hour as `3600`, `01:00:00`, `1:00:00`, or `1:0:0`
+
+  - supported formats: two minutes can be entered as `120`, `02:00`, `2:00`, or `2:0`
+
 - press enter to start the countdown
+
 - to stop and reset the timer, right-click it while it's active
+
   - it can only be stopped, there is no pause feature
 <br>
 
-- when the timer hits 0:00, it will start counting up to show how much time has passed, and the widget will activate itself
+- when the timer hits 0:00, the widget will activate itself and will start counting up to show how much time has passed
+
   - if you're alt-tabbed, it will still activate and become visible on the desktop to notify you this way
 
   - right-click it to set it to 0:00 and hide it
 
 - since it counts up after 0:00, it also has stopwatch functionality if you leave the text-field blank and just press enter
-  - if you left-click it while counting up it will restart at 0:00 (like the lap-feature on a traditional stopwatch)
+
+  - if you left-click it while counting up it will restart at 0:00 (like the lap-feature on a common stopwatch)
 <br>
 
 ## Context-menu for items
@@ -44,14 +42,17 @@
   - poe.db: the item's ilvl can be pasted into search-fields
 
   - craft of exile: the item's advanced item-info can be pasted into the import-window
+
   - vilsol's timeless jewel calculator: the necessary information will be copied and filled in automatically
+
+  - chromatics calculator: socket and attribute information will be copied and filled in automatically
 <br>
 
 ## Lab-layout overlay and tracker
 **Features:**
 - overlays an image of the lab-layout onto the client
 
-- optional: tracks your current position and marks completed rooms
+- optional: tracks your current position and marks visited/completed rooms
 ***
 
 **Setup:**
@@ -115,7 +116,7 @@
 
 - type in some text, then open the settings menu to change the font-size until you find the right size
 
-- as long as the text in a tab is not blank, you can drag it out of the window to create a free-floating text-widget
+- as long as the text in a tab is not blank, you can drag the tab out of the window to create a free-floating text-widget
   - by default, these are inactive (unclickable) and TAB needs to be held down to activate them
 
   - once activated, they can be dragged again, or right-clicked to be removed
@@ -127,18 +128,30 @@
   ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/ec139c22-b662-4849-99d5-d08984f19ce9)  
   ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/c4634585-fe59-4637-ade2-436653ed3b74)
 
-  - to remove or change a color, select the text (including §-signs) and right-click it
+  - to remove or change a color, select the text (including §-signs), right-click it, and un-tick the previous color
 
 - you can also create a segmented version of a widget by dividing a tab's text into paragraphs
-  - insert a line with a single hash-sign (` # `) between paragraphs to divide a text
+  - insert a line with a single hash-sign (` # `) between paragraphs to divide a text:
 
-  - drag this tab out to create a widget that only shows one paragraph at a time
-  - while it's active, hover over it and scroll to switch between paragraphs
+    ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/a9ab2ff7-6b9b-464e-81e5-a70f1461e106)
+
+  - drag this tab out to create a widget that only shows one paragraph at a time:
+
+    ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/1c5b2495-7e23-491f-b91d-f6845417d290)
+
+  - while it's active, hover over it and scroll to switch between paragraphs:
+
+    ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/1c28b06c-23ed-47ce-9bb1-f4650d492ebf)
 
 - the toggle button can be right-clicked to create a quick-note widget (i.e. a single-use reminder widget)
-  - this will open a small window with a single-line edit field: type in your quick-note and press ENTER
 
-  - a separate widget with that note will be created: its position is saved across sessions, but its content is not
+  - this will open a small window with a single-line edit field: type in your quick-note and press ENTER:
+
+    ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/e160801d-3d48-4ee4-b78a-e3d843bed8e7)
+
+  - a separate widget with that note will be created: its position is saved across sessions, but its content is not:
+
+    ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/fed578d5-ffdd-4cfd-b9c7-1f14ce16507d)
 <br>
 
 ## Orb of Horizons Tooltips
@@ -146,16 +159,26 @@
 
   - if you specify your character's name in the `general` section of the settings, it will also show the effective exp you'll get from that tier of map
 
+    ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/ba640883-6ff0-4e1b-a2d2-11f1288450b1)
+
 - holding the omni-key while hovering over an orb of horizons (or pressing a letter-key after opening the map-tooltip mentioned above) will show a small panel with an alphabetical list of maps and their natural tier
 
   - press a letter-key to show the list of maps with that initial letter
 
-  - **`if the Stash-Ninja feature is enabled, this tooltip can only be accessed via maps`**
+    ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/ee5d3a39-3f17-4b7e-b971-719b5aaf5a8b)
+
+  - **`if the Stash-Ninja feature is enabled, this tooltip can only be accessed via maps, not orbs of horizons`**
 <br>
 
 ## Essence Tooltips
 - holding the omni-key while hovering over an essence will show a table-tooltip with its effects on applicable gear-types
 
 - if the next tier has additional gear-types, they will be listed with green highlighting
+
+  ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/ab83eb35-029a-40e0-93ab-e84fdfe05886)
+
 - hover over individual gear-types to compare the current tier's effects with the next tier's
+
+  ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/074b0542-3289-4e32-ba0b-d87e651a01d1)
+
 - **`if the Stash-Ninja feature is enabled, this tooltip can only be accessed by holding ALT before holding the omni-key`** (you can let go of ALT after the tooltip has appeared)
