@@ -130,9 +130,11 @@
   ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/ba9c99fa-666f-446a-8ef6-abc6e7deb40e)
 
 - there's also an option to show a reminder whenever you activate portal scrolls in the map
-  - requires the `inventory` pixel-check to be set up correctly in the `screen-checks` section of the script settings  
-  ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/a0a24c95-6e3b-4917-abb7-bad38e6699a4)
-  ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/433901ad-948a-4c4b-8f97-eef537126fe4)
+  - this only works when activating portals via the in-game hotkey
+
+  - you also have to go to the `map-tracker` section of the settings and specify which key portal scrolls are bound to
+
+    ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/a0a24c95-6e3b-4917-abb7-bad38e6699a4)
 <br>
 
 ## Accessing Logged Data
@@ -140,7 +142,7 @@
 
   ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/c95b6a03-50ac-44f9-b850-ad4e4795f70d)
 
-- click the button next to `logs:` in the top left to open the date selector which shows dates and league periods with available runs
+- click the button next to `logs:` in the top left to open the date selector which shows dates and league periods with logged runs
 
   ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/a0f25bf5-6187-4b22-879d-038ffa7e650c)
 
