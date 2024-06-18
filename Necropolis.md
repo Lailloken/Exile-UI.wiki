@@ -19,23 +19,31 @@
 
 - open the character-stats screen in game (default: C)
 
+  ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/302ae495-3476-43be-a1d9-a5bbb4d21e31)
+
 - open the settings menu by clicking the cogwheel icon on the toolbar and go to the ` necropolis ` section
 
 - the checkbox to enable the feature will be highlighted in red because the test has to be done first
-  - click the checkbox to open the Windows Snipping Tool
+  - click the checkbox to open the snipping tool
 
-  - use it to screen-cap 4 to 5 lines of text from the character-stats screen
+  - use it to screen-cap 4 to 7 lines of text from the character-stats screen
+
+    ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/7ec22702-9bf9-45f2-acd5-ff795d937c3b)
+
   - a new window will open, asking you to transcribe a certain number of unique words on the image
+
   - if this compatibility test succeeds, the checkbox can be ticked to enable the feature
 <br>
 
 ## Initial Setup: Screen-Checks
-- this feature requires setting up a screencheck so the tool can find the lantern UI on screen:  
+- this feature requires setting up a screencheck so the tool can find the lantern UI on screen:
+
   ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/cabae436-915f-4304-9d94-33bf329704b9)
 
 - open the settings menu by clicking the cogwheel icon on the toolbar and go to the ` screen-checks ` section
 
-- click the ` cal ` button next to ` necro: lantern `, and the Windows Snipping Tool will open
+- click the ` cal ` button next to ` necro: lantern `, and the snipping tool will open
+
   - screen-cap the plaque as shown above
 
   - click the ` test ` button to confirm that the screen-check works correctly
@@ -44,8 +52,10 @@
 ## General Usage
 - whenever the in-game lantern UI is on screen, you can press the omni-key (default: middle mouse-button) to activate this feature
 
-- recognized lantern mods will be highlighted white by default, empty boxes black  
+- recognized lantern mods will be highlighted white by default, empty boxes black
+
   ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/524a3e4c-012c-4608-a639-180d3ce0ae31)
+
   - if a text-box is covered by black highlighting, the scan failed and you may have to rescan
 
   - there is a debugging option in the settings for situations where scans repeatedly fail: use it to find out what's wrong
@@ -53,6 +63,7 @@
 - hover over a mod and press number-keys 1 to 5 to apply customizable colors, or press space to reset to default
 
 - the overlay also tracks mods if you re-arrange them
+
   - however, it only supports dragging them, and single clicks will be completely ignored
 
   - there is a very short delay between clicking and the game registering the drag, but I don't think you have be super careful, just make sure you don't flick your mouse immediately after clicking
@@ -64,4 +75,9 @@
 - if you're unable to fully align the screen-cap with the in-game UI, you can fine-tune the overlay's position manually in the settings menu
 
 - open the in-game lantern UI, the overlay, and then the settings menu
+
   - under ` overlay offsets `, adjust the values for ` x-axis ` and/or ` y-axis ` until the overlay aligns with the in-game UI
+
+    | ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/f62c3b0f-ffab-45d4-8a42-cdb40d5aacce) | ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/aca400be-b902-4eaa-a32b-cc996205746f) |
+    |---|---|
+
