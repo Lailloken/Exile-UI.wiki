@@ -46,8 +46,6 @@
 
   - if this compatibility test succeeds, the checkbox can be ticked to enable the feature
 
-  ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/60fa91f6-8552-42e3-85c5-a1fac0b68ad3)
-
 - if you have moved the in-game action `toggle highlighting` (default: Z) to a different key, you'll have specify it in the settings
 
 - this feature requires its own hotkey that needs to be specified in the settings
