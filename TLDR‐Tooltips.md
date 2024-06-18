@@ -30,19 +30,28 @@
 
 - open the character-stats screen in game (default: C)
 
+  ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/302ae495-3476-43be-a1d9-a5bbb4d21e31)
+
 - open the settings menu by clicking the cogwheel icon on the toolbar and go to the `TLDR-tooltips` section
 
 - the checkbox to enable the feature will be highlighted in red because a compatibility test has to be done first
-  - click the checkbox to open the Windows Snipping Tool
 
-  - use it to screen-cap 4 to 5 lines of text from the character-stats screen
+  - click the checkbox to open the snipping tool
+
+  - use it to screen-cap 4 to 7 lines of text from the character-stats screen
+
+    ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/7ec22702-9bf9-45f2-acd5-ff795d937c3b)
+
   - a new window will open, asking you to transcribe a certain number of unique words on the image
-  - if this compatibility test succeeds, the checkbox can be ticked to enable the feature  
+
+  - if this compatibility test succeeds, the checkbox can be ticked to enable the feature
+
   ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/60fa91f6-8552-42e3-85c5-a1fac0b68ad3)
 
 - if you have moved the in-game action `toggle highlighting` (default: Z) to a different key, you'll have specify it in the settings
 
 - this feature requires its own hotkey that needs to be specified in the settings
+
   - there is an option to block the key's native function: pressing the hotkey will only activate this specific script feature and nothing else on the system
 
   - click `apply & restart` to set the hotkey and restart the script
@@ -50,18 +59,23 @@
 
 ## General Usage
 - whenever you find a supported mechanic, move the cursor into the center of the text-box (altars: center of the circle) and tap the hotkey
+
   - **`first-time usage:`** instead of tapping the hotkey, hold it in order to check if the scan area is visible and correctly follows the cursor (the cursor should be right in the center of the square and rectangle)
 
   - try to position the camera in a way that puts the text-box near the center of the screen (in order to avoid scanning game-UI as well)
+
   - make sure the HP/Mana bars above your character don't block the text
 
 - if the scan was successful and the text was clear, the tooltip will open near the cursor
+
   - hover over individual lines and press number-keys 1-5 or SPACE to apply customizable color patterns
 
   - hold shift to hide the tooltip for the duration of the key-press
+
   - click the tooltip, or press ESC or the hotkey to close it
 
 - if the scan was not successful, an error message will appear `inside the tooltip`
+
   - this message will not disappear by itself, it has to be closed as if it was the TLDR-tooltip itself
 <br>
 
@@ -69,4 +83,5 @@
 - there is a debug option in the settings menu which forces this feature to display the screen-cap and the text it was able to read from it
 
 - if enabled, hold **`the right`** CTRL-key before tapping the hotkey to scan the screen
+
 - use this to check if there is something wrong with screen-capping or text-recognition
