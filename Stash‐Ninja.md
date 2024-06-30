@@ -32,13 +32,11 @@
 | main UI-elements & **`user interaction`** | screenshot |
 |---|---|
 | **profile panel (bottom):**<br>- press `number-keys 1 to 5` to switch between the displayed profiles<br><br><br>**price-tags (across the grid):**<br>- `hover` over highlighted item-slots to see currency-equivalent prices | ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/7059bf9f-847a-455e-bbfb-af9e8763cb74) |
-| **(bulk-)sale management:**<br>- `click a currency icon` to toggle the listings-table on the right<br>- right-click an icon to refresh the listings-table<br>- `click a price-point` in the table to load it into the panel<br>- `hover over` the confirm-button and scroll to adjust stack-size<br>- `click confirm` to paste the listing into the game | ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/96cdb8cf-f954-41cd-8b11-c10d99152fe2) |
+| **(bulk-)sale management:**<br>- `click a currency icon` to toggle the listings-table on the right<br>- `right-click an icon` to refresh the listings-table<br>- `click a price-point` in the table to load it into the panel<br>- `hover over` the confirm-button and scroll to adjust stack-size<br>- `click confirm` to paste the listing into the game | ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/96cdb8cf-f954-41cd-8b11-c10d99152fe2) |
 <br>
 
 ## Initial Setup
 - **`make sure your in-game stash has at least one stash-folder`**
-
-  - the whole stash UI shifts down a bit if a folder is present (and scaling calculations are based on this configuration)
 
   - the overlay's item-slot grid will be misaligned slightly if there aren't any folders
 
@@ -63,15 +61,11 @@
 - near the bottom of the settings window, there are five groups of text-boxes  
 ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/50d90a51-3d12-4213-af8d-b1dce294b2fc)
 
-- the top-left box shows the profile-number (and hence the number-hotkey)
+- the top-left box shows the profile-number (and hence the hotkey to activate the profile)
 
-- the bot-left box is used to set the measuring unit (` C `, ` E `, ` D `, ` % `)
-
-  - specifying the measuring unit will set every price-tag to that specific unit
+- the bot-left box specifies which values to show (` C `, ` E `, ` D `, ` % `), i.e. chaos, exalt, divine, or last week's price-change
 
   - leaving this blank will disable the profile entirely
-
-  - ` % ` refers to change in price compared to one week ago
 
 - the top-right box is used to set the max value for the price-range
 
@@ -103,83 +97,73 @@
 
 - while the overlay is active, press number-keys 1 to 5 to switch between profiles
 
-- hovering over an item that is highlighted by the overlay will display a panel with current conversion rates  
-![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/663b426c-7e00-469f-bb87-31bb44ebb552)
+- hovering over an item that is highlighted by the overlay will display a panel with currency-equivalent prices
+
+  ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/663b426c-7e00-469f-bb87-31bb44ebb552)
 
 - shift/right-clicking stacks to split/price them will temporarily hide the overlay **`until you press ENTER or ESC`**
 
   - **`it is important to avoid using the in-game cancel/confirm buttons when splitting/pricing`**
-
-  - if you accidentally use the cancel/confirm button, you can long-press the omni-key over a scarab to activate the overlay again
 <br>
 
-## Bulk-Sale Suggestions/Management
-- there's an optional setting that displays an additional panel when pricing items  
-![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/79e83e94-dbaf-4463-9726-23681523965f)
+## Bulk-Sale Management
+- if the `enable bulk-sale management` setting is enabled, right-clicking an item in a tab while Stash-Ninja is active will open the panel
 
-- at the top, there are buttons to select a preferred target margin which are fully customizable (defaults: 0, 5, 10, 15, 20%)
+- when first right-clicking an item, the right-most column will show the stack's market value according to poe.ninja prices
 
-- on the left, it shows the rough total market value of your stock, as well as rough unit prices
+  ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/35a47310-6b57-4835-b472-f909f0a310cd)
 
-- the rest of the panel is a table divided into columns with different bulk-sizes
+- to list an item, you have to get live prices by clicking one of the icons:
+
+  ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/1186cd08-b504-4f2b-998c-321cf18aa37f)
+  
+  - whenever you fetch live prices, a median will be calculated and pre-selected as the new global price for that item (which will also be the price displayed on price tags in the general overlay)
+
+  - this will also unlock the `sell X for Y` columns on the left and enter the corresponding stack-size and price values
 
 - **`as with splitting stacks, it is very important to press <ESC> when cancelling/discarding, instead of clicking the in-game cancel button`**
 
-  - if you accidentally cancel it via the in-game buttons, you can click the ` x ` button in the top-left
+  - if you accidentally cancel it via the in-game buttons, you can click the ` x ` button in the top-right
 ***
+- when clicking a currency icon, a table will also fold out on the right, showing what kind of listings are currently open on the exchange
 
-**the bulk-sales table in more detail, and what it means:**
+  ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/8063a60b-a935-4f8b-9077-681a65c50036)
 
-![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/c511bfc3-98ca-425c-8833-3e50a0fa8387)
+  - this table can be closed by clicking the icon again or pressing `ESC`
 
-| sell all 7 for: | sell stacks of 3 (+1 unit left-over) for: | sell stacks of 2 (+1 unit left-over) for: | sell 1 unit for: |
-|---|---|---|---|
-| 301 chaos | 129 chaos | 86 chaos | 43 chaos |
-| 2 divines | 1 divine | 1 divine ||  
+- the first column shows current `price-points` on the exchange, and the currently-selected one is highlighted in green, while the current median price-point is highlighted with a yellow border
 
-  - the header-line shows different bulk-sizes you can use to sell your stock: ascending from left to right, it basically gives you the options to sell everything in a single trade, in two trades, in three trades, etc.
+  - it's important to note that every row corresponds with a `price-point`, not a listed item (i.e. each row is a summary of every item listed at that price-point)
 
-  - some options will leave you with left-over stock, represented by the values in parentheses
+  - you can click any price-point to select it as the new global price and also apply it to the main panel
 
-  - the lines underneath each bulk-size display its price at the chosen target margin ("target" because these are rounded to the closest "convenience price" that doesn't involve change) and the actual margin in parentheses underneath
+- the second column shows the number of listings at each price-point (these are visualized by a bar underneath), and the header shows the total number of open listings
 
-  - you can click a price, and it will be pasted into the game and locked in  
-    ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/37a872f0-ba65-461f-b5e3-746dd3a2d9dd)
+  - the idea is to visualize whether there are specific concentrations of listings around specific price-points
+
+- `T+XX:YY` underneath the first two columns shows how much time has elapsed since fetching the price data
+
+  - you can right-click the currency icons to fetch the latest price data
 ***
-- when right-clicking an item that is already priced, a reminder will show telling you to switch to ` note ` first  
-  ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/17619cbe-2eba-4571-a2f4-5641eb4b355f)
+- the combined third/fourth columns are enabled by default but can be toggled by clicking the ` < / > ` button in the top-right
 
-  - it refers to this:  
-  ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/944c5f45-db8c-4559-be7c-36b0f0fd9c12)
+  - they show stock levels at a given price-point (both the overall stock and the highest stock held by a single seller), with bars underneath as visualization
 
-  - the other pricing modes don't support pasting without having to click into the field first
+  - the idea is to identify potential "price walls" where large amounts of stock have to be bought up first before the general market price can go any higher
+
+  - the second stock-column can be used to identify how individuals with large stock are pricing their items and what kind of "bulk-tax" they take
 ***
-- there are some items that don't stack outside of specific tabs, which means the feature cannot read the stack-size
-
-- in that case, the suggested bulk-sizes will be highlighted in red and use placeholder-values ranging from 5 to 1
-
-- the first bulk-size can be edited in order to set your available stock manually: type a number and press ` ENTER `
-
-  | before | after |
+- you can hover over the `sell X for Y` columns and scroll the mouse-wheel to adjust stack-size and final price according to the price-point
+  | ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/0ce7254b-1516-410b-8b9b-3df6e9165b92) | ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/f66ef543-1447-450d-9b55-8e1d60ae6763) |
   |---|---|
-  | ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/5f4e8576-fbda-4801-a130-779da4e529fe) | ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/8c81b948-da37-44b9-a31e-889a9db3754f) |
 
-***
-- suggested bulk-sales will be grayed out if the price exceeds a full inventory of a specific currency
+  - it will stop you from scrolling past your actual stock (except for unstackable edge-case items that don't show stack-size in the tooltip)
 
-  ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/68d7e29d-6244-4414-a074-c9be6622d639)
+  - it will also stop you from scrolling past the point of a full inventory's worth of items in either the ` sell ` of ` for ` column
 
-- if your stock exceeds a full inventory, bulk-sizes will be adjusted accordingly and highlighted in blue
+  - you can also press the middle mouse-button to reset the values to what they were at the beginning
 
-  ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/5d5e4bc0-78dd-440b-be30-c8fc6824ef13)
-***
-- there is an optional setting in the menu to set a `minimum trade value (chaos)`
-
-  - basically, it lets you specify "I only want to do trades of at least X chaos", which limits the bulk-sale suggestions
-
-  - example no minimum value vs 20 chaos: after setting the value, the table only shows `sell 30 scarabs for 41c` and `sell 15 scarabs for 21c`
-
-    ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/202216f8-d8ff-4fd3-81af-7c08e5d685d3)
+- click `confirm` to paste the listing-string into the game's pricing UI
 <br>
 
 ## Optional setting: automatic profiles based on minimum trade value
