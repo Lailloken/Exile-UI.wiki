@@ -1,6 +1,3 @@
-## Currently under construction: refer to the [v1.54.0 changelogs](https://github.com/Lailloken/Lailloken-UI/releases/tag/v1.54.0) to see the latest changes
-<br>
-
 ## Feature Overview
 - overlays poe.ninja prices onto the grid of every fixed-structure stash tab
 
