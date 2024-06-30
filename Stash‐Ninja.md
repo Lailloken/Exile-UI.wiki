@@ -1,27 +1,18 @@
+## Currently under construction: refer to the [v1.54.0 changelogs](https://github.com/Lailloken/Lailloken-UI/releases/tag/v1.54.0) to see the latest changes
+<br>
+
 ## Feature Overview
-- fetches poe.ninja prices and overlays price-tags onto the grid of every fixed-structure stash tab in the game
+- overlays poe.ninja prices onto the grid of every fixed-structure stash tab
 
-- despite its focus on pricing, it is also somewhat relevant for SSF:
+- also applicable to SSF: find low-value scarabs for vendoring, know which ones are high-value and require specific setups for best returns
 
-  - high prices can correlate with an item's relevance in the current meta (so better not use it without preparation/research)
+- seamless switching between up to 5 customizable price-range filters
 
-  - low prices can tell you which items are safe to vendor (e.g. 3:1 scarab recipe)
+- optional: shows an item's price history
 
-- allows seamless switching between up to 5 customizable profiles with different price-limit ranges
+- optional: offers (bulk-)sale management when pricing items
 
-- hovering over highlighted items will show the current conversion rates
-
-- the overlay will (un)hide automatically according to mouse movement/actions and try to avoid blocking in-game text
-
-- optional: offers bulk-sale suggestions/management when pricing items
-
-- optional: lets you specify a minimum trade value (i.e. an "I don't want to do trades below X chaos" value)
-
-  - bulk-sale suggestions will adapt to this value
-
-  - there's also an option to automatically configure profiles in a way that facilitates finding (stacks of) items that meet/exceed this value
-
-- pressing TAB while the overlay is on screen will toggle an in-game search using the  ` "note:" ` string in order to highlight items that have already been priced
+- press TAB while the overlay is active to toggle highlighting for items that are currently listed for trade
 <br>
 
 ## GeForce Now Differences
@@ -32,11 +23,7 @@
 
   - click an entry to open the overlay for a specific tab
 
-- bulk-sale management can't read your stock, so bulk-sizes will always be displayed using placeholder-values: type your actual stock into the first column and press ` ENTER `
-
-  | before | after |
-  |---|---|
-  | ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/5f4e8576-fbda-4801-a130-779da4e529fe) | ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/8c81b948-da37-44b9-a31e-889a9db3754f) |
+- bulk-sale management can't read your stock, so it can't check if your listing is valid
 <br>
 
 ## User Interface & Settings
@@ -44,8 +31,8 @@
 
 | main UI-elements & **`user interaction`** | screenshot |
 |---|---|
-| **profile panel (bottom):**<br>- press `number-keys 1 to 5` to switch between the displayed profiles<br><br><br>**price-tags (across the grid):**<br>- `hover` over tagged item-slots to see the currency conversion rates | ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/7059bf9f-847a-455e-bbfb-af9e8763cb74) |
-| **bulk-sale suggestions when pricing items:**<br>- `select a target margin` at the top, then `click a price` in the table to paste it into the game's UI | ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/79e83e94-dbaf-4463-9726-23681523965f) |
+| **profile panel (bottom):**<br>- press `number-keys 1 to 5` to switch between the displayed profiles<br><br><br>**price-tags (across the grid):**<br>- `hover` over highlighted item-slots to see currency-equivalent prices | ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/7059bf9f-847a-455e-bbfb-af9e8763cb74) |
+| **(bulk-)sale management:**<br>- `click a currency icon` to toggle the listings-table on the right<br>- right-click an icon to refresh the listings-table<br>- `click a price-point` in the table to load it into the panel<br>- `hover over` the confirm-button and scroll to adjust stack-size<br>- `click confirm` to paste the listing into the game | ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/96cdb8cf-f954-41cd-8b11-c10d99152fe2) |
 <br>
 
 ## Initial Setup
