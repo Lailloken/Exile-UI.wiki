@@ -1,15 +1,13 @@
 ## Feature Overview
-- overlays poe.ninja prices onto the grid of every fixed-structure stash tab
-
-- also applicable to SSF: find low-value scarabs for vendoring, know which ones are high-value and require specific setups for best returns
+- overlays item-prices onto the grid of every fixed-structure stash tab
 
 - seamless switching between up to 5 customizable price-range filters
 
 - optional: shows an item's price history
 
-- optional: offers (bulk-)sale management when pricing items
+- optional: offers (bulk-)sale management to facilitate listing items
 
-- press TAB while the overlay is active to toggle highlighting for items that are currently listed for trade
+- press TAB while the overlay is active to toggle highlighting for currently-listed items
 <br>
 
 ## GeForce Now Differences
@@ -122,7 +120,7 @@
 
   - if you accidentally cancel it via the in-game buttons, you can click the ` x ` button in the top-right
 ***
-- when clicking a currency icon, a table will also fold out on the right, showing what kind of listings are currently open on the exchange
+- clicking a currency icon will toggle a table on the right, showing what kind of listings are currently open on the exchange
 
   ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/8063a60b-a935-4f8b-9077-681a65c50036)
 
@@ -132,7 +130,7 @@
 
   - it's important to note that every row corresponds with a `price-point`, not a listed item (i.e. each row is a summary of every item listed at that price-point)
 
-  - you can click any price-point to select it as the new global price and also apply it to the main panel
+  - you can click any price-point to select it as the new global price and also apply it to the pricing panel on the left
 
 - the second column shows the number of listings at each price-point (these are visualized by a bar underneath), and the header shows the total number of open listings
 
@@ -148,9 +146,9 @@
 
   - the idea is to identify potential "price walls" where large amounts of stock have to be bought up first before the general market price can go any higher
 
-  - the second stock-column can be used to identify how individuals with large stock are pricing their items and what kind of "bulk-tax" they take
+  - the second stock-column can be used to identify how individuals with large stock are pricing their items and what kind of "bulk-tax" they take (if any)
 ***
-- you can hover over the `sell X for Y` columns and scroll the mouse-wheel to adjust stack-size and final price according to the price-point
+- you can hover over the confirm-button or the X and Y values in the `sell X for Y` columns and scroll the mouse-wheel to adjust stack-size and final price according to the price-point
   | ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/0ce7254b-1516-410b-8b9b-3df6e9165b92) | ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/f66ef543-1447-450d-9b55-8e1d60ae6763) |
   |---|---|
 
@@ -161,6 +159,52 @@
   - you can also press the middle mouse-button to reset the values to what they were at the beginning
 
 - click `confirm` to paste the listing-string into the game's pricing UI
+<br>
+
+## Rate-Limiting
+- as you are probably aware, there are set limits on how often/quick you can perform requests to the servers
+
+- bulk-sale management will keep track of those limits and visualize them underneath, and it will also prevent you from performing request when near or over these limits
+
+  ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/5bba0597-8982-49aa-9c21-6791816994a8)
+
+  - there are usually multiple tiers of limits, one for specific time-frames (here: 15, 90, and 300 seconds)
+
+  - you're only allowed to perform X requests per time-frame and will be timed out if you exceed that limit
+
+  - each cell has a bar that visualizes the most recent status of those limits, and these bars change color at higher counts (green, orange, red)
+
+- these bars also update in real-time, so you can keep the panel open to see when it's safe to perform server-requests again
+
+- `note: these limits are account/IP-specific rather than app-specific, so you might run into them more quickly if you're using multiple apps simultaneously`
+
+  - stash-ninja can only keep track based on `its own most recent server-request`, which means it might not be able to prevent you from running into a time-out if you're using multiple apps simultaneously
+
+- if the most recent server-request returned that you're currently timed out, the `rate limits` cell will function as a bar that represents the duration of the time-out
+
+  ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/240e2c65-f5ad-4f89-87d4-dc2426c0a0aa)
+
+  - this is also the case if the most recent request was the Nth out of N requests allowed within a time-frame, i.e. it will prevent you from performing the final request that would trip the limiter
+<br>
+
+## Color-Coding in Specific Cases
+- the bulk-sale panel uses color-coding to signal certain limitations or special cases
+
+- if an item is already priced, the panel will read the listing on the item, calculate the price, and highlight the market value in teal
+
+  ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/c6e92ce9-7eeb-4ff6-ba83-c0727d67aa69)
+
+- when scrolling to adjust bulk-size, the market value column might turn yellow to indicate that the final price will be rounded (if the chosen price multiplied by the bulk-size doesn't equal an even number)
+  | ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/f24c0ad5-607d-4f04-915f-e31341b48ae8) | ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/0e2f5aab-7bdc-4f50-96a6-bc51b12ec551) | ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/d5d65336-330c-476d-9938-fbce4bee912f) |
+  |---|---|---|
+
+- when configuring a listing that exceeds your stock, exceeds a price of 1200, or is otherwise not valid, the `confirm` button will turn red and unclickable
+
+  ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/d6e764eb-3789-4841-8cec-36740c5e31cf)
+
+- when listing an item that doesn't show it's stack-size in the item-tooltip, the confirm button will turn yellow to highlight that bulk-limits are disabled for this item (i.e. it cannot check if you're trying to list more than you actually have)
+
+  ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/fdd719c6-52f1-4e34-9c1c-2a32896996ec)
 <br>
 
 ## Optional setting: automatic profiles based on minimum trade value
