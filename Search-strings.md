@@ -82,7 +82,7 @@
 ## General Usage
 - context-menus are activated by pressing (**`tap, not hold`**) the omni-key (default: middle mouse-button) while a supported window is open
 
-  - if only one search-string is set up for a specific window, the context-menu will not show and the search-string is immediately pasted instead
+- if only one entry is set up for a specific use-case, the context-menu will not show and the search-string is immediately pasted instead
 <br>
 
 ## Limitations: searches in UIs that aren't fullscreen and don't involve the inventory
