@@ -11,6 +11,8 @@
 
 - make sure to have [AutoHotkey v1.1.36](https://www.autohotkey.com/) or newer (**`not v2`**) installed on your system
 
+- GeForce Now users: make sure you're in game and the client-windows is in the correct position
+
 - launch `Lailloken UI.ahk`
 
 - a toolbar will appear in the top-left corner of the client  
