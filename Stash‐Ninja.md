@@ -1,6 +1,10 @@
 ## Feature Overview
 - overlays item-prices onto the grid of every fixed-structure stash tab
 
+  - displays poe.ninja prices by default to help you find high/low-value items at a glance
+
+  - lets you fetch current exchange-prices to help you list items at appropriate prices
+
 - seamless switching between up to 5 customizable price-range filters
 
 - optional: shows an item's price history
