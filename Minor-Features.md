@@ -10,22 +10,32 @@
 **Usage:**
 - this widget is inactive (invisible) by default: hold TAB to activate it
 
+  ![image](https://github.com/user-attachments/assets/8a11a12f-64d1-4247-b971-cbf9b0b0412f)
+
 - you can drag the small white square in the top-left corner to move the whole widget
 
 - click the arrow button to toggle between horizontal/vertical orientation
 
 - click ` + ` to add a new timer: type in the time (top), a name (bottom, optional), and press ENTER
 
+  ![image](https://github.com/user-attachments/assets/350e6a96-c580-4846-8637-6fe43e72c2ec)
+
   - leave the name blank to create a single-use timer
 
   - leave the time blank to start it as a stopwatch: click XX:XX to loop
 
 - click an existing timer to start it, right-click to stop it
+
+  - if you stop a widget with a name/use-case, it will be moved to the end of the list and can be re-used in the future
+
+    ![image](https://github.com/user-attachments/assets/f9777b8f-bb02-4418-a9fa-049019436161)
       
 - hold right-click on a name to permanently remove a timer
 <br>
 
 - when a timer hits 0:00, it will activate, start flashing and counting up to show how much time has passed
+
+  ![image](https://github.com/user-attachments/assets/e4dc279b-a91f-419d-a5f4-df99abc053f8)
 
   - if you're alt-tabbed, it will still activate and become visible on the desktop to notify you this way
 
