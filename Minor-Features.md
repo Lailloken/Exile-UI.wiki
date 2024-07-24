@@ -10,24 +10,26 @@
 **Usage:**
 - this widget is inactive (invisible) by default: hold TAB to activate it
 
-  - you can drag the small white square in the top-left corner to move the whole widget
+- you can drag the small white square in the top-left corner to move the whole widget
 
-  - click ` + ` to add a new timer: type in the time (top), a name (bottom, optional), and press ENTER
+- click the arrow button to toggle between horizontal/vertical orientation
 
-- to stop and reset the timer, right-click it while it's active
+- click ` + ` to add a new timer: type in the time (top), a name (bottom, optional), and press ENTER
 
-  - it can only be stopped, there is no pause feature
+  - leave the name blank to create a single-use timer
+
+  - leave the time blank to start it as a stopwatch: click XX:XX to loop
+
+- click an existing timer to start it, right-click to stop it
+      
+- hold right-click on a name to permanently remove a timer
 <br>
 
-- when the timer hits 0:00, the widget will activate itself and will start counting up to show how much time has passed
+- when a timer hits 0:00, it will activate, start flashing and counting up to show how much time has passed
 
   - if you're alt-tabbed, it will still activate and become visible on the desktop to notify you this way
 
-  - right-click it to set it to 0:00 and hide it
-
-- since it counts up after 0:00, it also has stopwatch functionality if you leave the text-field blank and just press enter
-
-  - if you left-click it while counting up it will restart at 0:00 (like the lap-feature on a common stopwatch)
+  - right-click it to set it to 0:00 and hide it again
 <br>
 
 ## Context-menu for items
