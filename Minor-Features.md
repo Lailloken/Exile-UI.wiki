@@ -1,6 +1,6 @@
 ## Alarm/Timer widget
 **Features:**
-- movable, floating widget with alarm/countdown or stopwatch functionality
+- movable, floating widget with support for multiple, simultaneous alarms,countdowns, or stopwatches
 ***
 
 **Setup:**
@@ -10,11 +10,9 @@
 **Usage:**
 - this widget is inactive (invisible) by default: hold TAB to activate it
 
-- while active, you can drag it with the mouse, or click it to open the text-field and enter a desired countdown time
+  - you can drag the small white square in the top-left corner to move the whole widget
 
-  - supported formats: two minutes can be entered as `120`, `02:00`, `2:00`, or `2:0`
-
-- press enter to start the countdown
+  - click ` + ` to add a new timer: type in the time (top), a name (bottom, optional), and press ENTER
 
 - to stop and reset the timer, right-click it while it's active
 
