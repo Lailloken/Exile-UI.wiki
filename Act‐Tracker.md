@@ -111,6 +111,12 @@
 <br>
 
 ## Zone Layouts & Effective Exp
+- zone-layout images are taken from [this guide](https://docs.google.com/document/d/1sExA-AnTbroJ-HN2neZiij5G4X9u2ENlC7m_zf1tqP8/edit#heading=h.oqu4tsgfzxr9)
+
+  | random example 1 | random example 2 | explanation |
+  |---|---|---|
+  | ![image](https://github.com/user-attachments/assets/bd89db71-70a9-4b83-9c16-1da02e116470) | ![image](https://github.com/user-attachments/assets/0e7a6898-0c44-451f-b4e7-7f7df8383211) | ![image](https://github.com/user-attachments/assets/d383dfb6-0f64-44c0-a30f-2d1168bb0d98) |
+
 - the bottom-left of the act-tracker overlay shows `# ZL`, which refers to how many zone-layouts are available for the current area
 
 - hold TAB to display them in an overlay, during which you can:
@@ -120,8 +126,13 @@
   - click an image to toggle between horizontal/vertical arrangement
   - drag the overlay to reposition it, right-click it to reset the position
 
-- the bottom-right of the act-tracker overlay shows ` x% `, which refers to the effective experience gained from the current area
-  - requires you to specify you character's name in the `general` section of the settings menu
+- the bottom-right of the act-tracker overlay shows how much effective exp you gain in the current area
+
+  | min \| current \| max area level to gain 100% e-exp | current e-exp (area is too low/high) |
+  |---|---|
+  | ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/254040c6-4cff-4ea8-a57a-84d286ad9b15) | ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/9652d37a-22ab-4769-81c6-44b90f457b95) |
+
+  - you have to specify your character's name in the `general` section of the settings menu first
 
   - keep an eye on this if you want to avoid over-leveling/pacing
 <br>
