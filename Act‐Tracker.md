@@ -211,8 +211,9 @@
 - images all have their own slots into which they are loaded via pasting or screen-capping
   - click paste to insert one or more files from clipboard (copied via file explorer), or raw image data (copied from an image editor or browser)
 
-  - click snip to open a snipping widget with which to capture images directly from your screen
-  - once an image has been loaded, a slot's number can be clicked to add an optional caption
+  - OR click snip to open a snipping widget with which to capture images directly from your screen
+
+  - once an image has been loaded, the slot-number number can be clicked to add an optional caption
 
     ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/875b4cbb-674a-4d2a-8e0a-a9477978a249)
 <br>
