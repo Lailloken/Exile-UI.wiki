@@ -43,7 +43,7 @@
 ## Setting up the Guide
 - open [exile-leveling](https://heartofphos.github.io/exile-leveling/)
 
-- if you want to import a PoB-build with gems, click `build` at the top of the UI and paste the code
+- if you want to import a PoB-build with gems, click `build` at the top of the UI, then `import build`, and paste the code
 
 - once you're done, click the menu button and `3rd-party export`
 
