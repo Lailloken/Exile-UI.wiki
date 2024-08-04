@@ -18,6 +18,14 @@
 - this feature has its own section in the settings menu where all searches are listed and new ones can be added
 <br>
 
+## Limitations: searches in UIs that aren't fullscreen and don't involve the inventory
+- pressing the omni-key will not activate any features as long as this UI-element is in the top-right corner of the screen:  
+![image](https://user-images.githubusercontent.com/61888437/227712954-6f1b5512-5e3b-4b3a-bf27-d6ebefe37e8c.png)
+
+- many in-game UIs with searches automatically open the inventory or cover this element, which solves this limitation
+- if you want to activate the search-strings feature for a search that doesn't, you have to manually open the inventory or toggle the minimap and then press the omni-key
+<br>
+
 ## Setup: Simple Searches
 - use-cases have to be defined, set up, and calibrated in the settings menu before the script can access search-specific strings
 
@@ -83,11 +91,3 @@
 - context-menus are activated by pressing (**`tap, not hold`**) the omni-key (default: middle mouse-button) while a supported window is open
 
 - if only one entry is set up for a specific use-case, the context-menu will not show and the search-string is immediately pasted instead
-<br>
-
-## Limitations: searches in UIs that aren't fullscreen and don't involve the inventory
-- pressing the omni-key will not activate any features as long as this UI-element is in the top-right corner of the screen:  
-![image](https://user-images.githubusercontent.com/61888437/227712954-6f1b5512-5e3b-4b3a-bf27-d6ebefe37e8c.png)
-
-- many in-game UIs with searches automatically open the inventory or cover this element, which solves this limitation
-- if you want to activate the search-strings feature for a search that doesn't, you have to manually open the inventory or toggle the minimap and then press the omni-key
