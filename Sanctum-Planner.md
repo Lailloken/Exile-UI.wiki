@@ -3,7 +3,7 @@
 
 - shows the maximum number of potential connections for each room
 
-- lets you highlight rooms and will check and highlight the required/available pathing
+- lets you highlight rooms, and will then check and highlight the required/available pathing
 
   - "target": high-value room you want to reach
 
@@ -25,7 +25,7 @@
 
 | main UI-elements & `user interaction` | screenshot |
 |---|---|
-| **floor-schematic overlay:**<br>- `hold TAB` to activate it (hides on release)<br><br>- `press SPACE` to "lock" it and make it stay<br><br>- `left-click` a room to mark it as "target" and highlight available pathing<br><br>- `right-click` a room to mark it as "avoid" and highlight potential funnels<br><br>- `middle-click` a room to only show those rooms that can be reached from there (can be held down to hover back and forth between rooms) | ![image](https://github.com/user-attachments/assets/8a5dee38-ce9e-4902-850a-3e2ae4e602d8) |
+| **floor-schematic overlay:**<br>- `hold TAB` to activate it (hides on release)<br><br>- `press SPACE` to "lock" it and make it stay until ESC is pressed<br><br>- `left-click` a room to mark it as "target" and highlight available pathing<br><br>- `right-click` a room to mark it as "avoid" and highlight potential funnels<br><br>- `middle-click` a room to only show those rooms that can be reached from there (can be held down to hover back and forth between rooms) | ![image](https://github.com/user-attachments/assets/8a5dee38-ce9e-4902-850a-3e2ae4e602d8) |
 | **scan & calibrate buttons:**<br>- available once the overlay is "locked"<br><br>- `left-click scan` to scan the map<br><br>- `hold right-click on scan` to display how the tool analyzed the floor-map<br><br>- `left-click calibrate XYZ` to calibrate the pixel-checks<br><br>- `hold right-click on calibrate XYZ` to delete pixel-data and start over | ![image](https://github.com/user-attachments/assets/8eb08af0-827d-4d5d-bd56-c09fa42d8d20) |
 | **optional cheat-sheet panel:**<br>- shows room objectives on the current floor<br><br>- shows specific information for special fountains | ![image](https://github.com/user-attachments/assets/ef580105-6b53-4bee-98c7-3dde1b60d727) |
 <br>
