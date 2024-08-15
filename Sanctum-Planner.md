@@ -134,6 +134,8 @@
 - as mentioned earlier, pathing between rooms will be colored on the analysis-image, and the quality of the coloring represents the tool's accuracy
 
   - the paths need to be as "spotless" as possible, and they need to be of **`a single color`** (multiple colors per path indicate incorrect connections)
+
+- the analysis-image is saved as `img\sanctum scan` within the script-folder (in case you want to submit bug reports and include it)
 <br>
 
 ## General Usage
