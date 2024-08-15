@@ -1,3 +1,205 @@
-## Placeholder
+## Feature Overview
+- scans the entire floor, creates a schematic, and overlays it onto the game client
 
-use the [v1.55.0 Release Notes](https://github.com/Lailloken/Lailloken-UI/releases/tag/v1.55.0) for now.
+- shows the maximum number of potential connections for each room
+
+- lets you highlight rooms and will check and highlight the required/available pathing
+
+  - "target": high-value room you want to reach
+
+  - "avoid": room with bad afflictions you want to avoid
+
+  - "preview": shows only those rooms that can be reached from here
+<br>
+
+## Requirements
+- this feature is based on finding and connecting specific pixels on screen
+
+- you have to do two types of calibration: paths & rooms
+
+- the feature's accuracy depends on your calibration, so do it properly and follow the instructions if you want the feature to work properly
+<br>
+
+## User Interface & Settings
+- this feature has its own section in the settings menu, with UI and sub-feature settings
+
+| main UI-elements & `user interaction` | screenshot |
+|---|---|
+| **floor-schematic overlay:**<br>- `hold TAB` to activate it (hides on release)<br><br>- `press SPACE` to "lock" it and make it stay<br><br>- `left-click` a room to mark it as "target" and highlight available pathing<br><br>- `right-click` a room to mark it as "avoid" and highlight potential funnels<br><br>- `middle-click` a room to only show those rooms that can be reached from there (can be held down to hover back and forth between rooms) | ![image](https://github.com/user-attachments/assets/8a5dee38-ce9e-4902-850a-3e2ae4e602d8) |
+| **scan & calibrate buttons:**<br>- available once the overlay is "locked"<br><br>- `left-click scan` to scan the map<br><br>- `hold right-click on scan` to display how the tool analyzed the floor-map<br><br>- `left-click calibrate XYZ` to calibrate the pixel-checks<br><br>- `hold right-click on calibrate XYZ` to delete pixel-data and start over | ![image](https://github.com/user-attachments/assets/8eb08af0-827d-4d5d-bd56-c09fa42d8d20) |
+| **optional cheat-sheet panel:**<br>- shows room objectives on the current floor<br><br>- shows specific information for special fountains | ![image](https://github.com/user-attachments/assets/ef580105-6b53-4bee-98c7-3dde1b60d727) |
+<br>
+
+## Initial Setup
+- **`NOTE`**: these instructions are very detailed because this feature's results are highly-dependent on how well you set it up
+
+  - it may look like a lot of work at first glance, but it isn't really (if you read carefully and don't skip stuff)
+
+  - this only has to be done once (unless the in-game UI receives updates in the future)
+***
+
+- this feature has to be enabled in the settings menu first: go to `Sanctum Planner` and tick the checkbox
+
+- enter a **`fresh Sanctum floor`** (i.e. every single room is still accessible)
+
+- the overlay is accessed by holding TAB, and hides again on release
+
+  - it only works within actual Sanctum content (the entrance with Divinia, waypoint, and stash doesn't count)
+
+- since there is no previous data to display, only the frame will be shown
+
+  ![image](https://github.com/user-attachments/assets/0119b8b1-ca66-42bc-a25d-12d571dc3ca9)
+***
+
+- the overlay can be "locked" by pressing SPACE, i.e. it won't hide when releasing TAB
+
+  - pressing ESC will unlock and hide it again
+
+  - locking it will also reveal calibration and scanning options in the bottom-right corner
+
+    ![image](https://github.com/user-attachments/assets/52c95a89-5db0-4d61-913a-fc1d0a599d85)
+
+  - if there is no calibration-data, the individual buttons will be highlighted red
+***
+- click `calibrate paths` to open the snipping tool
+
+  - for more precision use the **`right mouse-button`** to snip a screen-area (the area can be moved/resized with WASD afterwards)
+
+  - you need to snip the middle/brown part of a **`straight path`**:
+
+    ![image](https://github.com/user-attachments/assets/6fb892d9-b7ee-4d59-97fe-63750a22038e)
+
+  - if successful, the `calibrate paths` button should no longer be highlighted red
+***
+
+- click `calibrate rooms` to open the snipping tool
+
+  - this time, you can snip the screen-area with normal clicks (this calibration doesn't require much precision)
+
+  - you need to snip the **`upper part`** of a room, avoiding any reward-icons inside:
+
+    ![image](https://github.com/user-attachments/assets/159099dd-8f99-499d-8841-2d98a53f82f0)
+
+  - if successful, the `calibrate rooms` button should no longer be highlighted red
+***
+
+- if both calibrations were successful, the ` scan ` button should become available:
+
+  ![image](https://github.com/user-attachments/assets/8eb08af0-827d-4d5d-bd56-c09fa42d8d20)
+
+  - it will be highlighted red if there is no available floor data, or if the available data and the current floor don't match (e.g. if the previous scan was for floor 1 and you're now on floor 2)
+
+- click the ` scan ` button to scan the floor-map
+
+  - wait for the scan to complete (the button has a built-in progress bar)
+***
+
+- if the scan is successful, the overlay will be updated and shown on screen
+
+- if the scan fails, the overlay will remain hidden and an error-message will appear
+
+- **`in either case, it's good practice to do additional calibration passes to make scanning more accurate, so keep reading`**
+***
+
+- you can hold right-click on the ` scan ` button to view how the tool analyzed the floor-map (from now on referred to as analysis-image):
+
+  ![image](https://github.com/user-attachments/assets/533f7611-3684-40ed-9a86-17ca5279159a)
+
+  - ideally, you'd want paths to be colored as solidly as possible (NOTE: at higher resolutions, it needs to resemble a more or less uniform bar-code):
+
+    | below 1440p | 1440p and above |
+    |---|---|
+    | ![image](https://github.com/user-attachments/assets/cd07175f-6272-4afd-b496-bacbe82af65b) | ![image](https://github.com/user-attachments/assets/937bf329-5b13-4352-abff-f8dad41ea8ef) |
+
+  - look for paths that are "spotty" in comparison and do another calibration-pass **`on that specific path`**:
+
+    ![image](https://github.com/user-attachments/assets/b1649f05-1a3e-4c1f-8c15-d03fcdbb10a6)
+
+  - if the scan failed completely, the analysis-image will mark the problem-area with a teal cross, and you should do another calibration-pass **`on that specific path`**:
+
+    ![image](https://github.com/user-attachments/assets/da63997a-fec3-47fd-be05-212dfe340cb3)
+
+- **`do repeated calibration-passes, followed by re-scans, until the majority of paths is more or less "spotless"`**
+<br>
+
+## Trouble-Shooting
+- if you accidentally screen-cap incorrectly (e.g. outside the brown area in the middle of the paths, or outside the boundaries of a room), scans may become inaccurate
+
+  - you can clear calibration-data by holding right-click on a `calibrate XYZ` button, then start over
+
+- the analysis-image (holding right-click on ` scan `) shows the recognized room-grid by placing red crosses
+
+  - if these crosses are misplaced, you'll have to reset and recalibrate the room pixel-data
+
+- as mentioned earlier, pathing between rooms will be colored on the analysis-image, and the quality of the coloring represents the tool's accuracy
+
+  - the paths need to be as "spotless" as possible, and they need to be of **`a single color`** (multiple colors per path indicate incorrect connections)
+<br>
+
+## General Usage
+- whenever you look at the Sanctum floor-map in game, hold TAB to activate the overlay
+
+  - when entering a new floor, lock the overlay by pressing SPACE so that scanning is made available
+
+- optionally, you can hold ALT to temporarily increase the overlay's transparency (to more easily read and check the rooms underneath when the overlay is locked)
+***
+- the following examples had all-seeing eye active, but usage without it is largely the same:
+
+  - instead of marking rooms on the whole map, you can mark them as they are revealed when advancing room by room
+
+  - you'll check the newly-revealed rooms in game first, then pull up the overlay to potentially mark them or check their connection-count
+<br>
+
+- check the visible rooms ahead for rewards you want to get or afflictions you want to avoid
+
+  - left-click "target" rooms to highlight them and the possible paths green:
+
+    | random example 1 | random example 2 |
+    |---|---|
+    | ![image](https://github.com/user-attachments/assets/e7b4cc9d-9bfa-46fc-a0d1-9e91081e4ddc) | ![image](https://github.com/user-attachments/assets/2938b519-916b-4586-87ae-4e1930bf70f4) |
+
+  - right-click "avoid" rooms to highlight them and possible "funnels" purple ("funnel" refers to room-constellations where, once entered, you'll not be able to avoid the clicked room):
+
+    | random example 1 | random example 2 |
+    |---|---|
+    | ![image](https://github.com/user-attachments/assets/2e16953b-c13e-4742-a0ec-e1da2f523a67) | ![image](https://github.com/user-attachments/assets/06464e67-b62d-4eed-ba65-5e1443bbe23e) |
+
+  - if rooms become completely inaccessible due to having to avoid prior rooms, they'll be highlighted black
+
+  - rooms you click always have a thin white border, but paths they create do not
+
+  - you can mark multiple rooms purple (some may be blacked out due to being inaccesible in the final configuration, so check for white borders in case you want to de-select them again):
+
+    | random example 1 | random example 2 |
+    |---|---|
+    | ![image](https://github.com/user-attachments/assets/4ed8effb-45b4-49bc-aa22-9d0cdd52b2f3) | ![image](https://github.com/user-attachments/assets/a81ba690-a232-41de-bb90-18300aff42b8) |
+
+  - when both markers are used, you'll be able to tell from the highlighting if the "target" room can be reached without issues:
+
+    | merchant reachable | benevolent fountain unreachable |
+    |---|---|
+    | ![image](https://github.com/user-attachments/assets/3bc68ded-5562-4e0b-9c8b-dc0f578cf3a1) |  ![image](https://github.com/user-attachments/assets/8394ad7c-9067-46ab-b73d-12d9228d68e7) |
+***
+
+- if there aren't any special rooms to target or avoid, you can simply use the number-tags on each room to find paths with the most potential connections
+<br>
+
+- to improve readability and make the information more digestible, you can middle-click a room to treat it as the "most-recently completed room" and remove old/irrelevant data, for example:
+
+  | room 1 | room 2 |
+  |---|---|
+  | ![image](https://github.com/user-attachments/assets/920a958f-decf-4c9b-814c-310116f7cdc9) | ![image](https://github.com/user-attachments/assets/b8ca5c49-1c80-4093-a7dc-e4c8941e9891) |
+
+  |room 3 | room 4 |
+  |---|---|
+  | ![image](https://github.com/user-attachments/assets/99647e5c-2a30-4cb3-a7ad-7694beeec80b) | ![image](https://github.com/user-attachments/assets/d08873f6-7f51-4b9b-8fce-e8e14d419d5b) |
+
+  - optimally, you'd "pre-mark" the room you're about to enter so that old/irrelevant data is already removed from the overlay the next time you access it
+
+- you can hold middle-click and hover from one room to another to compare their reach
+
+  https://github.com/user-attachments/assets/0ab728e7-0390-4497-ba0b-7c8fbb1c2505
+
+  - this is for situations where the next choice is more or less a coin-flip
+
+  - this can be used to see if anything ahead tips the scale for one choice over the other
