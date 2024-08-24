@@ -37,7 +37,7 @@
 
   - the `NNN` state of mods will automatically be rechecked when loading new items into the panel (since it's conditional, and dependent on the second item)
 
-  - the `excl` state will be automatically set for clear-cut cases (but it's still recommended to double-check since the whole concept of exclusivity is rather vague at the moment)
+  - the `exclusive` state will be automatically set for clear-cut cases (but it's still recommended to double-check since the whole concept of exclusivity is rather vague at the moment)
 
 - at the bottom of the panel, there are two lists of checkboxes with every unique affix across both of the items
 
