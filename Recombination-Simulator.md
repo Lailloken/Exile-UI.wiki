@@ -20,16 +20,16 @@
 | main UI-elements & **`user interaction`** | screenshot |
 |---|---|
 | **main simulator panel:**<br>- to access it, `omni-click (default: middle mouse-button) supported items`, then select "recombination" from the context-menu<br><br>- while open, `omni-click items` to load them into the left slot | ![image](https://github.com/user-attachments/assets/985dfd6b-60bc-4471-9370-c3bdc6129056) |
-| **loaded items:**<br>- the panel is divided into two item-slots, and each one has edit-fields for individual mods<br><br>- you can freely `add, remove, and edit` modifiers on each item<br><br>- `click "desired final base"` if you want to target one of the items as the final outcome | ![image](https://github.com/user-attachments/assets/ae85ca71-d541-42c7-a379-5c07bc1684ab) |
+| **loaded items:**<br>- the panel is divided into two item-slots, and each one has edit-fields for individual mods<br><br>- `click "desired final base"` if you want to target one of the items as the final outcome<br><br>- you can freely `add, remove, and edit` modifiers on each item<br><br>- each mod can be set as "exclusive" and/or "NNN" to apply/remove specific roll-restrictions | ![image](https://github.com/user-attachments/assets/ae85ca71-d541-42c7-a379-5c07bc1684ab) |
 | **desired affixes & results:**<br>- `click the checkboxes` of your desired affixes, and the tool will automatically calculate approximate odds of success | ![image](https://github.com/user-attachments/assets/53a5f85d-cdb4-4ab6-aaf7-a724e7f27ba4) |
 <br>
 
 ## General Usage
 - omni-click (default: middle mouse-button) supported items to access the context-menu, then select "recombination"
 
-- the first item will be loaded into the left item-slot, and the right slot is accessible for manual inputs for testing
+  - the first item will be loaded into the left item-slot, and the right slot is accessible for manual inputs for testing
 
-- omni-clicking items while the simulator panel is already open will automatically add the item into the left slot, and the previous item will move to the right slot
+  - omni-clicking items while the simulator panel is already open will automatically add the item into the left slot, and the previous item will move to the right slot
 
 - the items' modifiers are loaded into edit-fields for easy editing (adding/removing bench-crafts)
 
