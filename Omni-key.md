@@ -5,6 +5,10 @@
 - it will not block the in-game action of the key it's bound to
 <br>
 
+## Requirements
+- the ` inventory ` pixel-check to be set up correctly in the screen-checks section of the settings menu
+<br>
+
 ## Context-assessment
 - pressing the omni-key will send Alt-Ctrl-C to the client to copy item information
   - if non-standard in-game keybindings are used, additional setup in the `hotkeys` section of the settings menu has to be done
