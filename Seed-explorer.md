@@ -7,6 +7,10 @@
 - save different configurations in up to five separate profiles and switch between them seamlessly
 <br>
 
+## Requirements
+- the ` inventory ` pixel-check to be set up correctly in the screen-checks section of the settings menu
+<br>
+
 ## User Interface
 ![Untitled 17](https://github.com/Lailloken/Lailloken-UI/assets/61888437/d96916c5-37b4-4b2c-9067-2db25a28c2ac)  
 - the seed-explorer interface is divided into three parts:
