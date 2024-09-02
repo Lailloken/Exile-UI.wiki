@@ -63,7 +63,7 @@
 ***
 - click `calibrate paths` to open the snipping tool
 
-  - for more precision use the **`right mouse-button`** to snip a screen-area (the area can be moved/resized with WASD afterwards)
+  - for increased precision, use the **`right mouse-button`** to snip a screen-area (so the snippet can be moved/resized with WASD afterwards)
 
   - you need to snip the middle/brown part of a **`straight path`**:
 
@@ -123,7 +123,7 @@
 <br>
 
 ## Trouble-Shooting
-- if you accidentally screen-cap incorrectly (e.g. outside the brown area in the middle of the paths, or outside the boundaries of a room), scans may become inaccurate
+- if you accidentally screen-cap incorrectly (e.g. outside the brown area in the middle of the paths, or outside the boundaries of a room), scans may become inaccurate or fail repeatedly
 
   - you can clear calibration-data by holding right-click on a `calibrate XYZ` button, then start over
 
@@ -131,9 +131,13 @@
 
   - if these crosses are misplaced, you'll have to reset and recalibrate the room pixel-data
 
-- as mentioned earlier, pathing between rooms will be colored on the analysis-image, and the quality of the coloring represents the tool's accuracy
+- pathing between rooms will be colored on the analysis-image, and the quality of the coloring represents the tool's accuracy
 
   - the paths need to be as "spotless" as possible, and they need to be of **`a single color`** (multiple colors per path indicate incorrect connections)
+
+- if there's a teal cross on the image, it means that at least one connection could not be traced correctly
+
+  - in this case, you'll have to reset and recalibrate the room pixel-data
 
 - the analysis-image is saved as `img\sanctum scan` within the script-folder (in case you want to submit bug reports and include it)
 <br>
