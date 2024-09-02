@@ -7,6 +7,8 @@
 
 - seamless switching between up to 5 customizable price-range filters
 
+- optional: lets you bookmark specific (sets of) items that you frequently access
+
 - optional: shows an item's price history
 
 - optional: offers (bulk-)sale management to facilitate listing items
@@ -36,6 +38,7 @@
 |---|---|
 | **profile panel (bottom):**<br>- press `number-keys 1 to 5` to switch between the displayed profiles<br><br><br>**price-tags (across the grid):**<br>- `hover` over highlighted item-slots to see currency-equivalent prices | ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/7059bf9f-847a-455e-bbfb-af9e8763cb74) |
 | **(bulk-)sale management:**<br>- `click a currency icon` to toggle the listings-table on the right<br>- `right-click an icon` to refresh the listings-table<br>- `click a price-point` in the table to load it into the panel<br>- `hover over` the confirm-button and scroll to adjust stack-size<br>- `click confirm` to paste the listing into the game | ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/96cdb8cf-f954-41cd-8b11-c10d99152fe2) |
+| **bookmarking:**<br>- `hover` over items and press `SPACE` to add 1x, or press `ALT` to remove 1x<br><br>- hold `CTRL` or `SHIFT`, then press `number-keys 1 to 5` to switch between bookmark-profiles<br><br>- click `copy regex` to copy a regex-string for the bookmarked items into the clipboard (in-game exchange) | ![image](https://github.com/user-attachments/assets/7d7f842c-1fb1-4133-9036-c885b76140c4) |
 <br>
 
 ## Initial Setup
@@ -107,6 +110,25 @@
 - shift/right-clicking stacks to split/price them will temporarily hide the overlay **`until you press ENTER or ESC`**
 
   - **`it is important to avoid using the in-game cancel/confirm buttons when splitting/pricing`**
+<br>
+
+## Bookmarking
+- if the `enable bookmarking` setting is enabled for a specific tab, an additional panel will be displayed next to the price-profile panel
+
+  | ![image](https://github.com/user-attachments/assets/e4e0a7e9-6f8d-4a6c-b96b-bbea85988751) | ![image](https://github.com/user-attachments/assets/7d7f842c-1fb1-4133-9036-c885b76140c4) |
+  |---|---|
+
+  - bookmarking can be used to highlight sets of items that you need to access frequently
+
+  - it can also be used to create personal vendor-lists if you're not satisfied with poe.ninja prices
+
+- hover over an item and press SPACE to add 1x to the bookmark-list, or press ALT to remove 1x
+
+  - bookmarked items will always be highlighted in the stash, regardless of which price-profile is currently active
+
+  - bookmarked items have a distinct color-pattern that can be customized in the settings menu
+
+- you can use up to 5 individual lists per stash-tab: hold CTRL or SHIFT, then press number-keys 1-5 to switch
 <br>
 
 ## Bulk-Sale Management
