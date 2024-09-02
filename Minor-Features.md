@@ -47,6 +47,7 @@
   | ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/8d373c79-c3f2-476a-a57d-f1cfb50b937f) | ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/7d6042f9-52c7-43b8-9f89-ccc3c5b89ce4) | ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/aa57df28-d088-4a93-aa9a-7d818b290ce5) | ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/61be6e2e-ec20-441b-8baf-9af130c13c3a) |
   | --- | --- | --- | --- |
 
+- requires the ` inventory ` pixel-check to be set up correctly in the screen-checks section of the settings menu
 
 - accessing websites this way will also copy relevant item-information into the clipboard and have it ready for pasting
   - poe.db: the item's ilvl can be pasted into search-fields
