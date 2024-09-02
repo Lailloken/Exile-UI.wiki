@@ -25,6 +25,10 @@
 - bulk-sale management can't read your stock, so it can't check if your listing is valid
 <br>
 
+## Requirements
+- the ` inventory ` pixel-check to be set up correctly in the screen-checks section of the settings menu
+<br>
+
 ## User Interface & Settings
 - this feature has its own section in the settings menu, with UI and pricing settings
 
