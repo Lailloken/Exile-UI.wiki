@@ -7,9 +7,7 @@
 <br>
 
 ## Requirements
-- this feature is accessed via the omni-key's (default: middle mouse-button) context-menu
-
-- for that, the `inventory` pixel-check has to be set up in the `screen-checks` section of the settings menu
+- the ` inventory ` pixel-check to be set up correctly in the screen-checks section of the settings menu
 <br>
 
 ## User Interface & Settings
