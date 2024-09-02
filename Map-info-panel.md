@@ -18,7 +18,7 @@
 <br>
 
 ## Requirements
-- the shift-click refresh feature requires the `inventory` pixel-check to be set up correctly in the `screen-checks` section of the settings menu
+- the ` inventory ` pixel-check to be set up correctly in the `screen-checks` section of the settings menu
 <br>
 
 ## Setup
