@@ -16,6 +16,8 @@
 <br>
 
 ## Requirements
+- the ` inventory ` pixel-check has to be set up correctly in the screen-checks section of the settings menu
+
 - for users with non-standard in-game keybinds: go to the `hotkeys` section in the settings menu and do the required configuration
 
 - the item-comparison feature (league-start mode) and shift-click activation require setting up the inventory pixel-check in the `screen-checks` section of the settings menu
