@@ -1,13 +1,14 @@
 ## Feature Overview
 - tracks your campaign-progress and dynamically overlays leveling-guides generated via [exile-leveling](https://heartofphos.github.io/exile-leveling/) (by [HeartofPhos](https://github.com/HeartofPhos)) onto the game-client
 
+- generates skill-tree schematics based on the imported PoB for quick-access overlays
+- includes gem setups/links from the imported PoB and makes them accessible from within the game
 - highlights gems and items from the build-guide in the vendor-window with a single keypress
 - optional: zone-layout overlays for many campaign-areas, exp-penalty calculation to prevent over-leveling/pacing
 - twink-leveling features:
   - generates [search-strings](https://github.com/Lailloken/Lailloken-UI/wiki/Search-strings) to quickly bulk-buy every gem in the build-guide from vendors
 
   - tracks your level and notifies you when gems from the guide or manually-added items are ready to be equipped
-- optional: import screenshots of your PoB skilltree to access and overlay them with a single keypress
 - optional: a timer can be set up to record your act and total campaign time which will also be logged in a CSV-file for statistical analysis
 <br>
 
@@ -163,15 +164,16 @@
 - the tracker can be closed again by pressing ESC or right-clicking the toggle button
 <br>
 
-## PoB Gem Notes
-- importing a guide with gems from exile-leveling will also import available notes on specific gems
+## PoB Gem Setups/Links
+- importing a guide with gems from exile-leveling will also import skill-sets from the initial PoB
 
-  ![image](https://user-images.githubusercontent.com/61888437/206694951-de524bc2-d575-468e-be2f-d3c8547b1df9.png)
+- hold the omni-key while hovering over a gem to display an overlay that shows every skill-set from the PoB that contains that specific gem
 
-- long-pressing the omni-key while hovering over a gem will open a tooltip displaying the note
-  - while the tooltip is open, a regular omni-click is enough to open the next tooltip for another gem
+  ![image](https://github.com/user-attachments/assets/490f5b00-ef30-4b95-ad53-7d6f4c2e5b07)
 
-  - press ESC to close the tooltip
+- you can hover over the individual skill-sets to switch back and forth and compare the gem-setups
+
+- use this overlay to check how to link the gems that the guide tells you to buy/take and whether the build uses specific gems more than once
 <br>
 
 ## Notepad Gem Reminder
@@ -200,7 +202,55 @@
   - repeat until every required gem has been bought
 <br>
 
-## Skilltree Overlay: Setup
+## Skill-Tree Overlay (PoB schematics)
+- importing an Exile-Leveling guide also imports the original PoB-code based on which skill-tree schematics will be generated
+
+- after setting up the ` skilltree ` image check, you can press TAB to toggle the overlay when the in-game skill-tree is on screen
+
+  ![image](https://github.com/user-attachments/assets/4ac36ac1-d501-4715-b306-63b7fba1d067)
+
+  - for the time being, the overlay has to be used while the in-game tree is fully zoomed out
+
+  - pressing TAB or ESC will close it
+***
+- hold right-click and drag the overlay across the screen and align it with the in-game tree
+
+  ![image](https://github.com/user-attachments/assets/0912e6fd-faa0-4733-8171-a0c9b11f2b1f)
+
+  - after aligning, you can hold left- and right-click to drag both trees at the same time
+***
+- press ` Q ` and ` E ` to switch between the individual skill-trees (if the PoB has more than one)
+
+  ![image](https://github.com/user-attachments/assets/25853f84-1d91-4b78-84df-9dfacbcd86a7)
+
+  - new nodes will be highlighted in green, respecs in red
+
+  - the name of the current tree is displayed at the top edge of the client-area
+
+    ![image](https://github.com/user-attachments/assets/b78a5ea8-1dad-465b-8e69-14a0813da500)
+***
+- hold number-keys ` 1 ` through ` 4 ` to show the individual ascendancy-trees
+
+  | 1: normal | 2: cruel | 3: merciless | 4: uber |
+  |---|---|---|---|
+  | ![image](https://github.com/user-attachments/assets/4eb51d84-42be-4dfb-9a12-ed531ff82fa2) | ![image](https://github.com/user-attachments/assets/ea0e1e67-0e24-4222-b80b-90bb78865b3b) | ![image](https://github.com/user-attachments/assets/43e42498-ed3e-499f-b6a1-c95276530e9b) | ![image](https://github.com/user-attachments/assets/f3ac9182-8381-48de-8e7f-58f86166ca9e) |
+
+  - the ascendancy-trees will be displayed (and the rest of the tree will be hidden) for the duration of the keypress only
+***
+- hold ` W ` to display an overview-schematic of the whole tree for the duration of the keypress
+
+  ![image](https://github.com/user-attachments/assets/23524d2c-d656-4533-a2cf-73bdb38a9d6d)
+***
+- **`the in-game skill-tree resets its position on every relog, so the overlay has to be re-aligned every time`**
+
+  - to circumvent this inconvenience, you can press ` SPACE ` to center the tree's starting point (white circle) around the cursor's current position:
+
+    ![image](https://github.com/user-attachments/assets/3bcf77cb-bd7f-4358-8ba5-dea45ed4fdea)
+
+  - when opening the skill-tree after relogging, simply move the cursor to the center of the starting-circle and press ` SPACE `
+<br>
+
+## Skill-Tree Overlay (manual screen-caps): Setup
 - requires the `skilltree` image-check to be set up correctly in the `screen-checks` section of the settings menu
 
 - go to the `act-tracker` section in the settings menu
