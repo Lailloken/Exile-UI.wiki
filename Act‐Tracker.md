@@ -268,7 +268,7 @@
     ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/875b4cbb-674a-4d2a-8e0a-a9477978a249)
 <br>
 
-## Skilltree Overlay: Usage
+## Skilltree Overlay (manual screen-caps): Usage
 - holding the omni-key while the in-game skilltree is open will overlay screenshots onto the client, as well as an icon-group with lab icons to the right of it  
 ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/08c61428-97b4-470e-b2ab-140c9543cb42)
   - underneath the screenshot, there's the caption that you can add during import and a gray bar that represents how close this image is to the end of the sequence
