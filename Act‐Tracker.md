@@ -80,6 +80,32 @@
     ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/406bd926-656a-4949-80f9-e6751eb24fd4)  
 <br>
 
+## Gem Mules
+- it is possible to treat guide-slots 2 and/or 3 as mules for the first guide-slot
+
+  ![image](https://github.com/user-attachments/assets/4e5bb75b-8631-4f40-a241-062c44922f8a)
+
+  - if enabled, the guide in the selected slot will end with the final gem of the imported PoB
+
+  - the guide-panel will display a new final step **`relog, switch characters`** and will then automatically switch to the next mule or the first guide-slot after you have relogged:
+
+    ![image](https://github.com/user-attachments/assets/79bced15-1965-4d1b-bfff-95b8b605c9e4)
+
+- gems bought on mule-characters will no longer appear in the guide-panel while using the main guide (slot 1):
+
+  ![image](https://github.com/user-attachments/assets/223c4f3a-6ffc-4a6a-b49e-d0dcd9c1edbf)
+***
+- you have to create a separate character/build in PoB and add the gems you want to mule
+
+  - example: Pohx's RF guide has a separate skill-set with gems to mule from a witch
+
+    ![image](https://github.com/user-attachments/assets/4ff121b8-1baf-4db4-86eb-4dbcb7d4c647)
+
+- once you're done, export it in PoB and add it to Exile-Leveling as usual, then import it into guide-slot 2 or 3, and tick ` mule `:
+
+  ![image](https://github.com/user-attachments/assets/a5797156-f29a-4cf2-a844-c7fa244112db)
+<br>
+
 ## Timer: Setup & Usage
 - this feature needs to be enabled in the settings menu
 
