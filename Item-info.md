@@ -152,6 +152,10 @@
 ## Base-stats Information
 - enabling this option will display additional information on a given item's ilvl and base attack/defense stats in the top section of the tooltip
 
+  - for weapons, it will display information about base-damage, crit, and attack speed
+
+  - for defensive items, it will display information about armor, evasion, ES, ward, as well as base percentile (how close the roll is to the max value of the given base-type)
+
 - this shows the stats of a general's brigandine (STR/DEX body armor):
 
   ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/85dedcce-a799-41b8-95af-8fa0d1354380)
