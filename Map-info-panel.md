@@ -34,7 +34,7 @@
 ## General Use
 - omni-clicking a map will show the map-info tooltip above the cursor
 
-- hover over mods and press 1-4 to apply colors, or space to strike out a mod
+- hover over mods and press 1-4 to apply colors, right-click to reset to white, or space to strike out a mod
 
 - pressing ESC or clicking into the game will close the tooltip
 
