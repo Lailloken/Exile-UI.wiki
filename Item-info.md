@@ -55,10 +55,7 @@
 
   | color | use-case |
   |---|---|
-  | `tier 1` | desired mods, best-in-class base stat, 99-100% base-percentile, max ilvl requirement |
-  | `FR` | desired mods (item-class-specific) |
-  | `tier 6` | undesired mods |
-  | `ilvl 52` | undesired mods (item-class-specific) |
+  | `tier 1` | best-in-class base stat, 99-100% base-percentile, max ilvl requirement |
   | `tier 1-4` | regular eldritch implicits (from embers/ichors) | | |
 <br>
 
