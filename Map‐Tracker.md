@@ -101,7 +101,9 @@
 
   - if you leave the map for trading or stashing only, you can ignore the flashing (it will stop once you re-enter)
 
-- entering a new map will save the logged data as usual, and the tooltip will prompt you to press the omni-key again
+- if you run maps back to back, the final count of the previous map will serve as the starting count of a new map (i.e. the tooltip will not prompt you to press the omni-key when starting a new map)
+
+  - if you enter an area that's not a town, hideout, or map-instance, the counter will reset and you'll have to press the omni-key at the start of the next map
 <br>
 
 ## League-mechanics Tracking
