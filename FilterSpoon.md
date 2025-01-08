@@ -40,7 +40,7 @@
   |---|---|---|
   | ![image](https://github.com/user-attachments/assets/e7a3b06e-0c33-4735-ba8c-32c5ef888512) | ![image](https://github.com/user-attachments/assets/390ada42-21e8-4bd8-8d6b-3fe3b7de84e0) | ![image](https://github.com/user-attachments/assets/d832a9a1-94c7-4d3e-8da1-4b91722cf400) |
 ***
-- you can right-click the individual item labels on the list to toggle between ` visible/hidden `, and rules you modified will be highlighted with a yellow border
+- you can right-click the individual item labels on the list to toggle between ` visible/hidden `, and rules you modified will be highlighted with a colored border
 
   | before | after |
   |---|---|
@@ -61,7 +61,7 @@
   - you can (shift-)click each item on the list to start a search for the base type(s), or right-click them to revert their rules
 <br>
 
-## Important Notes
+## Important Notes & Updating FilterBlade Base Filters
 - this feature is highly experimental, so you should double-check that every modification you apply works correctly
 
 - it is also geared towards mapping, so the search-results only show rules for arealevel 68+ (or those without level restriction)
