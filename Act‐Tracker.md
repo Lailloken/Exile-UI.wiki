@@ -1,3 +1,5 @@
+## PoE2 sections under construction
+
 ## Feature Overview
 - tracks your campaign-progress and dynamically overlays leveling-guides generated via [exile-leveling](https://heartofphos.github.io/exile-leveling/) (by [HeartofPhos](https://github.com/HeartofPhos)) onto the game-client
 
