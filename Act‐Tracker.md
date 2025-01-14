@@ -1,4 +1,6 @@
 ## PoE2 sections under construction
+- refer to the [v1.56.4 release notes](https://github.com/Lailloken/Lailloken-UI/releases/tag/v1.56.4) for the time being
+<br>
 
 ## Feature Overview
 - tracks your campaign-progress and dynamically overlays leveling-guides generated via [exile-leveling](https://heartofphos.github.io/exile-leveling/) (by [HeartofPhos](https://github.com/HeartofPhos)) onto the game-client
@@ -35,6 +37,14 @@
   - some sub-features that require the log-file (e.g. timer, gear tracker, zone-layouts) are not available
 <br>
 
+## Path of Exile 2 Differences
+- some features have been cut for the time being but will be added sooner or later (e.g. timer, PoB integrations)
+
+- instead of using Exile-Leveling guides, the PoE2 Act-Tracker uses a custom guide based on [this quick-guide by u/xebtria](https://www.reddit.com/r/PathOfExile2/comments/1hy70wg/poe2_campaign_walkthrough_guide/) and future feedback
+
+- the PoE2 Act-Tracker has a built-in guide editor for tweaking the default guide, or writing your own
+<br>
+
 ## Initial Setup
 - open the settings menu by clicking the cogwheel icon on the toolbar and go to the `act-tracker` section
 
@@ -43,7 +53,7 @@
 - UI settings can be changed once a guide has been imported and the guide overlay is on screen
 <br>
 
-## Setting up the Guide
+## Setting up the Guide (PoE1)
 - open [exile-leveling](https://heartofphos.github.io/exile-leveling/)
 
 - if you want to import a PoB-build with gems, click `build` at the top of the UI, then `import build`, and paste the code
@@ -69,11 +79,11 @@
 
   - the whole campaign can be played without having to directly interact with the overlay
 
-- if a step includes buying gems or items from vendors, you can long-press the omni-key while the vendor-window is open to highlight them
+- PoE1: if a step includes buying gems or items from vendors, you can long-press the omni-key while the vendor-window is open to highlight them
 
   ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/247f4318-08e2-41fb-93d1-a1fe0bc33648)
 
-- if additional hints are enabled, the overlay will also offer illustrations to visualize specific hints (highlighted with a book icon)
+- PoE1: if additional hints are enabled, the overlay will also offer illustrations to visualize specific hints (highlighted with a book icon)
 
   ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/799a9fa8-0fb2-43d3-8534-0437a8caa32f)  
 
@@ -82,7 +92,7 @@
     ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/406bd926-656a-4949-80f9-e6751eb24fd4)  
 <br>
 
-## Gem Mules
+## Gem Mules (PoE1)
 - it is possible to treat guide-slots 2 and/or 3 as mules for the first guide-slot
 
   ![image](https://github.com/user-attachments/assets/4e5bb75b-8631-4f40-a241-062c44922f8a)
@@ -108,7 +118,7 @@
   ![image](https://github.com/user-attachments/assets/a5797156-f29a-4cf2-a844-c7fa244112db)
 <br>
 
-## Timer: Setup & Usage
+## Timer: Setup & Usage (PoE1)
 - this feature needs to be enabled in the settings menu
 
 - once enabled, the timer will show between the guide text and the control buttons  
@@ -126,7 +136,7 @@
   - make sure to not have the file open while running acts, as it may become read-only (depending on the app used)
 <br>
 
-## Timer: Behavior
+## Timer: Behavior (PoE1)
 - the timer runs independently of the guide or its progress, and instead uses your current location to transition between acts
 
   - **`NOTE: the timer has to be running/ticking in order to track the current act`**
@@ -139,7 +149,7 @@
 - the timer sees a run as completed upon entering the Karui Shores: the timers will pause and turn green
 <br>
 
-## Zone Layouts & Effective Exp
+## Zone Layouts & Effective Exp (PoE1)
 - zone-layout images are taken from [this guide](https://docs.google.com/document/d/1sExA-AnTbroJ-HN2neZiij5G4X9u2ENlC7m_zf1tqP8/edit#heading=h.oqu4tsgfzxr9)
 
   | random example 1 | random example 2 | explanation |
@@ -166,7 +176,7 @@
   - keep an eye on this if you want to avoid over-leveling/pacing
 <br>
 
-## Gear Tracker
+## Gear Tracker (PoE1)
 - this is an optional feature that has to be enabled first, and it requires specifying your character's name in the `general` section of the settings menu
 
   ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/d8732c5f-dcd2-47e6-aef6-55b60afac6e0)
@@ -192,7 +202,7 @@
 - the tracker can be closed again by pressing ESC or right-clicking the toggle button
 <br>
 
-## PoB Gem Setups/Links
+## PoB Gem Setups/Links (PoE1)
 - importing a guide with gems from exile-leveling will also import skill-sets from the initial PoB
 
 - hold the omni-key while hovering over a gem to display an overlay that shows every skill-set from the PoB that contains that specific gem
@@ -204,13 +214,13 @@
 - use this overlay to check how to link the gems that the guide tells you to buy/take and whether the build uses specific gems more than once
 <br>
 
-## Notepad Gem Reminder
+## Notepad Gem Reminder (PoE1)
 - you can create a notepad tab called `gems` and quickly add gems that you cannot afford during early league-start (as a reminder to buy them later)
 
 - while that tab is open, omni-click gems to add them to the list
 <br>
 
-## Gem search-strings
+## Gem search-strings (PoE1)
 - when importing a guide that contains gems, a string for the [search-strings](https://github.com/Lailloken/Lailloken-UI/wiki/Search-strings) feature will be generated and saved
 
   - this string highlights every gem from an imported build in the vendor window
@@ -230,7 +240,7 @@
   - repeat until every required gem has been bought
 <br>
 
-## Skill-Tree Overlay (PoB schematics)
+## Skill-Tree Overlay (PoB schematics, PoE1)
 - importing an Exile-Leveling guide also imports the original PoB-code based on which skill-tree schematics will be generated
 
 - after setting up the ` skilltree ` image check, you can press TAB to toggle the overlay when the in-game skill-tree is on screen
