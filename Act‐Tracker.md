@@ -65,10 +65,30 @@
 ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/95bdb96c-8010-4ef8-a737-6660c17b0188)
 <br>
 
+## (PoE2) Setting up the Guide
+- go to ` Act-Tracker ` in the settings menu and enable the feature
+
+- to load the default guide into a guide-slot, click an ` edit ` button
+
+  - the guide editor will open and display blank tabs
+
+  - long-click the ` load default guide ` button in the top-right corner
+
+  - close the guide editor
+
+- click the book-icon on the main toolbar to activate the guide-overlay
+<br>
+
 ## Leveling Guide: Usage
 - after successfully importing a guide, you can left-click the toggle-button to hide/show the overlay:
 
   ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/e8ab6407-151c-40db-a968-2ea57cedef94)
+
+- by default, it will be placed at the bottom edge of the client
+
+  - you can reposition it by dragging the small white square, or reset it by right-clicking the square
+
+    ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/72574253-29c0-4871-a7bc-3d886cacc76f)
 
 - it generally does not block clicks, except for the `<` and `>` buttons
 
@@ -77,6 +97,14 @@
   - once you enter that specific location the overlay will switch to the next page
 
   - the whole campaign can be played without having to directly interact with the overlay
+
+- each line is a new step that needs to be completed before going to the next line
+
+  - ` PoE2 `: some steps start with "find X:" or "X tasks:", which means these sub-tasks can be completed simultaneously / in random order
+
+- indented lines have a smaller font and they provide additional information/hints
+
+  - ` PoE2 `: these are not optional in PoE2 because they often contain important context/info, and they sometimes span multiple lines, so the previous "1 line = 1 task" statement doesn't always apply here
 
 - ` PoE1 `: if a step includes buying gems or items from vendors, you can long-press the omni-key while the vendor-window is open to highlight them
 
