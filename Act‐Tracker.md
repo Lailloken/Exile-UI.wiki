@@ -3,17 +3,16 @@
 <br>
 
 ## Feature Overview
-- tracks your campaign-progress and dynamically overlays leveling-guides generated via [exile-leveling](https://heartofphos.github.io/exile-leveling/) (by [HeartofPhos](https://github.com/HeartofPhos)) onto the game-client
-
-- generates skill-tree schematics based on the imported PoB for quick-access overlays
-- includes gem setups/links from the imported PoB and makes them accessible from within the game
-- highlights gems and items from the build-guide in the vendor-window with a single keypress
-- optional: zone-layout overlays for many campaign-areas, exp-penalty calculation to prevent over-leveling/pacing
-- twink-leveling features:
-  - generates [search-strings](https://github.com/Lailloken/Lailloken-UI/wiki/Search-strings) to quickly bulk-buy every gem in the build-guide from vendors
-
-  - tracks your level and notifies you when gems from the guide or manually-added items are ready to be equipped
-- optional: a timer can be set up to record your act and total campaign time which will also be logged in a CSV-file for statistical analysis
+| Features | PoE1 | PoE2 |
+|---|---|---|
+| tracks campaign progress and dynamically overlays a guide | guides generated in [exile-leveling](https://heartofphos.github.io/exile-leveling/) | default guide based on [u/xebtria's guide](https://www.reddit.com/r/PathOfExile2/comments/1hy70wg/poe2_campaign_walkthrough_guide/) and feedback |
+| built-in guide editor to tweak default guide, or create new ones | ❌ | ✔️ |
+| generates skill-tree overlay schematics from imported PoB | ✔️ | coming soon™ |
+| quick-access tooltips with gem setups/links from imported PoB | ✔️ | coming soon™ |
+| quick-access vendor search-strings for gems in a build | ✔️ | ❌ |
+| optional: zone-layout overlays for many campaign zones | ✔️ | coming soon™ |
+| optional: timer to record act- and total campaign run-time | ✔️ | coming soon™ |
+| twink-leveling features, e.g. gear notifications | ✔️ | coming soon™ |
 <br>
 
 ## User Interface & Settings
