@@ -145,7 +145,7 @@
   ![image](https://github.com/user-attachments/assets/a5797156-f29a-4cf2-a844-c7fa244112db)
 <br>
 
-## (PoE1) Timer: Setup & Usage (PoE1)
+## (PoE1) Timer: Setup & Usage
 - this feature needs to be enabled in the settings menu
 
 - once enabled, the timer will show between the guide text and the control buttons  
@@ -342,3 +342,56 @@
   - right-clicks switch to the next image, long right-clicks to the previous one
   - the overlay will always open the image that was last viewed, and this also carries over between sessions
   - hovering over the lab-icons will display the corresponding ascendancy skilltree
+<br>
+
+## (PoE2) Guide Editor
+- the guide editor is coded to also be usable while the game-client is in the background, so you can edit guides while using a browser, etc.
+
+- if you want to edit the default guide:
+
+  - follow the steps outlined in the previous section, without closing the editor
+
+  - click the book-icon on the main toolbar to activate the guide-overlay (it will serve as a preview-window)
+
+  - click through the guide pages until you find something you want to edit
+
+  - find the section in the editor (it has ` ;; comments ` to decode areaIDs), change the text, and click ` save changes `
+
+  - the guide-overlay should update with the changes you made
+
+- if you want to write a guide from scratch:
+
+  - click the ` edit ` button on an empty guide slot
+
+  - make sure the first act-tab is selected at the top
+
+  - click ` clearfell encampment ` on the list to the right, then click `  save changes `
+
+  - open the settings menu again, and activate the guide-slot by clicking ` 1 `, ` 2 `, or ` 3 `
+
+  - click the book-icon on the main toolbar to activate the guide-overlay (it will serve as a preview-window)
+
+  - write your guide step by step, save the changes regularly, then check what it looks like on the guide-overlay
+<br>
+
+## (PoE2) Guide Editor: Formatting
+- the overlay automatically segments guides into individual pages by parsing the text
+
+- dividers are placed if a line contains the following strings (i.e. that line will be the final one on the page):
+
+  - ` enter XYZ `, ` (img:portal) to `, ` (img:waypoint) to `
+
+  - however, dividers are not placed if the line is preceded by ` (hint)_______ `, i.e. if it's an indented line with additional information
+
+    ![image](https://github.com/user-attachments/assets/dec080af-d6b0-42be-a0a8-8d6b8b18f041)
+
+- text can be highlighted by selecting a string in the editor and then clicking one of the highlight-button in the bottom-right
+
+  - the guide-overlay automatically highlights strings orange after "kill ", e.g. "kill the_dweller_of_the_deep"
+
+    ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/d140d3bd-e956-45c2-a5c8-9c8278c7e1fb)
+
+  - this can also be done manually by using "arena:XYZ", e.g. "arena:kabala is often..."
+
+    ![image](https://github.com/user-attachments/assets/21bec801-4bc5-4215-ba30-3bdbfc151cf5)
+<br>
