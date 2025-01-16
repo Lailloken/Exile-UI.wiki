@@ -1,7 +1,3 @@
-## PoE2 sections under construction
-- refer to the [v1.56.4 release notes](https://github.com/Lailloken/Lailloken-UI/releases/tag/v1.56.4) for the time being
-<br>
-
 ## Feature Overview
 | Features | PoE1 | PoE2 |
 |---|---|---|
