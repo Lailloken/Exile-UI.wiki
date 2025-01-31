@@ -234,7 +234,7 @@
 
   ![image](https://github.com/user-attachments/assets/490f5b00-ef30-4b95-ad53-7d6f4c2e5b07)
 
-  - ` PoE2 `: this overlay can also be accessed via uncut gems, and it will show every gem of that type from in the PoB (skill, spirit, uncut)
+  - ` PoE2 `: this overlay can also be accessed via uncut gems, and it will show every gem of that type included in the PoB (skill, spirit, uncut)
 
 - you can hover over the individual skill-sets to switch back and forth and compare the gem-setups
 
