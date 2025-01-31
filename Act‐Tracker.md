@@ -3,9 +3,9 @@
 |---|---|---|
 | tracks campaign progress and dynamically overlays a guide | guides generated in [exile-leveling](https://heartofphos.github.io/exile-leveling/) | default guide based on [u/xebtria's guide](https://www.reddit.com/r/PathOfExile2/comments/1hy70wg/poe2_campaign_walkthrough_guide/) and feedback |
 | built-in guide editor to tweak the default guide, or create new ones | ❌ | ✔️ |
-| generates skill-tree overlay schematics from imported PoB | ✔️ | coming soon™ |
-| quick-access tooltips with gem setups/links from imported PoB | ✔️ | coming soon™ |
-| quick-access vendor search-strings for gems in a build | ✔️ | ❌ |
+| generates skill-tree overlay schematics from imported PoB | ✔️ | ✔️ |
+| quick-access tooltips with gem setups/links from imported PoB | ✔️ | ✔️ |
+| quick-access (vendor) search-strings for gems in a build | ✔️ | ✔️ |
 | optional: zone-layout overlays for many campaign zones | ✔️ | coming soon™ |
 | optional: timer to record act- and total campaign run-time | ✔️ | coming soon™ |
 | twink-leveling features, e.g. gear notifications | ✔️ | coming soon™ |
@@ -225,16 +225,24 @@
 - the tracker can be closed again by pressing ESC or right-clicking the toggle button
 <br>
 
-## (PoE1) PoB Gem Setups/Links
-- importing a guide with gems from exile-leveling will also import skill-sets from the initial PoB
+## PoB Gem Setups/Links
+- ` PoE1 `: importing a guide with gems from exile-leveling will also import skill-sets from the initial PoB
+
+- ` PoE2 `: you have to manually export a build from PoB and import it into one of the guide-slots by clicking the ` import ` button in the ` act-tracker ` settings
 
 - hold the omni-key while hovering over a gem to display an overlay that shows every skill-set from the PoB that contains that specific gem
 
   ![image](https://github.com/user-attachments/assets/490f5b00-ef30-4b95-ad53-7d6f4c2e5b07)
 
+  - ` PoE2 `: this overlay can also be accessed via uncut gems, and it will show every gem of that type from in the PoB (skill, spirit, uncut)
+
 - you can hover over the individual skill-sets to switch back and forth and compare the gem-setups
 
-- use this overlay to check how to link the gems that the guide tells you to buy/take and whether the build uses specific gems more than once
+- ` PoE1 `: use this overlay to check how to link the gems that the guide tells you to buy/take and whether the build uses specific gems more than once
+
+- ` PoE2 `: whenever you find a lvl-X uncut gem, you can check the overlay for the optimal usage
+
+- ` PoE2 `: you can omni-click (tap, not hold) uncut gems to copy a regex-string into the clipboard that can be used to highlight every gem of that type in the gemcutting window
 <br>
 
 ## (PoE1) Notepad Gem Reminder
