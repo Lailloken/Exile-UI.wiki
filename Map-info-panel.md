@@ -3,7 +3,7 @@
 
 - map mods can be individually ranked depending on perceived difficulty
 - optional: the panel can be hotkey-toggled to quickly re-check map-mods while mapping
-- optional: re-rolling maps by shift-clicking chaos orbs will automatically refresh the tooltip
+- optional: rolling maps/waystones by shift-clicking currency onto them will automatically refresh the tooltip
 <br>
 
 ## User Interface & Settings
@@ -11,7 +11,7 @@
 
 | main UI-elements & `user interaction` | screenshots |
 |---|---|
-| **categorized map mods, sorted by difficulty:**<br>- `hover` over a mod and `press 1-4` to apply highlighting, or `space` to strike it out| ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/d7ddcbd4-0dca-4b6a-96d5-3673aa7350aa) |
+| **categorized map mods, sorted by difficulty:**<br>- `hover` over a mod and `press 1-4` to apply highlighting,<br>`right-click` to remove highlighting, or `space` to strike it out| ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/d7ddcbd4-0dca-4b6a-96d5-3673aa7350aa) |
 | **general rolls: mod count \| quantity \| rarity \| packsize** | ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/09c7c2c4-5f2b-4e58-8d52-4363e30af3c8) |
 | **T17 drop-multipliers: maps \| scarabs \| currency** | ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/c2107d21-8572-4850-97ef-73ed4e1ccadc) |
 | visual representation of the overall difficult | ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/77e4390b-fce1-47ed-8787-3138d2ce1f73) |
