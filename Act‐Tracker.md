@@ -7,7 +7,7 @@
 | quick-access tooltips with gem setups/links from imported PoB | ✔️ | ✔️ |
 | quick-access (vendor) search-strings for gems in a build | ✔️ | ✔️ |
 | optional: zone-layout overlays for many campaign zones | ✔️ | coming soon™ |
-| optional: timer to record act- and total campaign run-time | ✔️ | coming soon™ |
+| optional: timer to record act- and total campaign run-time | ✔️ | ✔️ |
 | twink-leveling features, e.g. gear notifications | ✔️ | coming soon™ |
 <br>
 
