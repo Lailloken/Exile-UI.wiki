@@ -1,8 +1,8 @@
 ## Feature Overview
 | Features | PoE1 | PoE2 |
 |---|---|---|
-| tracks campaign progress and dynamically overlays a guide | guides generated in [exile-leveling](https://heartofphos.github.io/exile-leveling/) | default guide based on [u/xebtria's guide](https://www.reddit.com/r/PathOfExile2/comments/1hy70wg/poe2_campaign_walkthrough_guide/) and feedback |
-| built-in guide editor to tweak the default guide, or create new ones | ❌ | ✔️ |
+| tracks campaign progress and dynamically overlays a guide | default guide derived from [exile-leveling](https://heartofphos.github.io/exile-leveling/) | default guide derived from [u/xebtria's guide](https://www.reddit.com/r/PathOfExile2/comments/1hy70wg/poe2_campaign_walkthrough_guide/) and feedback |
+| built-in guide editor to tweak the default guide, or create new ones | ✔️ | ✔️ |
 | generates skill-tree overlay schematics from imported PoB | ✔️ | ✔️ |
 | quick-access tooltips with gem setups/links from imported PoB | ✔️ | ✔️ |
 | quick-access (vendor) search-strings for gems in a build | ✔️ | ✔️ |
