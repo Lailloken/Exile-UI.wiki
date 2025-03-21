@@ -18,10 +18,10 @@
 |---|---|---|
 | **toggle button on the main toolbar:**<br>- `click` to toggle the main guide-overlay<br>- `right-click` to toggle the gear tracker | ![img](https://github.com/Lailloken/Lailloken-UI/blob/main/img/GUI/leveltracker.png) | ❌ gear tracker |
 | **guide panel:**<br>- step-by-step campaign instructions<br>- optional hints (indented lines) | ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/d140d3bd-e956-45c2-a5c8-9c8278c7e1fb) | hints not optional<br>(more important info) |
-| **campaign timer (optional):**<br>- shows total time \| act # \| act time<br>- `click act #` to pause/resume<br>- `long-right-click act #` to reset the timer & guide | ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/e7b4aace-e6db-443c-a548-969a9842e6b7) | coming soon™ |
+| **campaign timer (optional):**<br>- shows total time \| act # \| act time<br>- `click act #` to pause/resume<br>- `long-right-click act #` to reset the timer & guide | ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/e7b4aace-e6db-443c-a548-969a9842e6b7) | ✔️ |
 | **navigation bar:**<br>- `click < and >` to switch pages<br>- `long-click <` to reset the guide<br>- `long-click >` to fast-forward the guide to the current area<br>- `drag the white square` (top-left) to move the overlay<br>- `right-click the white square` to reset the position | ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/72574253-29c0-4871-a7bc-3d886cacc76f) |
 | **available zone-layouts (optional):**<br>- `hold TAB` to view available layouts for the current zone | ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/23cf2aa8-94dd-4b42-a92b-ad27e02d0c80) | coming soon™ |
-| **effective exp in current area (optional):**<br>- when green: shows "min \| current \| max" area-level to receive 100% exp<br>- when red: number in parentheses shows whether the area is too low/high | ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/254040c6-4cff-4ea8-a57a-84d286ad9b15)<br>![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/9652d37a-22ab-4769-81c6-44b90f457b95) | coming soon™ |
+| **effective exp in current area (optional):**<br>- when green: shows "min \| current \| max" area-level to receive 100% exp<br>- when red: number in parentheses shows whether the area is too low/high | ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/254040c6-4cff-4ea8-a57a-84d286ad9b15)<br>![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/9652d37a-22ab-4769-81c6-44b90f457b95) | exact formula currently unknown, only shows lvl difference |
 <br>
 
 ## GeForce Now Differences
@@ -32,14 +32,6 @@
   - some sub-features that require the log-file (e.g. timer, gear tracker, zone-layouts) are not available
 <br>
 
-## Path of Exile 2 Differences
-- some features have been cut for the time being but will be added sooner or later (e.g. timer, PoB integrations)
-
-- instead of using Exile-Leveling guides, the PoE2 Act-Tracker uses a custom guide based on [this quick-guide by u/xebtria](https://www.reddit.com/r/PathOfExile2/comments/1hy70wg/poe2_campaign_walkthrough_guide/) and future feedback
-
-- the PoE2 Act-Tracker has a built-in guide editor for tweaking the default guide, or writing your own
-<br>
-
 ## Initial Setup
 - open the settings menu by clicking the cogwheel icon on the toolbar and go to the `act-tracker` section
 
@@ -48,35 +40,26 @@
 - UI settings can be changed once a guide has been imported and the guide overlay is on screen
 <br>
 
-## (PoE1) Setting up the Guide
-- open [exile-leveling](https://heartofphos.github.io/exile-leveling/)
+## Setting up the Guide
+- open the `act-tracker` menu section, and click ` load default guide ` on the first guide-slot
 
-- if you want to import a PoB-build with gems, click `build` at the top of the UI, then `import build`, and paste the code
+  ![image](https://github.com/user-attachments/assets/577d4b4e-8c65-41de-86e1-065f759ab0f2)
 
-- once you're done, click the menu button and `3rd-party export`
+- additional options will be available once a guide-slot has been enabled
 
-  ![image](https://user-images.githubusercontent.com/61888437/214361526-41ea39db-9ec9-40c1-90ce-f0a366975b37.png)
+  ![image](https://github.com/user-attachments/assets/eefdcddc-3266-4701-b337-b726e80c9900)
 
-- tab into the game, open the `act-tracker` menu section, and click `import` on one of three available slots  
-![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/95bdb96c-8010-4ef8-a737-6660c17b0188)
-<br>
+  - ` import `: imports PoB-codes or custom guides from clipboard
 
-## (PoE2) Setting up the Guide
-- go to ` Act-Tracker ` in the settings menu and enable the feature
+  - ` edit `: opens the guide editor
 
-- to load the default guide into a guide-slot, click an ` edit ` button
+  - ` league-start `: this toggle changes the routing of the guide with regards to quests/objectives that only have to be done once per league
 
-  - the guide editor will open and display blank tabs
-
-  - long-click the ` load default guide ` button in the top-right corner
-
-  - close the guide editor
-
-- click the book-icon on the main toolbar to activate the guide-overlay
+  - ` bandit ` (PoE1): this drop-down list changes the routing of the guide with regards to the act 2 bandit-quest
 <br>
 
 ## Leveling Guide: Usage
-- after successfully importing a guide, you can left-click the toggle-button to hide/show the overlay:
+- after enabling and selecting a guide-slot, you can left-click the toggle-button on the main toolbar to hide/show the overlay:
 
   ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/e8ab6407-151c-40db-a968-2ea57cedef94)
 
@@ -87,7 +70,7 @@
     ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/72574253-29c0-4871-a7bc-3d886cacc76f)
 
 - it generally does not block clicks, except for the `<` and `>` buttons
-
+***
 - most of the time, it will show multiple steps of the guide and refer to a specific location in the last line
 
   - once you enter that specific location the overlay will switch to the next page
@@ -100,55 +83,25 @@
 
 - indented lines have a smaller font and they provide additional information/hints
 
-  - ` PoE2 `: these are not optional in PoE2 because they often contain important context/info, and they sometimes span multiple lines, so the previous "1 line = 1 task" statement doesn't always apply here
-
+  - these sometimes span multiple lines, so the previous "1 line = 1 task" statement doesn't always apply here
+***
 - ` PoE1 `: if a step includes buying gems or items from vendors, you can long-press the omni-key while the vendor-window is open to highlight them
 
   ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/247f4318-08e2-41fb-93d1-a1fe0bc33648)
 
-- ` PoE1 `: if additional hints are enabled, the overlay will also offer illustrations to visualize specific hints (highlighted with a book icon)
+- text may sometimes be highlighted in teal, which means additional illustrations are available (viewable by holding TAB)
 
-  ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/799a9fa8-0fb2-43d3-8534-0437a8caa32f)  
-
-  - hold TAB to display the hint illustration
-
-    ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/406bd926-656a-4949-80f9-e6751eb24fd4)  
+  ![image](https://github.com/user-attachments/assets/4cf6b4cc-8444-46b1-913a-3564c875c649)
 <br>
 
-## (PoE1) Gem Mules
-- it is possible to treat guide-slots 2 and/or 3 as mules for the first guide-slot
-
-  ![image](https://github.com/user-attachments/assets/4e5bb75b-8631-4f40-a241-062c44922f8a)
-
-  - if enabled, the guide in the selected slot will end with the final gem of the imported PoB
-
-  - the guide-panel will display a new final step **`relog, switch characters`** and will then automatically switch to the next mule or the first guide-slot after you have relogged:
-
-    ![image](https://github.com/user-attachments/assets/79bced15-1965-4d1b-bfff-95b8b605c9e4)
-
-- gems bought on mule-characters will no longer appear in the guide-panel while using the main guide (slot 1):
-
-  ![image](https://github.com/user-attachments/assets/223c4f3a-6ffc-4a6a-b49e-d0dcd9c1edbf)
-***
-- you have to create a separate character/build in PoB and add the gems you want to mule
-
-  - example: Pohx's RF guide has a separate skill-set with gems to mule from a witch
-
-    ![image](https://github.com/user-attachments/assets/4ff121b8-1baf-4db4-86eb-4dbcb7d4c647)
-
-- once you're done, export it in PoB and add it to Exile-Leveling as usual, then import it into guide-slot 2 or 3, and tick ` mule `:
-
-  ![image](https://github.com/user-attachments/assets/a5797156-f29a-4cf2-a844-c7fa244112db)
-<br>
-
-## (PoE1) Timer: Setup & Usage
+## Timer: Setup & Usage
 - this feature needs to be enabled in the settings menu
 
 - once enabled, the timer will show between the guide text and the control buttons  
 ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/4bf91cdc-b003-4342-9195-212b5989791e)
 
 - how to (re)start a run
-  - create a new character and enter Twilight Strand `(this step is important for correct CSV-logging)`
+  - create a new character and enter the first zone `(this step is important for correct CSV-logging)`
 
   - long-right-click `act #` to reset the timer **and** the guide progress
   - click `act 1` to start the timer
@@ -159,7 +112,7 @@
   - make sure to not have the file open while running acts, as it may become read-only (depending on the app used)
 <br>
 
-## (PoE1) Timer: Behavior
+## Timer: Behavior
 - the timer runs independently of the guide or its progress, and instead uses your current location to transition between acts
 
   - **`NOTE: the timer has to be running/ticking in order to track the current act`**
@@ -226,9 +179,7 @@
 <br>
 
 ## PoB Gem Setups/Links
-- ` PoE1 `: importing a guide with gems from exile-leveling will also import skill-sets from the initial PoB
-
-- ` PoE2 `: you have to manually export a build from PoB and import it into one of the guide-slots by clicking the ` import ` button in the ` act-tracker ` settings
+- you have to generate a build-code in PoB and import it into one of the guide-slots by clicking the ` import ` button in the ` act-tracker ` settings
 
 - hold the omni-key while hovering over a gem to display an overlay that shows every skill-set from the PoB that contains that specific gem
 
@@ -252,7 +203,7 @@
 <br>
 
 ## (PoE1) Gem search-strings
-- when importing a guide that contains gems, a string for the [search-strings](https://github.com/Lailloken/Lailloken-UI/wiki/Search-strings) feature will be generated and saved
+- when importing a PoB-code that contains gems, a string for the [search-strings](https://github.com/Lailloken/Lailloken-UI/wiki/Search-strings) feature will be generated and saved
 
   - this string highlights every gem from an imported build in the vendor window
 
@@ -271,8 +222,8 @@
   - repeat until every required gem has been bought
 <br>
 
-## (PoE1) Skill-Tree Overlay (PoB schematics)
-- importing an Exile-Leveling guide also imports the original PoB-code based on which skill-tree schematics will be generated
+## Skill-Tree Overlay (PoB schematics)
+- importing a PoB-code enables the act-tracker to render skill-tree schematics
 
 - after setting up the ` skilltree ` image check, you can press TAB to toggle the overlay when the in-game skill-tree is on screen
 
@@ -312,9 +263,11 @@
 ***
 - **`the in-game skill-tree resets its position on every relog, so the overlay has to be re-aligned every time`**
 
-  - to circumvent this inconvenience, you can press ` SPACE ` to center the tree's starting point (white circle) around the cursor's current position:
+  - to circumvent this inconvenience, you can press ` SPACE ` to center the tree's starting point (white/yellow circle) around the cursor's current position:
 
-    ![image](https://github.com/user-attachments/assets/3bcf77cb-bd7f-4358-8ba5-dea45ed4fdea)
+    | PoE 1 | PoE 2 |
+    |---|---|
+    | ![image](https://github.com/user-attachments/assets/3bcf77cb-bd7f-4358-8ba5-dea45ed4fdea) | ![image](https://github.com/user-attachments/assets/5a08e396-da81-4b1f-9682-77f5988f45fa) |
 
   - when opening the skill-tree after relogging, simply move the cursor to the center of the starting-circle and press ` SPACE `
 <br>
@@ -348,46 +301,34 @@
   - hovering over the lab-icons will display the corresponding ascendancy skilltree
 <br>
 
-## (PoE2) Guide Editor
+## Guide Editor
 - the guide editor is coded to also be usable while the game-client is in the background, so you can edit guides while using a browser, etc.
 
-- if you want to edit the default guide:
+- open the `act-tracker` section in the settings
 
-  - follow the steps outlined in the previous section, without closing the editor
+- select which guide-slot you want to edit and click the ` edit ` button
 
-  - click the book-icon on the main toolbar to activate the guide-overlay (it will serve as a preview-window)
+- the guide editor's text area is divided into three input-fields, and these represent the pages of the guide-overlay that will be on screen while playing:
 
-  - click through the guide pages until you find something you want to edit
+  ![image](https://github.com/user-attachments/assets/08ff35a4-ca76-4074-a53d-0f3038d37f40)
 
-  - find the section in the editor (it has ` ;; comments ` to decode areaIDs), change the text, and click ` save changes `
+- each input-field has a ` preview ` button that can be long-clicked to preview the final version on the guide-overlay:
 
-  - the guide-overlay should update with the changes you made
+  ![image](https://github.com/user-attachments/assets/a7562944-93bb-443e-aad4-eeaebe9d3973)
 
-- if you want to write a guide from scratch:
+- while the mouse-cursor is hovering over the editor window, you can scroll the mouse-wheel to go through the guide pages
 
-  - click the ` edit ` button on an empty guide slot
+- you can add conditions (league-start yes/no, bandit choice) to individual guide-pages so they only show if that condition is met in the campaign-run
 
-  - make sure the first act-tab is selected at the top
+- input-fields will be highlighted blue if they contain unsaved changes, or red if an areaID is missing
 
-  - click ` clearfell encampment ` on the list to the right, then click `  save changes `
-
-  - open the settings menu again, and activate the guide-slot by clicking ` 1 `, ` 2 `, or ` 3 `
-
-  - click the book-icon on the main toolbar to activate the guide-overlay (it will serve as a preview-window)
-
-  - write your guide step by step, save the changes regularly, then check what it looks like on the guide-overlay
+  ![image](https://github.com/user-attachments/assets/e26d3374-c695-4986-a36d-1c15604d6bb4)
 <br>
 
 ## (PoE2) Guide Editor: Formatting
-- the overlay automatically segments guides into individual pages by parsing the text
+- each page has to contain at least one areaID so that the guide-overlay knows when to switch to the next page
 
-- dividers are placed if a line contains the following strings (i.e. that line will be the final one on the page):
-
-  - ` enter XYZ `, ` (img:portal) to `, ` (img:waypoint) to `
-
-  - however, dividers are not placed if the line is preceded by ` (hint)_______ `, i.e. if it's an indented line with additional information
-
-    ![image](https://github.com/user-attachments/assets/dec080af-d6b0-42be-a0a8-8d6b8b18f041)
+  - the guide-overlay uses the last areaID of a page `that is not placed in an indented/hint line`
 
 - text can be highlighted by selecting a string in the editor and then clicking one of the highlight-button in the bottom-right
 
