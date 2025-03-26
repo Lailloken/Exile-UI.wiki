@@ -13,7 +13,7 @@
 
 - GeForce Now users: make sure you're in game and the client-window is in the correct position
 
-- launch `Lailloken UI.ahk`
+- launch `Exile UI.ahk`
 
 - a toolbar will appear in the top-left corner of the client  
   ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/e65289b8-78a3-438f-8a0a-b07b7af111e9)
