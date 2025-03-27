@@ -17,7 +17,7 @@
 | main UI-elements & `user interaction`  | screenshot | PoE2 |
 |---|---|---|
 | **toggle button on the main toolbar:**<br>- `click` to toggle the main guide-overlay<br>- `right-click` to toggle the gear tracker | ![img](https://github.com/Lailloken/Lailloken-UI/blob/main/img/GUI/leveltracker.png) | ❌ gear tracker |
-| **guide panel:**<br>- step-by-step campaign instructions<br>- optional hints (indented lines) | ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/d140d3bd-e956-45c2-a5c8-9c8278c7e1fb) | hints not optional<br>(more important info) |
+| **guide panel:**<br>- step-by-step campaign instructions<br>- additional hints to navigate zones more efficiently | ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/d140d3bd-e956-45c2-a5c8-9c8278c7e1fb) ||
 | **campaign timer (optional):**<br>- shows total time \| act # \| act time<br>- `click act #` to pause/resume<br>- `long-right-click act #` to reset the timer & guide | ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/e7b4aace-e6db-443c-a548-969a9842e6b7) | ✔️ |
 | **navigation bar:**<br>- `click < and >` to switch pages<br>- `long-click <` to reset the guide<br>- `long-click >` to fast-forward the guide to the current area<br>- `drag the white square` (top-left) to move the overlay<br>- `right-click the white square` to reset the position | ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/72574253-29c0-4871-a7bc-3d886cacc76f) |
 | **available zone-layouts (optional):**<br>- `hold TAB` to view available layouts for the current zone | ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/23cf2aa8-94dd-4b42-a92b-ad27e02d0c80) | coming soon™ |
@@ -37,7 +37,9 @@
 
 - after enabling the feature, the toggle button will appear in the tool's main toolbar
 
-- UI settings can be changed once a guide has been imported and the guide overlay is on screen
+  ![img](https://github.com/Lailloken/Lailloken-UI/blob/main/img/GUI/leveltracker.png)
+
+- UI settings (text-size, transparency) can be changed once a guide has been imported and the guide overlay is on screen
 <br>
 
 ## Setting up the Guide
@@ -49,9 +51,9 @@
 
   ![image](https://github.com/user-attachments/assets/eefdcddc-3266-4701-b337-b726e80c9900)
 
-  - ` import `: imports PoB-codes or custom guides from clipboard
+  - ` import `: imports PoB-codes or custom guides from clipboard into this guide-slot
 
-  - ` edit `: opens the guide editor
+  - ` edit `: opens the guide editor for this guide-slot
 
   - ` league-start `: this toggle changes the routing of the guide with regards to quests/objectives that only have to be done once per league
 
