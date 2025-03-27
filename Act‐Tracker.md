@@ -1,14 +1,14 @@
 ## Feature Overview
 | Features | PoE1 | PoE2 |
 |---|---|---|
-| tracks campaign progress and dynamically overlays a guide | default guide derived from [exile-leveling](https://heartofphos.github.io/exile-leveling/) | default guide derived from [u/xebtria's guide](https://www.reddit.com/r/PathOfExile2/comments/1hy70wg/poe2_campaign_walkthrough_guide/) |
-| built-in guide editor to tweak the default guide, or create new ones | ✔️ | ✔️ |
-| generates skill-tree overlay schematics from imported PoB | ✔️ | ✔️ |
-| quick-access tooltips with gem setups/links from imported PoB | ✔️ | ✔️ |
-| quick-access (vendor) search-strings for gems in a build | ✔️ | ✔️ |
-| optional: zone-layout overlays for many campaign zones | ✔️ | coming soon™ |
-| optional: timer to record act- and total campaign run-time | ✔️ | ✔️ |
-| twink-leveling features, e.g. gear notifications | ✔️ | coming soon™ |
+| campaign tracker and automated guide overlay | default guide derived from [exile-leveling](https://heartofphos.github.io/exile-leveling/) | default guide derived from [u/xebtria's guide](https://www.reddit.com/r/PathOfExile2/comments/1hy70wg/poe2_campaign_walkthrough_guide/) |
+| guide editor to tweak the default guide, or create new ones | ✔️ | ✔️ |
+| skilltree overlays from imported PoB | ✔️ | ✔️ |
+| quick-access tooltips with PoB gem setups/links | ✔️ | ✔️ |
+| quick-access (vendor) strings for gems | ✔️ | ✔️ |
+| zone-layout overlays for many campaign zones | ✔️ | coming soon™ |
+| campaign timer | ✔️ | ✔️ |
+| twink-leveling features | ✔️ | coming soon™ |
 <br>
 
 ## User Interface & Settings
