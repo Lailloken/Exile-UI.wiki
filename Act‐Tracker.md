@@ -1,7 +1,7 @@
 ## Feature Overview
 | Features | PoE1 | PoE2 |
 |---|---|---|
-| tracks campaign progress and dynamically overlays a guide | default guide derived from [exile-leveling](https://heartofphos.github.io/exile-leveling/) | default guide derived from [u/xebtria's guide](https://www.reddit.com/r/PathOfExile2/comments/1hy70wg/poe2_campaign_walkthrough_guide/) and feedback |
+| tracks campaign progress and dynamically overlays a guide | default guide derived from [exile-leveling](https://heartofphos.github.io/exile-leveling/) | default guide derived from [u/xebtria's guide](https://www.reddit.com/r/PathOfExile2/comments/1hy70wg/poe2_campaign_walkthrough_guide/) |
 | built-in guide editor to tweak the default guide, or create new ones | ✔️ | ✔️ |
 | generates skill-tree overlay schematics from imported PoB | ✔️ | ✔️ |
 | quick-access tooltips with gem setups/links from imported PoB | ✔️ | ✔️ |
@@ -35,7 +35,7 @@
 ## Initial Setup
 - open the settings menu by clicking the cogwheel icon on the toolbar and go to the `act-tracker` section
 
-- after enabling the feature, the toggle button will appear in the tool's main toolbar
+- after enabling the feature, this toggle button will appear in the tool's main toolbar:
 
   ![img](https://github.com/Lailloken/Lailloken-UI/blob/main/img/GUI/leveltracker.png)
 
