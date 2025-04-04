@@ -6,7 +6,7 @@
 | skilltree overlays from imported PoB | ✔️ | ✔️ |
 | quick-access tooltips with PoB gem setups/links | ✔️ | ✔️ |
 | quick-access (vendor) strings for gems | ✔️ | ✔️ |
-| zone-layout overlays for many campaign zones | ✔️ | coming soon™ |
+| zone-layout overlays for many campaign zones | ✔️ | ✔️ |
 | campaign timer | ✔️ | ✔️ |
 | twink-leveling features | ✔️ | coming soon™ |
 <br>
@@ -20,7 +20,7 @@
 | **guide panel:**<br>- step-by-step campaign instructions<br>- additional hints to navigate zones more efficiently | ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/d140d3bd-e956-45c2-a5c8-9c8278c7e1fb) ||
 | **campaign timer (optional):**<br>- shows total time \| act # \| act time<br>- `click act #` to pause/resume<br>- `long-right-click act #` to reset the timer & guide | ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/e7b4aace-e6db-443c-a548-969a9842e6b7) | ✔️ |
 | **navigation bar:**<br>- `click < and >` to switch pages<br>- `long-click <` to reset the guide<br>- `long-click >` to fast-forward the guide to the current area<br>- `drag the white square` (top-left) to move the overlay<br>- `right-click the white square` to reset the position | ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/72574253-29c0-4871-a7bc-3d886cacc76f) |
-| **available zone-layouts (optional):**<br>- `hold TAB` to view available layouts for the current zone | ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/23cf2aa8-94dd-4b42-a92b-ad27e02d0c80) | coming soon™ |
+| **available zone-layouts (optional):**<br>- `hold TAB` to view available layouts for the current zone | ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/23cf2aa8-94dd-4b42-a92b-ad27e02d0c80) | ✔️ |
 | **effective exp in current area (optional):**<br>- when green: shows "min \| current \| max" area-level to receive 100% exp<br>- when red: number in parentheses shows whether the area is too low/high | ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/254040c6-4cff-4ea8-a57a-84d286ad9b15)<br>![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/9652d37a-22ab-4769-81c6-44b90f457b95) | exact formula currently unknown, only shows lvl difference |
 <br>
 
@@ -127,7 +127,7 @@
 - the timer sees a run as completed upon entering the Karui Shores: the timers will pause and turn green
 <br>
 
-## (PoE1) Zone Layouts & Effective Exp
+## Zone Layouts & Effective Exp
 - zone-layout images are taken from [this guide](https://docs.google.com/document/d/1sExA-AnTbroJ-HN2neZiij5G4X9u2ENlC7m_zf1tqP8/edit#heading=h.oqu4tsgfzxr9)
 
   | random example 1 | random example 2 | explanation |
@@ -140,10 +140,10 @@
   - scroll to change the overlay's size
 
   - hold middle mouse-button to show an explanation
-  - click an image to toggle between horizontal/vertical arrangement
-  - drag the overlay to reposition it, right-click it to reset the position
+  - click an image to toggle between horizontal/vertical orientation
+  - drag the overlay to reposition it, right-click it to reset the position to the default of the current orientation
 
-- the bottom-right of the act-tracker overlay shows how much effective exp you gain in the current area
+- (PoE1) the bottom-right of the act-tracker overlay shows how much effective exp you gain in the current area
 
   | min \| current \| max area level to gain 100% e-exp | current e-exp (area is too low/high) |
   |---|---|
@@ -327,7 +327,7 @@
   ![image](https://github.com/user-attachments/assets/e26d3374-c695-4986-a36d-1c15604d6bb4)
 <br>
 
-## (PoE2) Guide Editor: Formatting
+## Guide Editor: Formatting
 - each page has to contain at least one areaID so that the guide-overlay knows when to switch to the next page
 
   - the guide-overlay uses the last areaID of a page `that is not placed in an indented/hint line`
