@@ -1,3 +1,5 @@
+# NOTE: PoE1 only (for now)
+
 ## Feature Overview
 - scans the entire floor, creates a schematic, and overlays it onto the game client
 
