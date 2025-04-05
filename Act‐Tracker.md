@@ -189,7 +189,11 @@
 
   - ` PoE2 `: this overlay can also be accessed via uncut gems, and it will show every gem of that type included in the PoB (skill, spirit, uncut)
 
-- you can hover over the individual skill-sets to switch back and forth and compare the gem-setups
+- there is an optional setting to set this overlay to toggle instead of hold, i.e. it stays open when you release the omni-key, until you press ESC
+
+  - in this mode, you can drag the overlay by long-clicking a gem name (not skill-set) and you can click gem names to start an in-game search
+
+- you can hover over the individual skill-sets or press Q and E to switch back and forth and compare the gem-setups
 
 - ` PoE1 `: use this overlay to check how to link the gems that the guide tells you to buy/take and whether the build uses specific gems more than once
 
