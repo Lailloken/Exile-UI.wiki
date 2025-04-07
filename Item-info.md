@@ -59,7 +59,7 @@
   | `tier 1-4` | regular eldritch implicits (from embers/ichors) | | |
 <br>
 
-## Implicits and Cluster/Blight enchants
+## (PoE1) Implicits and Cluster/Blight enchants
 - implicits and cluster/blight enchants generally behave like normal modifiers, i.e. they can be marked as (un)desired
 
   ![image](https://user-images.githubusercontent.com/61888437/205360569-0cc18816-db48-4857-9fde-7739da57ef69.png)
@@ -80,7 +80,7 @@
 - the tier of eldritch implicits is represented by a simple number rather than lesser, greater, etc., which simplifies things a bit (also when using eldritch currency)
 <br>
 
-## Base Jewels and Cluster Jewels
+## (PoE1) Base Jewels and Cluster Jewels
 - since mods on base jewels are not tiered, a different means of differentiation is required (otherwise every mod is highlighted as T1)
 
 - the tooltip therefore displays a mod's weight which ranges from 100 to 500
@@ -118,7 +118,7 @@
 - the primary use-case is vendoring stuff after a map, or mass-identifying multiple items while mapping (e.g. piles of fractured items)
 <br>
 
-## League-start Mode
+## (PoE1) League-start Mode
 - enabling this feature will track your equipped items and use them as a point of comparison in the tooltip
 
 - it adds a new section to the top of the tooltip (separated by a thicker gray divider) that shows the main stats that matter the most in the early game
@@ -140,13 +140,13 @@
   - long-click it to copy the equipped item and store the data, long-right-click it to clear the gear-slot
 <br>
 
-## League-start Mode: Setup
+## (PoE1) League-start Mode: Setup
 - this feature requires the `inventory` pixel-check to be set up correctly in the `screen-checks` section of the settings menu
 
 - once the check is set up, small refresh buttons will appear whenever you hover over a gear-slot in the inventory (make sure the game is focused, and not the settings menu)
 <br>
 
-## Base-stats Information
+## (PoE1) Base-stats Information
 - enabling this option will display additional information on a given item's ilvl and base attack/defense stats in the top section of the tooltip
 
   - for weapons, it will display information about base-damage, crit, and attack speed
@@ -181,7 +181,7 @@
   |---|---|
 <br>
 
-## Global Rules and Overrides
+## (PoE1) Global Rules and Overrides
 - the settings menu has a set of various rules/overrides that can be toggled individually
 
   ![image](https://user-images.githubusercontent.com/61888437/205477722-6ad8a669-e201-41a2-84d1-09dbb9f0c502.png)
