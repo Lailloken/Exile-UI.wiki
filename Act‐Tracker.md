@@ -1,7 +1,7 @@
 ## Feature Overview
 | Features | PoE1 | PoE2 |
 |---|---|---|
-| campaign tracker and automated guide overlay | default guide derived from [exile-leveling](https://heartofphos.github.io/exile-leveling/) | default guide derived from [u/xebtria's guide](https://www.reddit.com/r/PathOfExile2/comments/1hy70wg/poe2_campaign_walkthrough_guide/) |
+| campaign tracker and automated guide overlay | default guide originally derived from [exile-leveling](https://heartofphos.github.io/exile-leveling/) | default guide originally derived from [u/xebtria's guide](https://www.reddit.com/r/PathOfExile2/comments/1hy70wg/poe2_campaign_walkthrough_guide/) |
 | guide editor to tweak the default guide, or create new ones | ✔️ | ✔️ |
 | skilltree overlays from imported PoB | ✔️ | ✔️ |
 | quick-access tooltips with PoB gem setups/links | ✔️ | ✔️ |
@@ -17,9 +17,9 @@
 | main UI-elements & `user interaction`  | screenshot | PoE2 |
 |---|---|---|
 | **toggle button on the main toolbar:**<br>- `click` to toggle the main guide-overlay<br>- `right-click` to toggle the gear tracker | ![img](https://github.com/Lailloken/Lailloken-UI/blob/main/img/GUI/leveltracker.png) | ❌ gear tracker |
-| **guide panel:**<br>- step-by-step campaign instructions<br>- additional hints to navigate zones more efficiently | ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/d140d3bd-e956-45c2-a5c8-9c8278c7e1fb) ||
+| **guide panel:**<br>- step-by-step campaign instructions<br>- additional hints to navigate zones more efficiently | ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/d140d3bd-e956-45c2-a5c8-9c8278c7e1fb) | ✔️ |
 | **campaign timer (optional):**<br>- shows total time \| act # \| act time<br>- `click act #` to pause/resume<br>- `long-right-click act #` to reset the timer & guide | ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/e7b4aace-e6db-443c-a548-969a9842e6b7) | ✔️ |
-| **navigation bar:**<br>- `click < and >` to switch pages<br>- `long-click <` to reset the guide<br>- `long-click >` to fast-forward the guide to the current area<br>- `drag the white square` (top-left) to move the overlay<br>- `right-click the white square` to reset the position | ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/72574253-29c0-4871-a7bc-3d886cacc76f) |
+| **navigation bar:**<br>- `click < and >` to switch pages<br>- `long-click <` to reset the guide<br>- `long-click >` to fast-forward the guide to the current area<br>- `drag the white square` (top-left) to move the overlay<br>- `right-click the white square` to reset the position | ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/72574253-29c0-4871-a7bc-3d886cacc76f) | ✔️ |
 | **available zone-layouts (optional):**<br>- `hold TAB` to view available layouts for the current zone | ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/23cf2aa8-94dd-4b42-a92b-ad27e02d0c80) | ✔️ |
 | **effective exp in current area (optional):**<br>- when green: shows "min \| current \| max" area-level to receive 100% exp<br>- when red: number in parentheses shows whether the area is too low/high | ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/254040c6-4cff-4ea8-a57a-84d286ad9b15)<br>![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/9652d37a-22ab-4769-81c6-44b90f457b95) | exact formula currently unknown, only shows lvl difference |
 <br>
@@ -128,7 +128,7 @@
 <br>
 
 ## Zone Layouts & Effective Exp
-- zone-layout images are taken from [this guide](https://docs.google.com/document/d/1sExA-AnTbroJ-HN2neZiij5G4X9u2ENlC7m_zf1tqP8/edit#heading=h.oqu4tsgfzxr9)
+- zone-layout images are taken from [this guide](https://docs.google.com/document/d/1sExA-AnTbroJ-HN2neZiij5G4X9u2ENlC7m_zf1tqP8/edit#heading=h.oqu4tsgfzxr9) (PoE1) and [this guide](https://mobalytics.gg/poe-2/guides/campaign-layout-act-1) (PoE2)
 
   | random example 1 | random example 2 | explanation |
   |---|---|---|
@@ -136,18 +136,19 @@
 
 - the bottom-left of the act-tracker overlay shows `# ZL`, which refers to how many zone-layouts are available for the current area
 
-- hold TAB to display them in an overlay, during which you can:
-  - scroll to change the overlay's size
+  - zone-layouts can also be used without a guide if preferred
 
-  - hold middle mouse-button to show an explanation
-  - click an image to toggle between horizontal/vertical orientation
-  - drag the overlay to reposition it, right-click it to reset the position to the default of the current orientation
+- hold TAB to activate a separate overlay with zone-layouts that are available `for the zone you're currently in`
 
-- (PoE1) the bottom-right of the act-tracker overlay shows how much effective exp you gain in the current area
+  - this overlay has a book-icon that displays help tooltips when hovered
+
+- the bottom-right of the guide-overlay shows how much effective exp you gain in the current area and/or whether you're over/under-leveled
 
   | min \| current \| max area level to gain 100% e-exp | current e-exp (area is too low/high) |
   |---|---|
   | ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/254040c6-4cff-4ea8-a57a-84d286ad9b15) | ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/9652d37a-22ab-4769-81c6-44b90f457b95) |
+
+  - ` PoE2 `: the exact exp-formula is currently unknown, so it will only show whether you're over/under-leveled
 
   - you have to specify your character's name in the `general` section of the settings menu first
 
