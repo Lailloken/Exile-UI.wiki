@@ -1,49 +1,47 @@
 ## Feature Overview
-- highlights specific item-mods as (un)desired based on your preferences
-
-- adds colored highlighting to mod-tiers, making it easy to spot low/high-tier items at a glance
-
-- shows the drop-tier of unique items, as well as individual and overall roll-percentages
-
-- provides additional information on a given item:
-  - DPS breakdown for weapons, base-percentile for defensive items
-
-  - how base-stats compare to the best possible value within the item-class
-  - anoint-recipes on anointed jewelry
-  - required ilvl to roll every possible mod
-
-- optional league-start feature: compares a given item to the one you have currently equipped
+| feature | PoE1 | PoE2 |
+|---|---|---|
+| highlights specific mods as (un)desired | ✔️ | ✔️ |
+| colored mod-tiers for glance value | ✔️ | ✔️ |
+| re-orders mod-tiers to T1 being best | ❌ | ✔️ |
+| unique drop-tiers & "roll-power" | ✔️ | ✔️ |
+| optional: additional base info | ✔️ | ✔️ |
+| optional: compares found item to equipped ones | ✔️ | ❌ |
+| optional: required ilvl of each mod | ✔️ | ✔️ |
 <br>
 
 ## Requirements
 - the ` inventory ` pixel-check has to be set up correctly in the screen-checks section of the settings menu
 
-- for users with non-standard in-game keybinds: go to the `hotkeys` section in the settings menu and do the required configuration
-
-- the item-comparison feature (league-start mode) and shift-click activation require setting up the inventory pixel-check in the `screen-checks` section of the settings menu
+- for users with non-standard in-game keybinds: go to the ` hotkeys ` section in the settings menu and do the required configuration
 <br>
 
 ## User Interface & Settings
 - this feature has its own section in the settings menu, with customization and sub-feature options
 
-| main UI-elements & `user interaction` | screenshot |
-|---|---|
-| **<ins>general:</ins>** | |
-| DPS breakdown for weapons | ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/dd300175-0fb5-4863-b6e0-482cc326e7e9) |
-| base-percentile roll for defensive items | ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/f83326aa-e329-4233-86ce-5f51fc3b56cf) |
-| visualized mod-roll:<br>- `click` to invert min & max rolls (bottom img)<br>- `right-click` to reset | ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/7ff7785d-e534-4b8d-91a1-09dcd96af909)<br>![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/274cd1f3-cbb0-4205-8c94-0e20ea801ff0) |
-| **<ins>non-unique items:</ins>** | |
-| base-stats comparison to the best-in-class item | ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/17e12543-23eb-4162-9dbf-94678361f89e)<br>![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/610c41cf-34d1-4c42-9850-044dfe3ea499) |
-| (un)desired highlighting for individual mods:<br>- `click`: desired<br>- `right-click`: undesired<br>- `long-click`: desired on this item-class<br>- `long-r-click`: undesired on this item-class | ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/053dd382-eed6-4377-8fe9-3d2bfb5a1c1c) |
-| **<ins>unique items:</ins>** | |
-| percentile of individual rolls<br>(same as the bar underneath the text) | ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/9732de97-fc67-4759-9a9a-ce9be5f9711c) |
-| drop tier/class & combined percentile | ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/cfaa7555-ee2e-474d-8379-cb99d5adea5c) |
+| main UI-elements & `user interaction` | screenshot | PoE1 | PoE2 |
+|---|---|---|---|
+| **<ins>general:</ins>** | | | |
+| DPS breakdown for weapons | ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/dd300175-0fb5-4863-b6e0-482cc326e7e9) | ✔️ | ✔️ |
+| base-percentile roll for defensive items | ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/f83326aa-e329-4233-86ce-5f51fc3b56cf) | ✔️ | ❌ |
+| visualized mod-roll:<br>- `click` to invert min & max rolls (bottom img)<br>- `right-click` to reset | ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/7ff7785d-e534-4b8d-91a1-09dcd96af909)<br>![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/274cd1f3-cbb0-4205-8c94-0e20ea801ff0) | ✔️ | ✔️ |
+| **<ins>non-unique items:</ins>** | | | |
+| base-stats comparison to the best-in-class item | ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/17e12543-23eb-4162-9dbf-94678361f89e)<br>![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/610c41cf-34d1-4c42-9850-044dfe3ea499) | ✔️ | ✔️ |
+| (un)desired highlighting for individual mods:<br>- `click`: desired<br>- `right-click`: undesired<br>- `long-click`: desired on this item-class<br>- `long-r-click`: undesired on this item-class | ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/053dd382-eed6-4377-8fe9-3d2bfb5a1c1c) | ✔️ | ✔️ |
+| **<ins>unique items:</ins>** | | | |
+| percentile of individual rolls<br>(same as the bar underneath the text) | ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/9732de97-fc67-4759-9a9a-ce9be5f9711c) | ✔️ | ✔️ |
+| drop tier/class & combined percentile | ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/cfaa7555-ee2e-474d-8379-cb99d5adea5c) | ✔️ | ✔️ |
 <br>
 
 ## General Usage
 - hover over a supported item and long-press the omni-key (default: middle mouse-button) to open the item-info tooltip
 
+  - there is an alternative option to activate it by holding ALT over an item
+
 - pressing ESC or clicking into the game will close the tooltip
+
+  - in ALT-mode: releasing ALT will automatically close the tooltip
+
 - if the tooltip is already open, a normal press of the omni-key is enough to open the tooltip for the next item (to make it easier to cycle between multiple items)
 <br>
 
@@ -56,7 +54,7 @@
   | color | use-case |
   |---|---|
   | `tier 1` | best-in-class base stat, 99-100% base-percentile, max ilvl requirement |
-  | `tier 1-4` | regular eldritch implicits (from embers/ichors) | | |
+  | `tier 1-4` | (PoE1) regular eldritch implicits (from embers/ichors) | | |
 <br>
 
 ## (PoE1) Implicits and Cluster/Blight enchants
@@ -103,8 +101,6 @@
 ## Shift-click Activation
 - the settings menu has an option to automatically refresh the tooltip while applying currency/crafting items
 
-  - this option requires the `inventory` pixel-check to be calibrated correctly in the `screen-checks` section of the settings menu
-
 - how to use:
 
   - hold shift, right-click a crafting/currency item, and then left-click a craftable item to refresh the tooltip
@@ -146,7 +142,7 @@
 - once the check is set up, small refresh buttons will appear whenever you hover over a gear-slot in the inventory (make sure the game is focused, and not the settings menu)
 <br>
 
-## (PoE1) Base-stats Information
+## Base-stats Information
 - enabling this option will display additional information on a given item's ilvl and base attack/defense stats in the top section of the tooltip
 
   - for weapons, it will display information about base-damage, crit, and attack speed
@@ -173,9 +169,9 @@
 
   - if you want to use a good off-stat item that you just found, this info can help you gauge how much defense you'll lose doing so
 
-- this section also shows the item's base-percentile defense-roll (the one that is re-rolled with sacred orbs)
+- (PoE1) this section also shows the item's base-percentile defense-roll (the one that is re-rolled with sacred orbs)
 
-- anoint-recipes for anointed amulets or rings are also displayed
+- (PoE1) anoint-recipes for anointed amulets or rings are also displayed
 
   | ![image](https://user-images.githubusercontent.com/61888437/216636639-8fa4c7a7-eb44-44cc-8f4a-16f480b0862b.png) | ![image](https://user-images.githubusercontent.com/61888437/216636610-9eeccc7e-5911-4171-b911-9ac8f4a08d97.png) |
   |---|---|
