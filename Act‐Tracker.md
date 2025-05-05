@@ -6,7 +6,6 @@
 | skilltree overlays from imported PoB | ✔️ | ✔️ |
 | quick-access tooltips with PoB gem setups/links | ✔️ | ✔️ |
 | quick-access (vendor) strings for gems | ✔️ | ✔️ |
-| zone-layout overlays for many campaign zones | ✔️ | ✔️ |
 | campaign timer | ✔️ | ✔️ |
 | twink-leveling features | ✔️ | coming soon™ |
 <br>
@@ -20,7 +19,6 @@
 | **guide panel:**<br>- step-by-step campaign instructions<br>- additional hints to navigate zones more efficiently | ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/d140d3bd-e956-45c2-a5c8-9c8278c7e1fb) | ✔️ |
 | **campaign timer (optional):**<br>- shows total time \| act # \| act time<br>- `click act #` to pause/resume<br>- `long-right-click act #` to reset the timer & guide | ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/e7b4aace-e6db-443c-a548-969a9842e6b7) | ✔️ |
 | **navigation bar:**<br>- `click < and >` to switch pages<br>- `long-click <` to reset the guide<br>- `long-click >` to fast-forward the guide to the current area<br>- `drag the white square` (top-left) to move the overlay<br>- `right-click the white square` to reset the position | ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/72574253-29c0-4871-a7bc-3d886cacc76f) | ✔️ |
-| **available zone-layouts (optional):**<br>- `hold TAB` to view available layouts for the current zone | ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/23cf2aa8-94dd-4b42-a92b-ad27e02d0c80) | ✔️ |
 | **effective exp in current area (optional):**<br>- when green: shows "min \| current \| max" area-level to receive 100% exp<br>- when red: number in parentheses shows whether the area is too low/high | ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/254040c6-4cff-4ea8-a57a-84d286ad9b15)<br>![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/9652d37a-22ab-4769-81c6-44b90f457b95) | exact formula currently unknown, only shows lvl difference |
 <br>
 
@@ -29,7 +27,7 @@
 
   - you have to manually switch guide pages via hotkeys (default: F3 & F4)
 
-  - some sub-features that require the log-file (e.g. timer, gear tracker, zone-layouts) are not available
+  - some sub-features that require the log-file (e.g. timer, gear tracker) are not available
 <br>
 
 ## Initial Setup
@@ -127,21 +125,7 @@
 - the timer sees a run as completed upon entering the Karui Shores: the timers will pause and turn green
 <br>
 
-## Zone Layouts & Effective Exp
-- zone-layout images are taken from [this guide](https://docs.google.com/document/d/1sExA-AnTbroJ-HN2neZiij5G4X9u2ENlC7m_zf1tqP8/edit#heading=h.oqu4tsgfzxr9) (PoE1) and [this guide](https://mobalytics.gg/poe-2/guides/campaign-layout-act-1) (PoE2)
-
-  | random example 1 | random example 2 | explanation |
-  |---|---|---|
-  | ![image](https://github.com/user-attachments/assets/bd89db71-70a9-4b83-9c16-1da02e116470) | ![image](https://github.com/user-attachments/assets/0e7a6898-0c44-451f-b4e7-7f7df8383211) | ![image](https://github.com/user-attachments/assets/d383dfb6-0f64-44c0-a30f-2d1168bb0d98) |
-
-- the bottom-left of the act-tracker overlay shows `# ZL`, which refers to how many zone-layouts are available for the current area
-
-  - zone-layouts can also be used without a guide if preferred
-
-- hold TAB to activate a separate overlay with zone-layouts that are available `for the zone you're currently in`
-
-  - this overlay has a book-icon that displays help tooltips when hovered
-
+## Effective Exp
 - the bottom-right of the guide-overlay shows how much effective exp you gain in the current area and/or whether you're over/under-leveled
 
   | min \| current \| max area level to gain 100% e-exp | current e-exp (area is too low/high) |
