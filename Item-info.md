@@ -3,12 +3,13 @@
 |---|---|---|
 | highlights specific mods as (un)desired | ✔️ | ✔️ |
 | colored mod-tiers for glance value | ✔️ | ✔️ |
-| re-orders mod-tiers to T1 being best | ❌ | ✔️ |
-| shows global affix "power",<br>e.g. ` +170(10-214) to maximum life ` | ❌ | ✔️ |
+| re-orders mod-tiers to T1 being best |  | ✔️ |
+| optional: shows global affix "power",<br>e.g. ` +170(10-214) to maximum life ` | ❌ | ✔️ |
 | unique drop-tiers & "roll-power" | ✔️ | ✔️ |
 | optional: additional base info | ✔️ | ✔️ |
 | optional: compares found item to equipped ones | ✔️ | ❌ |
 | optional: required ilvl of each mod | ✔️ | ✔️ |
+| optional: rebindable to ALT to behave like the in-game tooltip | ✔️ | ✔️ |
 <br>
 
 ## Requirements
