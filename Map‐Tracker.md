@@ -50,7 +50,9 @@
 - timer behavior:
   - leaving the instance will pause the timer, re-entering will resume it
 
-  - the timer will also pause when the game-client is out of focus, so you can tab out or press the Windows key once to avoid logging AFK time (if you don't want to TP out, or need leave quickly)
+  - the timer will pause when the game-client is out of focus, i.e. when you're ALT-TAB'ed
+
+  - the timer will also pause when your PC hasn't received any input (keyboard, mouse, etc.) for 10+ seconds in order to avoid logging AFK time
 
 - entering a new instance will save the logged data of the previous run, and the panel will be updated with the new name, tier, and timer
 
@@ -65,7 +67,7 @@
   - use this if you want to run something in-between without tracking, or when you need to enter someone else's map device and cannot finish your current map
 <br>
 
-## Loot Tracking
+## (PoE1) Loot Tracking
 - if loot tracking is enabled, ctrl-clicked items will be listed in the tracker panel when stashing items  
   ![image](https://user-images.githubusercontent.com/61888437/198690318-48e9bdc2-05b1-4b5c-9d22-86516d02a953.png)
 
