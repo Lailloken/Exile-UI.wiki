@@ -2,6 +2,7 @@
 | Features | PoE1 | PoE2 |
 |---|---|---|
 | campaign tracker and automated guide overlay | default guide originally derived from [exile-leveling](https://heartofphos.github.io/exile-leveling/) | default guide originally derived from [u/xebtria's guide](https://www.reddit.com/r/PathOfExile2/comments/1hy70wg/poe2_campaign_walkthrough_guide/) |
+| quick-toggles to adapt guides for league-start and/or optional quests/loot| "optionals" coming soon™ | ✔️ |
 | guide editor to tweak the default guide, or create new ones | ✔️ | ✔️ |
 | skilltree overlays from imported PoB | ✔️ | ✔️ |
 | quick-access tooltips with PoB gem setups/links | ✔️ | ✔️ |
@@ -47,13 +48,15 @@
 
 - additional options will be available once a guide-slot has been enabled
 
-  ![image](https://github.com/user-attachments/assets/eefdcddc-3266-4701-b337-b726e80c9900)
+  ![image](https://github.com/user-attachments/assets/70757c0f-0509-48a9-a0c4-a031344aa3eb)
 
   - ` import `: imports PoB-codes or custom guides from clipboard into this guide-slot
 
   - ` edit `: opens the guide editor for this guide-slot
 
   - ` league-start `: this toggle changes the routing of the guide with regards to quests/objectives that only have to be done once per league
+
+  - ` optionals `: this toggle shows/hides optional quests/bosses/loot
 
   - ` bandit ` (PoE1): this drop-down list changes the routing of the guide with regards to the act 2 bandit-quest
 <br>
