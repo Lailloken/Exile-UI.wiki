@@ -3,9 +3,10 @@
 |---|---|---|
 | highlights specific mods as (un)desired | ✔️ | ✔️ |
 | colored mod-tiers for glance value | ✔️ | ✔️ |
-| re-orders mod-tiers to T1 being best |  | ✔️ |
-| optional: shows global affix "power",<br>e.g. ` +170(10-214) to maximum life ` | ❌ | ✔️ |
+| converts mod-tiers to T1 being best |  | ✔️ |
 | unique drop-tiers & "roll-power" | ✔️ | ✔️ |
+| optional: shows global affix "power",<br>e.g. ` +170(10-214) to maximum life ` | ❌ | ✔️ |
+| optional: shows quality and iron rune scaling<br>for weapons and defense items | ❌ | ✔️ |
 | optional: additional base info | ✔️ | ✔️ |
 | optional: compares found item to equipped ones | ✔️ | ❌ |
 | optional: required ilvl of each mod | ✔️ | ✔️ |
@@ -30,6 +31,7 @@
 | **<ins>non-unique items:</ins>** | | | |
 | base-stats comparison to the best-in-class item | ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/17e12543-23eb-4162-9dbf-94678361f89e)<br>![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/610c41cf-34d1-4c42-9850-044dfe3ea499) | ✔️ | ✔️ |
 | (un)desired highlighting for individual mods:<br>- `click`: desired<br>- `right-click`: undesired<br>- `long-click`: desired on this item-class<br>- `long-r-click`: undesired on this item-class | ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/053dd382-eed6-4377-8fe9-3d2bfb5a1c1c) | ✔️ | ✔️ |
+| quality and iron rune scaling | ![image](https://github.com/user-attachments/assets/386225e1-babf-4b48-8b80-e596da27364d) | ❌ | ✔️ |
 | **<ins>unique items:</ins>** | | | |
 | percentile of individual rolls<br>(same as the bar underneath the text) | ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/9732de97-fc67-4759-9a9a-ce9be5f9711c) | ✔️ | ✔️ |
 | drop tier/class & combined percentile | ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/cfaa7555-ee2e-474d-8379-cb99d5adea5c) | ✔️ | ✔️ |
