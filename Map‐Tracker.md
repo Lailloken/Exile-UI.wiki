@@ -25,7 +25,7 @@
 ## Requirements
 - local client (streaming clients such as GeForce Now don't have an accessible log-file)
 
-- optional loot tracking: `stash` image-check has to be set up correctly in the `screen-checks` section of the settings menu
+- optional loot tracking (PoE1): `stash` image-check has to be set up correctly in the `screen-checks` section of the settings menu
 
 - optional mechanic tracking:
   - some mechanics can be tracked via dialog-lines in the client.txt, which requires the in-game option `output dialogue to chat` to be enabled (bottom of the UI tab)
