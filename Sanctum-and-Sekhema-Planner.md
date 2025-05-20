@@ -1,3 +1,5 @@
+# PoE2-specific parts under construction, but PoE1 instructions should also be sufficient for general use
+
 ## Feature Overview
 - scans the entire floor, creates a schematic, and overlays it onto the game client
 
