@@ -1,5 +1,3 @@
-# PoE2-specific parts under construction, but PoE1 instructions should also be sufficient for general use
-
 ## Feature Overview
 **relic management:**
 - lists, sorts, and sums up relic mods
