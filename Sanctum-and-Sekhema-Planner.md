@@ -1,9 +1,15 @@
 # PoE2-specific parts under construction, but PoE1 instructions should also be sufficient for general use
 
 ## Feature Overview
+**relic management:**
+- lists, sorts, and sums up relic mods
+
+- lets you highlight and search for specific mods on the altar and in the locker
+
+**interactive floor planner:**
 - scans the entire floor, creates a schematic, and overlays it onto the game client
 
-- shows the maximum number of potential connections for each room
+- shows the number of potential connections for each room
 
 - lets you highlight rooms, and will then check and highlight the required/available pathing
 
@@ -27,12 +33,13 @@
 
 | main UI-elements & `user interaction` | screenshot |
 |---|---|
+| **relic-management overlay:**<br>- `hold TAB` to activate it<br><br>- `right-click` relics to load/copy them<br><br>- `click` up to 2 mods on the list to highlight corresponding relics<br><br>- `right-click` mods on the list to highlight them in the locker | ![image](https://github.com/user-attachments/assets/56e6a383-8e72-4a40-aa0c-1c86bdb39968) |
 | **floor-schematic overlay:**<br>- `hold TAB` to activate it (hides on release)<br><br>- `press SPACE` to "lock" it and make it stay until ESC is pressed<br><br>- `left-click` a room to mark it as "target" and highlight available pathing<br><br>- `right-click` a room to mark it as "avoid" and highlight potential funnels<br><br>- `middle-click` a room to only show those rooms that can be reached from there (can be held down to hover back and forth between rooms) | ![image](https://github.com/user-attachments/assets/8a5dee38-ce9e-4902-850a-3e2ae4e602d8) |
 | **scan & calibrate buttons:**<br>- available once the overlay is "locked"<br><br>- `left-click scan` to scan the map<br><br>- `hold right-click on scan` to display how the tool analyzed the floor-map<br><br>- `left-click calibrate XYZ` to calibrate the pixel-checks<br><br>- `hold right-click on calibrate XYZ` to delete pixel-data and start over | ![image](https://github.com/user-attachments/assets/8eb08af0-827d-4d5d-bd56-c09fa42d8d20) |
-| **optional cheat-sheet panel:**<br>- shows room objectives on the current floor<br><br>- shows specific information for special fountains | ![image](https://github.com/user-attachments/assets/ef580105-6b53-4bee-98c7-3dde1b60d727) |
+| **optional cheat-sheet panel (PoE1):**<br>- shows room objectives on the current floor<br><br>- shows specific information for special fountains | ![image](https://github.com/user-attachments/assets/ef580105-6b53-4bee-98c7-3dde1b60d727) |
 <br>
 
-## Initial Setup
+## Initial Setup: Floor Planner
 - **`NOTE`**: these instructions are very detailed because this feature's results are highly-dependent on how well you set it up
 
   - it may look like a lot of work at first glance, but it isn't really (if you read carefully and don't skip stuff)
@@ -40,24 +47,26 @@
   - this only has to be done once (unless the in-game UI receives updates in the future)
 ***
 
-- this feature has to be enabled in the settings menu first: go to `Sanctum Planner` and tick the checkbox
+- this feature has to be enabled in the settings menu first: go to `Sanctum/Sekhema Planner` and tick the checkbox
 
-- enter a **`fresh Sanctum floor`** (i.e. every single room is still accessible)
+- enter a **`fresh Sanctum/Trial floor`** (i.e. every single room is still accessible)
 
 - the overlay is accessed by holding TAB, and hides again on release
 
-  - it only works within actual Sanctum content (the entrance with Divinia, waypoint, and stash doesn't count)
+  - it only works within actual Sanctum/Trial content (the entrance with Divinia/Balbala, waypoint, and stash doesn't count)
 
 - since there is no previous data to display, only the frame will be shown
 
   ![image](https://github.com/user-attachments/assets/0119b8b1-ca66-42bc-a25d-12d571dc3ca9)
+
+  ![image](https://github.com/user-attachments/assets/3ececef3-f248-40a7-847b-3ef3d58f9855)
 ***
 
 - the overlay can be "locked" by pressing SPACE, i.e. it won't hide when releasing TAB
 
   - pressing ESC will unlock and hide it again
 
-  - locking it will also reveal calibration and scanning options in the bottom-right corner
+  - locking it will also reveal calibration and scanning options in the top-left corner
 
     ![image](https://github.com/user-attachments/assets/52c95a89-5db0-4d61-913a-fc1d0a599d85)
 
@@ -67,9 +76,11 @@
 
   - for increased precision, use the **`right mouse-button`** to snip a screen-area (so the snippet can be moved/resized with WASD afterwards)
 
-  - you need to snip the middle/brown part of a **`straight path`**:
+  - you need to snip the middle part of a **`straight path`**:
 
     ![image](https://github.com/user-attachments/assets/6fb892d9-b7ee-4d59-97fe-63750a22038e)
+
+    ![image](https://github.com/user-attachments/assets/cb9516bd-7e87-4ce5-8cfb-ea8717596000)
 
   - if successful, the `calibrate paths` button should no longer be highlighted red
 ***
@@ -78,9 +89,13 @@
 
   - this time, you can snip the screen-area with normal clicks (this calibration doesn't require much precision)
 
-  - you need to snip the **`upper part`** of a room, avoiding any reward-icons inside:
+  - (PoE1) you need to snip the **`upper part`** of a room, avoiding any reward-icons inside:
 
     ![image](https://github.com/user-attachments/assets/159099dd-8f99-499d-8841-2d98a53f82f0)
+
+  - (PoE2) you need to snip the **`center part`** of an empty room
+
+    ![image](https://github.com/user-attachments/assets/2449f1fd-f1fe-4654-98c7-843ae8cde7cc)
 
   - if successful, the `calibrate rooms` button should no longer be highlighted red
 ***
