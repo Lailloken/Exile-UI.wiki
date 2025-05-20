@@ -39,6 +39,34 @@
 | **optional cheat-sheet panel (PoE1):**<br>- shows room objectives on the current floor<br><br>- shows specific information for special fountains | ![image](https://github.com/user-attachments/assets/ef580105-6b53-4bee-98c7-3dde1b60d727) |
 <br>
 
+## General Usage: Relic Management
+- whenever you start a new run and have the relic altar open, hold TAB to activate the relic overlay
+
+- right-click relics to load/copy them into the overlay: **`the cursor needs to be in the top-/left-most square within the relic`**
+
+  | correct | wrong | wrong |
+  |---|---|---|
+  | ![image](https://github.com/user-attachments/assets/989313dd-e5c0-4a28-a2ad-e7fd5c30aee8) | ![image](https://github.com/user-attachments/assets/bd26d0ba-86eb-403f-95fa-2c59a4817240) | ![image](https://github.com/user-attachments/assets/918de484-56c8-43e6-9faa-d5a9b52bef7c) |
+
+  - relics are stored locally and carry over to future runs
+
+- if you replace individual relics, make sure to reload/rescan them
+
+- if you want to replace several relics at once, you can clear the whole grid by long-pressing the x-icon underneath
+***
+- the mods on loaded relics will be listed, sorted, and added up underneath the grid
+
+  ![image](https://github.com/user-attachments/assets/56e6a383-8e72-4a40-aa0c-1c86bdb39968)
+
+  - you can click up to 2 mods to highlight corresponding relics: single matches are highlighted green, full matches purple
+
+  - right-click mods to search for corresponding relics in the locker
+***
+- clicking the in-game toggle button (the one that switches between locker and inventory) will automatically move the overlay into the correct position
+
+- clicking the in-game confirm button will automatically hide the overlay
+<br>
+
 ## Initial Setup: Floor Planner
 - **`NOTE`**: these instructions are very detailed because this feature's results are highly-dependent on how well you set it up
 
@@ -59,7 +87,7 @@
 
   ![image](https://github.com/user-attachments/assets/0119b8b1-ca66-42bc-a25d-12d571dc3ca9)
 
-  ![image](https://github.com/user-attachments/assets/3ececef3-f248-40a7-847b-3ef3d58f9855)
+  ![image](https://github.com/user-attachments/assets/e2e3293c-6140-458c-ab49-f41fd2466088)
 ***
 
 - the overlay can be "locked" by pressing SPACE, i.e. it won't hide when releasing TAB
@@ -68,7 +96,7 @@
 
   - locking it will also reveal calibration and scanning options in the top-left corner
 
-    ![image](https://github.com/user-attachments/assets/52c95a89-5db0-4d61-913a-fc1d0a599d85)
+    ![image](https://github.com/user-attachments/assets/e477d3bc-d4f9-4817-8699-657cb00de725)
 
   - if there is no calibration-data, the individual buttons will be highlighted red
 ***
@@ -102,7 +130,7 @@
 
 - if both calibrations were successful, the ` scan ` button should become available:
 
-  ![image](https://github.com/user-attachments/assets/8eb08af0-827d-4d5d-bd56-c09fa42d8d20)
+  ![image](https://github.com/user-attachments/assets/3359a23a-382b-465e-a3a9-d92cab30c49d)
 
   - it will be highlighted red if there is no available floor data, or if the available data and the current floor don't match (e.g. if the previous scan was for floor 1 and you're now on floor 2)
 
@@ -122,25 +150,29 @@
 
   ![image](https://github.com/user-attachments/assets/533f7611-3684-40ed-9a86-17ca5279159a)
 
-  - ideally, you'd want paths to be colored as solidly as possible (NOTE: at higher resolutions, it needs to resemble a more or less uniform bar-code):
+  ![image](https://github.com/user-attachments/assets/b0634a5e-5db7-4cb8-b676-2bbd1a544500)
+
+  - (PoE1) ideally, you'd want paths to be colored as solidly as possible (NOTE: at higher resolutions, it needs to resemble a more or less uniform bar-code):
 
     | below 1440p | 1440p and above |
     |---|---|
     | ![image](https://github.com/user-attachments/assets/cd07175f-6272-4afd-b496-bacbe82af65b) | ![image](https://github.com/user-attachments/assets/937bf329-5b13-4352-abff-f8dad41ea8ef) |
 
+  - (PoE2) it's nearly impossible to get solid coloring for every path, so just try to get "as many pixels as possible"
+
   - look for paths that are "spotty" in comparison and do another calibration-pass **`on that specific path`**:
 
     ![image](https://github.com/user-attachments/assets/b1649f05-1a3e-4c1f-8c15-d03fcdbb10a6)
 
-  - if the scan failed completely, the analysis-image will mark the problem-area with a teal cross, and you should do another calibration-pass **`on that specific path`**:
+  - if the scan failed completely, the analysis-image will mark the problem-area with a cross, and you should do another calibration-pass **`on that specific path`**:
 
     ![image](https://github.com/user-attachments/assets/da63997a-fec3-47fd-be05-212dfe340cb3)
 
-- **`do repeated calibration-passes, followed by re-scans, until the majority of paths is more or less "spotless"`**
+- **`do repeated calibration-passes, followed by re-scans, until the majority of paths is more or less "spotless" (PoE1) or "good enough" (PoE2)`**
 <br>
 
 ## Trouble-Shooting
-- if you accidentally screen-cap incorrectly (e.g. outside the brown area in the middle of the paths, or outside the boundaries of a room), scans may become inaccurate or fail repeatedly
+- if you accidentally screen-cap incorrectly (e.g. outside the area in the middle of the paths, or outside the boundaries of a room), scans may become inaccurate or fail repeatedly
 
   - you can clear calibration-data by holding right-click on a `calibrate XYZ` button, then start over
 
@@ -150,16 +182,16 @@
 
 - pathing between rooms will be colored on the analysis-image, and the quality of the coloring represents the tool's accuracy
 
-  - the paths need to be as "spotless" as possible, and they need to be of **`a single color`** (multiple colors per path indicate incorrect connections)
+  - the paths need to be filled out as much as possible, and they need to be of **`a single color`** (multiple colors per path indicate incorrect connections)
 
-- if there's a teal cross on the image, it means that at least one connection could not be traced correctly
+- if there's a cross on the image, it means that at least one connection could not be traced correctly
 
   - in this case, you'll have to reset and recalibrate the room pixel-data
 
-- the analysis-image is saved as `img\sanctum scan` within the script-folder (in case you want to submit bug reports and include it)
+- the analysis-image is saved as `img\sanctum scan (2)` within the script-folder (in case you want to submit bug reports and include it)
 <br>
 
-## General Usage
+## General Usage: Floor Planner
 - whenever you look at the Sanctum floor-map in game, hold TAB to activate the overlay
 
   - when entering a new floor, lock the overlay by pressing SPACE so that scanning is made available
