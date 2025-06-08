@@ -219,7 +219,7 @@
 ## Skill-Tree Overlay (PoB schematics)
 - importing a PoB-code enables the act-tracker to render skill-tree schematics
 
-- after setting up the ` skilltree ` image check, you can press TAB to toggle the overlay when the in-game skill-tree is on screen
+- after setting up the ` skilltree ` image check in the ` screen-checks ` section of the settings, you can press TAB to toggle the overlay when the in-game skill-tree is on screen
 
   ![image](https://github.com/user-attachments/assets/4ac36ac1-d501-4715-b306-63b7fba1d067)
 
