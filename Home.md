@@ -7,7 +7,9 @@
 
   - supported: `XXXX` x `720` / `900` / `1080` / `1200` / `1440` / `1600` / `1800` / `2160` 
 ***
-- make sure to have [AutoHotkey](https://www.autohotkey.com/) v1.1.36 or newer (**`not v2`**) installed on your system
+- make sure to have [AutoHotkey](https://www.autohotkey.com/) v1.1.36 or newer (**`not v2`**) installed on your system **and select 64-bit mode**
+
+  ![image](https://github.com/user-attachments/assets/8c987f67-aac4-447b-a3d4-851e90a48bc7)
 
 - GeForce Now users: make sure you're in game and the client-window is in the correct position
 
