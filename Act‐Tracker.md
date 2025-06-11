@@ -175,6 +175,8 @@
 
   ![image](https://github.com/user-attachments/assets/490f5b00-ef30-4b95-ad53-7d6f4c2e5b07)
 
+  - the inventory pixel-check has to be set up correctly
+
   - ` PoE2 `: this overlay can also be accessed via uncut gems, and it will show every gem of that type included in the PoB (skill, spirit, uncut)
 
 - there is an optional setting to set this overlay to toggle instead of hold, i.e. it stays open when you release the omni-key, until you press ESC
