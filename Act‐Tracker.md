@@ -151,7 +151,7 @@
 
 - you can add items to this UI, and it will notify you once you have reached their level requirements: the toggle button in the toolbar will show a green number
 
-- importing a build via [exile-leveling](https://heartofphos.github.io/exile-leveling/) will automatically add all the gems in that build to the tracker, so you don't have to do it manually
+- importing a PoB will automatically add all the gems in that build to the tracker, so you don't have to do it manually
 
 - it can also be used on its own, without importing a guide/PoB-build
 
