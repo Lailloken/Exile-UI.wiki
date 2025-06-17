@@ -29,6 +29,8 @@
 
 - hover over an item and hold ALT to open the interface
 
+  ![image](https://github.com/user-attachments/assets/225d967d-bf86-47f1-a206-42c42867db75)
+
 - to load/adjust the available amounts of materials:
 
   - hover over stacks in game and hold ALT
@@ -43,13 +45,23 @@
 ## Searching/Filtering: Keywords (optional)
 - the keywords-section is **a bit experimental** and can be collapsed and hidden if preferred
 
+  ![image](https://github.com/user-attachments/assets/1907f713-d7cb-4097-b1f1-72a273e542fd)
+
 - this section automatically generates a list of keywords from the node-texts of available recipes (sorted by occurrence: high to low)
 
   - the keywords-list can be used as a kind of "heat map", i.e. the first entries are the most common ones
 
   - in theory, filtering for more common keywords often leads to more balanced search results: you're more likely to find cost-effective recipes in a pool of 20 nodes than in a pool of 5
 
-- these keywords can be put into groups (left-click: "and", long-click: "count", right-click: "not") that are similar to the ones used on the trade-site
+- keywords can be clicked to put them into groups (similar to how the trade-site works):
+
+  - ` and ` (left-click): only show nodes with this/these specific keyword(s)
+
+  - ` count ` (long-click): only show nodes with at least one keyword from this group
+
+  -  ` not ` (right-click): don't show nodes with this keyword
+
+    ![image](https://github.com/user-attachments/assets/8251d3f3-fceb-419c-b555-e3394314b5eb)
 
 - putting keywords into groups will refresh both the keywords- and matches-sections accordingly
 
@@ -58,6 +70,10 @@
   - example: putting `damage` into the "and" group will generate `attack damage`, `physical damage`, `projectile damage`, etc.
 
   - these can be used to further fine-tune search results
+
+  | clicking the "attack" keyword | clicking the collocative "attack speed" keyword |
+  |---|---|
+  | ![image](https://github.com/user-attachments/assets/d5906bc0-2d36-48ba-a7b5-61ac98456c6c) | ![image](https://github.com/user-attachments/assets/86d3edfe-4e73-4369-bd4b-b50414028355) |
 <br>
 
 ## Searching/Filtering: Regex
@@ -70,6 +86,8 @@
 - recipes/nodes that are available with your current materials are listed at the bottom of the interface
 
 - each recipe/node can be left-clicked to highlight it on the in-game passive tree (make sure it's open)
+
+  ![image](https://github.com/user-attachments/assets/5e69e331-1353-4456-a5c2-c01dcd84cfe7)
 
 - each recipe/node can be right-clicked to hide it from the list
 
