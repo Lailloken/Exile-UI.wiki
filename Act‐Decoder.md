@@ -3,11 +3,19 @@
 |---|---|---|
 | customizable overlay with basic campaign layouts | ✔️ | ✔️ |
 | support for layout mirroring and rotating | ✔️ | ✔️ |
-| advanced, flow-chart based overlay with more accurate layouts | soon™ | ✔️ |
+| advanced, flow-chart based overlay with more accurate layouts | ✔️ | ✔️ |
 
 advanced layouts currently implemented:  
+- PoE1
+
+  - act 1: the coast, mud flats, flooded depths, the climb, lower & upper prison, ship graveyard
+
+  - act 2: crypt level 1, chamber of sins level 2
+
 - PoE2
+
   - act 1: clearfell, the red vale, mausoleum of the praetor, ogham village, manor ramparts, ogham manor
+
   - act 3: apex of filth
 
 **`NOTE: accuracy of layout images can vary from patch to patch, so use them as rough guides -- not mini-map replacements`**
