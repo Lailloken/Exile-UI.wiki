@@ -42,13 +42,13 @@
 <br>
 
 ## Setting up the Guide
-- open the `act-tracker` menu section, and click ` load default guide ` on the first guide-slot
+- open the `act-tracker` menu section, and click ` + ` to add a new guide-slot
 
-  ![image](https://github.com/user-attachments/assets/577d4b4e-8c65-41de-86e1-065f759ab0f2)
+  ![image](https://github.com/user-attachments/assets/4b06c954-8e96-4eb7-816f-7d81d607cd3d)
 
 - additional options will be available once a guide-slot has been enabled
 
-  ![image](https://github.com/user-attachments/assets/70757c0f-0509-48a9-a0c4-a031344aa3eb)
+  ![image](https://github.com/user-attachments/assets/fba214a5-e530-471a-9735-5411e793cc3b)
 
   - ` import `: imports pobb.in-links, PoB-codes, or custom guides from clipboard into this guide-slot
 
@@ -59,6 +59,10 @@
   - ` optionals `: this toggle shows/hides optional quests/bosses/loot
 
   - ` bandit ` (PoE1): this drop-down list changes the routing of the guide with regards to the act 2 bandit-quest
+
+  - ` char ` (optional): enter the name of the character you will play while using this guide -- this enables level-tracking and e-exp calculations
+
+  - ` build ` (optional): enter the name/description of the build you will play -- this makes it easier to manage multiple guide slots
 <br>
 
 ## Leveling Guide: Usage
