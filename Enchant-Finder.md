@@ -27,7 +27,7 @@
 ## General Usage
 - access your stash and open a tab containing blight oils / distilled emotions
 
-- hover over an item and hold ALT to open the interface
+- hover over an item and hold ALT to open the interface, or click the oil/emotion button on the main toolbar
 
   ![image](https://github.com/user-attachments/assets/225d967d-bf86-47f1-a206-42c42867db75)
 
