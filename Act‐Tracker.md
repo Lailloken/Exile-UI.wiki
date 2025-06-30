@@ -141,7 +141,7 @@
 
   - ` PoE2 `: the exact exp-formula is currently unknown, so it will only show whether you're over/under-leveled
 
-  - you have to specify your character's name in the `general` section of the settings menu first
+  - you have to specify your character's name in the specific guide-slot first
 
   - keep an eye on this if you want to avoid over-leveling/pacing
 <br>
