@@ -162,7 +162,7 @@
 
 - you can add different types of notes
 
-  - personal notes (e.g. `RIP: didn't know boss mechanics`, kirac mod used, etc.): click into the edit-field, type in a note and press <ENTER>
+  - personal notes (e.g. `RIP: didn't know boss mechanics`, kirac mod used, etc.): click into the edit-field, type in a note and press `ENTER`
 
   - drops worth logging (e.g. div-cards, high-tier currency, etc.): omni-click (default: middle mouse-button) an item while the note panel is open to add it to the notes
 
