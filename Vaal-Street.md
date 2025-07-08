@@ -20,6 +20,7 @@
 | main UI-elements & `user interaction` | screenshot |
 |---|---|
 | **quick-access calculator:**<br>- `type into` or `scroll on` the edit-fields to adjust the currency amounts<br><br>- `scroll on` the X : Y ratio to adjust both amounts accordingly<br><br>- `click` an in-game field to copy the amount into the calculator<br><br>- `right-click`  an in-game field to paste the amount from the calculator | ![image](https://github.com/user-attachments/assets/d7b32263-7ebb-4b40-b542-34d0dc2d0deb) |
+<br>
 
 ## Setup & Usage:
 - open the settings menu, go to the `vaal street` section, and enable the feature
