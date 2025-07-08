@@ -14,7 +14,7 @@
 ## User Interface & Settings
 - this feature has its own section in the settings menu, with UI and sub-feature settings
 
-| main UI-elements & `user interaction`  | screenshot | PoE2 |
+| main UI-elements & `user interaction` | screenshot | PoE2 |
 |---|---|---|
 | **toggle button on the main toolbar:**<br>- `click` to toggle the main guide-overlay<br>- `right-click` to toggle the gear tracker | ![img](https://github.com/Lailloken/Lailloken-UI/blob/main/img/GUI/leveltracker.png) | ❌ gear tracker |
 | **guide panel:**<br>- step-by-step campaign instructions<br>- additional hints to navigate zones more efficiently | ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/d140d3bd-e956-45c2-a5c8-9c8278c7e1fb) | ✔️ |
