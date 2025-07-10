@@ -78,8 +78,10 @@
 
 | how to import layout data | screenshot |
 |---|---|
-|- choose the desired layout, right-click the image, and click `copy image`<br><br>- a notification tooltip will pop up if the import was successful | ![image](https://user-images.githubusercontent.com/61888437/219871473-72915348-e309-485d-993d-f32d1c087f04.png) |
+| - choose the desired layout, right-click the image, and click `copy image`<br><br>- a notification tooltip will pop up if the import was successful | ![image](https://user-images.githubusercontent.com/61888437/219871473-72915348-e309-485d-993d-f32d1c087f04.png) |
 | - optional: right-click the `lab compass file` link underneath the image and click `copy link address`<br><br>- a notification tooltip will pop up if the import was successful | ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/47cb83b8-8b16-4783-8e73-fbc2edfbf83e) |
+| - if the step above doesn't complete, a new tab will open<br><br>- press `CTRL + A`, then `CTRL + C` to manually copy the compass data | ![image](https://github.com/user-attachments/assets/c6c14929-71b4-47a0-9709-f5cefae1f41a) |
+
 ***
 
 **Usage:**
