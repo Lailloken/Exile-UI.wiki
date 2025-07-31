@@ -308,13 +308,13 @@
 
 - select which guide-slot you want to edit and click the ` edit ` button
 
-- the guide editor's text area is divided into three input-fields, and these represent the pages of the guide-overlay that will be on screen while playing:
+- the guide editor's text area is divided into multiple input-fields, and these represent the pages of the guide-overlay that will be on screen while playing:
 
-  ![image](https://github.com/user-attachments/assets/08ff35a4-ca76-4074-a53d-0f3038d37f40)
+  <img width="1582" height="1182" alt="image" src="https://github.com/user-attachments/assets/f4df6fd6-949b-464f-bc8a-60d2ad73cac9" />
 
 - each input-field has a ` preview ` button that can be long-clicked to preview the final version on the guide-overlay:
 
-  ![image](https://github.com/user-attachments/assets/a7562944-93bb-443e-aad4-eeaebe9d3973)
+  <img width="1295" height="167" alt="image" src="https://github.com/user-attachments/assets/0fb6cd8c-015e-474d-8ed2-871c791a2272" />
 
 - while the mouse-cursor is hovering over the editor window, you can scroll the mouse-wheel to go through the guide pages
 
