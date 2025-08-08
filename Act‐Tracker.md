@@ -60,9 +60,41 @@
 
   - ` bandit ` (PoE1): this drop-down list changes the routing of the guide with regards to the act 2 bandit-quest
 
+  - ` gems ` (PoE1): this toggle shows/hides gem-quests (turn it off if you prefer buying gems before starting campaign)
+
   - ` char ` (optional): enter the name of the character you will play while using this guide -- this enables level-tracking and e-exp calculations
 
   - ` build ` (optional): enter the name/description of the build you will play -- this makes it easier to manage multiple guide slots
+<br>
+
+## (PoE1) Leveling Guide: Routing
+- the generated guide dynamically adapts its routing to user-defined parameters such as `league-start`, `bandit`, and `gems`
+
+- the guide will skip gem-quests that don't have relevant rewards for the imported build
+
+  - this removes a few cases of backtracking to town and reduces unnecessary NPC-interactions, e.g. early A1 (`league-start off`):
+
+    | before | after |
+    |---|---|
+    | ![image](https://github.com/user-attachments/assets/7effe385-3f18-4d70-829b-fb8f1d55dedd) | ![image](https://github.com/user-attachments/assets/6478d4ee-e186-4716-bb0d-46c976509c19) |
+
+- if the ` gems ` toggle is set to OFF, the guide will skip gem-quests altogether, even if they have relevant rewards for the imported build
+
+- if an NPC has multiple quests and only later ones are relevant for your build, one or more ⏩ icons will be displayed when handing in relevant quests (to avoid confusion about mismatched rewards)
+
+  ![image](https://github.com/user-attachments/assets/2f3e057a-373c-4b19-94c1-b789a7254321)
+<br>
+
+## (PoE1) Leveling Guide: Gem-Pickup Configurator
+- right-clicking the ` gems ` toggle in the settings menu will open a gem-pickup configurator
+
+  ![image](https://github.com/user-attachments/assets/214ee931-986b-4c08-b76a-cd0b899603df)
+
+- this can be used to adjust when and/or whether certain gems from the imported build should be picked up during campaign
+
+- use this to move specific gems that you only need later on so that you don't waste early currency
+
+- this can also be used to skip specific gems altogether (if you are already muling them with a different character, or buying high-quality/alternate versions beforehand)
 <br>
 
 ## Leveling Guide: Usage
@@ -108,12 +140,14 @@
 ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/4bf91cdc-b003-4342-9195-212b5989791e)
 
 - how to (re)start a run
-  - create a new character and enter the first zone `(this step is important for correct CSV-logging)`
+  - enter the first zone or first town `(this step is important for correct CSV-logging)`
 
   - long-right-click `act #` to reset the timer **and** the guide progress
+
   - click `act 1` to start the timer
 
 - there's basic CSV-logging to a `campaign runs.csv` file in the `export` folder of the script
+
   - times are added as you transition between acts
 
   - make sure to not have the file open while running acts, as it may become read-only (depending on the app used)
@@ -127,9 +161,14 @@
   - `act #` will change to `act # + 1` whenever you enter any zone of act # + 1 (not when skipping through the guide by using the ` > ` button
 
 - there is an option to automatically pause the timer while in hideout (for trades, etc.) and resume it upon leaving again
+
 - the timer pauses while neither the PoE client nor an LLK-UI window/overlay are focused, which means ALT-TAB time will not be logged
+
+- it will also pause if you are AFK for 10 seconds, and it will automatically resume with the next keyboard/mouse input
+
 - starting a new session / restarting the tool will put the timer into pause-mode (grayed out), requiring you to click `act #` whenever you wish to continue
-- the timer sees a run as completed upon entering the Karui Shores: the timers will pause and turn green
+
+- the timer sees a run as completed upon entering the epilogue: the timers will pause and turn green
 <br>
 
 ## Effective Exp
@@ -214,12 +253,9 @@
 
 - pressing the omni-key when Lilly's gem window is open will paste the search-string into the search-field
 
-- this search-string will highlight gems for each individual gem-tab in the vendor window in sequence
-  - open the first vendor-tab and press the omni-key
+- this search-string will highlight as many gems as possible, starting with the first vendor-tab
 
-  - if gems are highlighted, buy them; if none are highlighted, switch vendor-tabs until you find highlighted gems and buy them
-  - scroll down once: if gems are highlighted, buy them; if not, switch tabs again
-  - repeat until every required gem has been bought
+  - if the string is longer than 250 characters, you can scroll the mouse-wheel to switch to the next string(s)
 <br>
 
 ## Skill-Tree Overlay (PoB schematics)
