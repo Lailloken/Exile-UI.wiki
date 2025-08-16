@@ -43,11 +43,11 @@
 ***
 - the mods on loaded relics will be listed, sorted, and added up underneath the grid
 
-  ![image](https://github.com/user-attachments/assets/56e6a383-8e72-4a40-aa0c-1c86bdb39968)
-
   - you can click up to 2 mods to highlight corresponding relics: single matches are highlighted green, full matches purple
 
   - right-click mods to search for corresponding relics in the locker
+
+  ![image](https://github.com/user-attachments/assets/69c66cbd-2edf-4966-9ab9-9d5f531897bd)
 ***
 - clicking the in-game toggle button (the one that switches between locker and inventory) will automatically move the overlay into the correct position
 
@@ -74,9 +74,9 @@
 
 - since there is no previous data to display, only the frame will be shown
 
-  ![image](https://github.com/user-attachments/assets/0119b8b1-ca66-42bc-a25d-12d571dc3ca9)
-
-  ![image](https://github.com/user-attachments/assets/e2e3293c-6140-458c-ab49-f41fd2466088)
+  | PoE1 | PoE2 |
+  |---|---|
+  | ![image](https://github.com/user-attachments/assets/0119b8b1-ca66-42bc-a25d-12d571dc3ca9) | ![image](https://github.com/user-attachments/assets/e2e3293c-6140-458c-ab49-f41fd2466088) |
 ***
 
 - the overlay can be "locked" by pressing SPACE, i.e. it won't hide when releasing TAB
@@ -95,26 +95,21 @@
 
   - you need to snip the middle part of a **`straight path`**:
 
-    ![image](https://github.com/user-attachments/assets/6fb892d9-b7ee-4d59-97fe-63750a22038e)
+    | PoE1 | PoE 2|
+    |---|---|
+    | ![image](https://github.com/user-attachments/assets/6fb892d9-b7ee-4d59-97fe-63750a22038e) | ![image](https://github.com/user-attachments/assets/5b0b3603-e414-437d-a93a-1de217f1a18b) |
 
-    ![image](https://github.com/user-attachments/assets/cb9516bd-7e87-4ce5-8cfb-ea8717596000)
-
-  - if successful, the `calibrate paths` button should no longer be highlighted red
+- if successful, the `calibrate paths` button should no longer be highlighted red
 ***
 
-- click `calibrate rooms` to open the snipping tool
+- click `calibrate rooms` to open the snipping tool: you can snip the screen-area with normal clicks (this calibration doesn't require much precision)
 
-  - this time, you can snip the screen-area with normal clicks (this calibration doesn't require much precision)
+  | PoE1 | PoE2 |
+  |---|---|
+  | ![image](https://github.com/user-attachments/assets/159099dd-8f99-499d-8841-2d98a53f82f0) | ![image](https://github.com/user-attachments/assets/2449f1fd-f1fe-4654-98c7-843ae8cde7cc) |
+  | snip the **`upper part`** of a room, avoiding any reward-icons inside | snip the **`center part`** of an empty room |
 
-  - (PoE1) you need to snip the **`upper part`** of a room, avoiding any reward-icons inside:
-
-    ![image](https://github.com/user-attachments/assets/159099dd-8f99-499d-8841-2d98a53f82f0)
-
-  - (PoE2) you need to snip the **`center part`** of an empty room
-
-    ![image](https://github.com/user-attachments/assets/2449f1fd-f1fe-4654-98c7-843ae8cde7cc)
-
-  - if successful, the `calibrate rooms` button should no longer be highlighted red
+- if successful, the `calibrate rooms` button should no longer be highlighted red
 ***
 
 - if both calibrations were successful, the ` scan ` button should become available:
@@ -137,25 +132,27 @@
 
 - you can hold right-click on the ` scan ` button to view how the tool analyzed the floor-map (from now on referred to as analysis-image):
 
-  ![image](https://github.com/user-attachments/assets/533f7611-3684-40ed-9a86-17ca5279159a)
+  | PoE1 | PoE2 |
+  |---|---|
+  | ![image](https://github.com/user-attachments/assets/291bd77e-237a-489b-89e8-7532ab33a013) | ![image](https://github.com/user-attachments/assets/b0634a5e-5db7-4cb8-b676-2bbd1a544500) |
+***
 
-  ![image](https://github.com/user-attachments/assets/b0634a5e-5db7-4cb8-b676-2bbd1a544500)
+- (PoE1) ideally, you'd want paths to be colored as solidly as possible (NOTE: at higher resolutions, it needs to resemble a more or less uniform bar-code):
 
-  - (PoE1) ideally, you'd want paths to be colored as solidly as possible (NOTE: at higher resolutions, it needs to resemble a more or less uniform bar-code):
+  | below 1440p | 1440p and above |
+  |---|---|
+  | ![image](https://github.com/user-attachments/assets/cd07175f-6272-4afd-b496-bacbe82af65b) | ![image](https://github.com/user-attachments/assets/937bf329-5b13-4352-abff-f8dad41ea8ef) |
 
-    | below 1440p | 1440p and above |
-    |---|---|
-    | ![image](https://github.com/user-attachments/assets/cd07175f-6272-4afd-b496-bacbe82af65b) | ![image](https://github.com/user-attachments/assets/937bf329-5b13-4352-abff-f8dad41ea8ef) |
+- (PoE2) it's nearly impossible to get solid coloring for every path, so just try to get "as many pixels as possible"
+***
 
-  - (PoE2) it's nearly impossible to get solid coloring for every path, so just try to get "as many pixels as possible"
+- look for paths that are "spotty" in comparison and do another calibration-pass **`on that specific path`**:
 
-  - look for paths that are "spotty" in comparison and do another calibration-pass **`on that specific path`**:
+  ![image](https://github.com/user-attachments/assets/b1649f05-1a3e-4c1f-8c15-d03fcdbb10a6)
 
-    ![image](https://github.com/user-attachments/assets/b1649f05-1a3e-4c1f-8c15-d03fcdbb10a6)
+- if the scan failed completely, the analysis-image will mark the problem-area with a cross, and you should do another calibration-pass **`on that specific path`**:
 
-  - if the scan failed completely, the analysis-image will mark the problem-area with a cross, and you should do another calibration-pass **`on that specific path`**:
-
-    ![image](https://github.com/user-attachments/assets/da63997a-fec3-47fd-be05-212dfe340cb3)
+  ![image](https://github.com/user-attachments/assets/da63997a-fec3-47fd-be05-212dfe340cb3)
 
 - **`do repeated calibration-passes, followed by re-scans, until the majority of paths is more or less "spotless" (PoE1) or "good enough" (PoE2)`**
 <br>
