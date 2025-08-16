@@ -1,21 +1,8 @@
 ## Feature Overview
-**relic management:**
-- lists, sorts, and sums up relic mods
-
-- lets you highlight and search for specific mods on the altar and in the locker
-
-**interactive floor planner:**
-- scans the entire floor, creates a schematic, and overlays it onto the game client
-
-- shows the number of potential connections for each room
-
-- lets you highlight rooms, and will then check and highlight the required/available pathing
-
-  - "target": high-value room you want to reach
-
-  - "avoid": room with bad afflictions you want to avoid
-
-  - "preview": shows only those rooms that can be reached from here
+| Features | PoE1 | PoE2 |
+|---|---|---|
+| **relic management:**<br>- lists, sorts, and sums up relic mods<br>- lets you highlight and search for specific mods on the altar and in the locker | ✔️ | ✔️ |
+| **interactive floor planner:**<br>- scans the entire floor, creates a schematic, and overlays it onto the game client<br>- shows the number of potential connections for each room<br>- lets you highlight rooms, and will then check and highlight the required/available pathing<br>&nbsp;&nbsp;- "target": high-value room you want to reach<br>&nbsp;&nbsp;- "avoid": room with bad afflictions you want to avoid<br>&nbsp;&nbsp;- "preview": shows only those rooms that can be reached from here | ✔️ | ✔️ |
 <br>
 
 ## Requirements
@@ -24,6 +11,8 @@
 - you have to do two types of calibration: paths & rooms
 
 - the feature's accuracy depends on your calibration, so do it properly and follow the instructions if you want the feature to work properly
+
+- the optional relic management requires the `inventory` pixel-check to be set up correctly in the `screen-checks` settings
 <br>
 
 ## User Interface & Settings
@@ -61,6 +50,8 @@
   - right-click mods to search for corresponding relics in the locker
 ***
 - clicking the in-game toggle button (the one that switches between locker and inventory) will automatically move the overlay into the correct position
+
+  - **`requires the "inventory" pixel-check to be set up correctly in the "screen-checks" settings`**
 
 - clicking the in-game confirm button will automatically hide the overlay
 <br>
