@@ -1,19 +1,29 @@
 ## Initial Setup / Quick-start Guide
 - switching from v1.30 or older to v1.50+ requires a clean installation
 ***
-- disable apps that modify the client-window (custom resolution, borderless window): this tool can also do that
+- first, disable apps that modify the client-window (custom resolution, borderless window): this tool can also do that
 
-- first, set the game-client to `windowed fullscreen` or `windowed` with a supported resolution, **`then click save`**
+- then set the game-client to `windowed fullscreen` or `windowed` with a supported resolution, **`then click save`**
 
-  - supported: `XXXX` x `720` / `900` / `1080` / `1200` / `1440` / `1600` / `1800` / `2160` 
+  - supported: `720p` / `900p` / `1080p` / `1200p` / `1440p` / `1600p` / `1800p` / `2160p` 
 ***
-- make sure to install [AutoHotkey](https://www.autohotkey.com/) v1.1.36 or newer (**`not v2`**) **and select 64-bit mode**
+- make sure to install [AutoHotkey](https://www.autohotkey.com/) v1.1 (**`not v2`**) **and select 64-bit mode**
 
   ![image](https://github.com/user-attachments/assets/8c987f67-aac4-447b-a3d4-851e90a48bc7)
+***
+- download the [latest release](https://github.com/Lailloken/Exile-UI/archive/refs/heads/main.zip)
 
+- the downloaded file is a ZIP-file **`and needs to be extracted first`**
+
+  - open the file, and you'll see a folder `Exile-UI-main` inside
+
+  - drag the folder onto your desktop, rename it to just `Exile-UI`
+
+  - move the folder somewhere else (your games/apps/etc. folder): **`some people have reported issues with having the tool on the C-drive and/or having it cloud-synched via Google Drive, OneDrive, etc.`**
+***
 - GeForce Now users: make sure you're in game and the client-window is in the correct position
-
-- launch `Exile UI.ahk`
+***
+- launch `Exile UI.ahk` inside the tool folder, then ALT-TAB into the game
 
 - a toolbar will appear in the top-left corner of the client  
   ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/e65289b8-78a3-438f-8a0a-b07b7af111e9)
