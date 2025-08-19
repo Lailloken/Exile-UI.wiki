@@ -116,9 +116,9 @@
 
   - the whole campaign can be played without having to directly interact with the overlay
 
-- each line is a new step that needs to be completed before going to the next line
+- each line has one or more steps that need to be completed before going to the next line
 
-  - ` PoE2 `: some steps start with "find X:" or "X tasks:", which means these sub-tasks can be completed simultaneously / in random order
+  - ` PoE2 `: some steps start with "X tasks:", which means these sub-tasks can be completed simultaneously / in random order
 
 - indented lines have a smaller font and they provide additional information/hints
 
