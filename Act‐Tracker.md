@@ -338,11 +338,19 @@
 <br>
 
 ## Guide Editor
-- the guide editor is coded to also be usable while the game-client is in the background, so you can edit guides while using a browser, etc.
+- the guide editor is also usable while the game-client is in the background, so you can edit guides while using a browser, etc.
 
 - open the `act-tracker` section in the settings
 
 - select which guide-slot you want to edit and click the ` edit ` button
+
+- **`NOTE: edits are tied to the guide slot`**
+
+  - it's good practice to export your custom guide and store it in a separate text-file every time you make changes
+
+  - if you delete the guide-slot, the custom guide in it will also be deleted
+
+  - to re-import a custom guide, simply copy the export into clipboard and click ` import ` (the same way you'd import a PoB)
 
 - the guide editor's text area is divided into multiple input-fields, and these represent the pages of the guide-overlay that will be on screen while playing:
 
