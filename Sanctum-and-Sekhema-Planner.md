@@ -93,7 +93,7 @@
 
   - for increased precision, use the **`right mouse-button`** to snip a screen-area (so the snippet can be moved/resized with WASD afterwards)
 
-  - you need to snip the middle part of a **`straight path`**:
+  - you need to snip the middle part of a **`straight path`** that's leads to a room that's still available:
 
     | PoE1 | PoE 2|
     |---|---|
