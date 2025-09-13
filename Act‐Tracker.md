@@ -299,13 +299,13 @@
 ***
 - **`the in-game skill-tree resets its position on every relog, so the overlay has to be re-aligned every time`**
 
-  - to circumvent this inconvenience, you can press ` SPACE ` to center the tree's starting point (white/yellow circle) around the cursor's current position:
+  - to circumvent this inconvenience, you can press ` Middle Mouse-Button ` to center the tree's starting point (white/yellow circle) around the cursor's current position:
 
     | PoE 1 | PoE 2 |
     |---|---|
     | ![image](https://github.com/user-attachments/assets/3bcf77cb-bd7f-4358-8ba5-dea45ed4fdea) | ![image](https://github.com/user-attachments/assets/5a08e396-da81-4b1f-9682-77f5988f45fa) |
 
-  - when opening the skill-tree after relogging, simply move the cursor to the center of the starting-circle and press ` SPACE `
+  - when opening the skill-tree after relogging, simply move the cursor to the center of the starting-circle and press ` Middle Mouse-Button `
 <br>
 
 ## Skill-Tree Overlay (manual screen-caps): Setup
