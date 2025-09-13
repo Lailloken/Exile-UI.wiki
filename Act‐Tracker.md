@@ -235,6 +235,20 @@
 - ` PoE2 `: you can omni-click (tap, not hold) uncut gems to copy a regex-string into the clipboard that can be used to highlight every gem of that type in the gemcutting window
 <br>
 
+## (PoE2) Gem-Cutting Overlay
+- omni-clicking an uncut gem will open the in-game gem-cutting menu and a PoB gem-setup overlay
+
+  ![image](https://github.com/user-attachments/assets/934746a6-5700-4bf8-b4e0-b3b5598195b8)
+
+- this overlay gives you an overview for how to set up every gem-group of the matching gem-type
+
+  - clicking an uncut skill gem will show every group containing skill gems
+
+  - clicking and uncut spirit gem will show every group containing spirit gems
+
+- clicking a gem-group will paste a regex-string into the in-game search, highlighting every gem in that group
+<br>
+
 ## (PoE1) Notepad Gem Reminder
 - you can create a notepad tab called `gems` and quickly add gems that you cannot afford during early league-start (as a reminder to buy them later)
 
