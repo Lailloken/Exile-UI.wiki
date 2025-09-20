@@ -3,15 +3,15 @@
 
   - displays poe.ninja prices by default to help you find high/low-value items at a glance
 
-  - lets you fetch current exchange-prices to help you list items at appropriate prices
+  - (PoE1) lets you fetch current exchange-prices to help you list items at appropriate prices
 
 - seamless switching between up to 5 customizable price-range filters
 
 - optional: lets you bookmark specific (sets of) items that you frequently access
 
-- optional: shows an item's price history
+- (PoE1) optional: shows an item's price history
 
-- optional: offers (bulk-)sale management to facilitate listing items
+- (PoE1) optional: offers (bulk-)sale management to facilitate listing items
 
 - press TAB while the overlay is active to toggle highlighting for currently-listed items
 <br>
@@ -28,7 +28,7 @@
 <br>
 
 ## Requirements
-- the ` inventory ` pixel-check to be set up correctly in the screen-checks section of the settings menu
+- the ` inventory ` pixel-check has to be set up correctly in the screen-checks section of the settings menu
 <br>
 
 ## User Interface & Settings
@@ -42,7 +42,7 @@
 <br>
 
 ## Initial Setup
-- **`make sure your in-game stash has at least one stash-folder`**
+- **`(PoE1) make sure your in-game stash has at least one stash-folder`**
 
   - the overlay's item-slot grid will be misaligned slightly if there aren't any folders
 
@@ -131,7 +131,7 @@
 - you can use up to 5 individual lists per stash-tab: hold CTRL or SHIFT, then press number-keys 1-5 to switch
 <br>
 
-## Bulk-Sale Management
+## (PoE1) Bulk-Sale Management
 - if the `enable bulk-sale management` setting is enabled, right-clicking an item in a tab while Stash-Ninja is active will open the panel
 
 - when first right-clicking an item, the right-most column will show the stack's market value according to poe.ninja prices
@@ -191,7 +191,7 @@
 - click `confirm` to paste the listing-string into the game's pricing UI
 <br>
 
-## Rate-Limiting
+## (PoE1) Rate-Limiting
 - as you are probably aware, there are set limits on how often/quick you can perform requests to the servers
 
 - bulk-sale management will keep track of those limits and visualize them underneath, and it will also prevent you from performing request when near or over these limits
@@ -237,7 +237,7 @@
   ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/fdd719c6-52f1-4e34-9c1c-2a32896996ec)
 <br>
 
-## Optional setting: automatic profiles based on minimum trade value
+## (PoE1) Optional setting: automatic profiles based on minimum trade value
 - there is an option to automatically configure profiles 1 to 4 based on the specified `minimum trade value (chaos),` i.e. the "I don't want to do trades under X chaos" value
 
   - the main goal is to make it easier to find (stacks of) items that meet that minimum trade value (i.e. that are worthwhile to sell)
