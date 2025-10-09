@@ -231,8 +231,6 @@
 - ` PoE1 `: use this overlay to check how to link the gems that the guide tells you to buy/take and whether the build uses specific gems more than once
 
 - ` PoE2 `: whenever you find a lvl-X uncut gem, you can check the overlay for the optimal usage
-
-- ` PoE2 `: you can omni-click (tap, not hold) uncut gems to copy a regex-string into the clipboard that can be used to highlight every gem of that type in the gemcutting window
 <br>
 
 ## (PoE2) Gem-Cutting Overlay
