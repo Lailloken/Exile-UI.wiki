@@ -1,50 +1,55 @@
 ## Initial Setup / Quick-start Guide
-- switching from v1.30 or older to v1.50+ requires a clean installation
-***
 - first, disable apps that modify the client-window (custom resolution, borderless window): this tool can also do that
 
-- then set the game-client to `windowed fullscreen` or `windowed` with a supported resolution, **`then click save`**
+- then set the game-client to **` windowed fullscreen `** or **` windowed `** with a supported resolution, **` then click save `**
 
-  - supported: `720p` / `900p` / `1080p` / `1200p` / `1440p` / `1600p` / `1800p` / `2160p` 
+  - supported: ` 720p ` / ` 900p ` / ` 1080p ` / ` 1200p ` / ` 1440p ` / ` 1600p ` / ` 1800p ` / ` 2160p ` 
 ***
-- make sure to install [AutoHotkey](https://www.autohotkey.com/) v1.1 (**`not v2`**) **and select 64-bit mode**
+- install [AutoHotkey](https://www.autohotkey.com/) v1.1 (**`not v2`**) **and select 64-bit mode**
 
   ![image](https://github.com/user-attachments/assets/8c987f67-aac4-447b-a3d4-851e90a48bc7)
 ***
 - download the [latest release](https://github.com/Lailloken/Exile-UI/archive/refs/heads/main.zip)
 
-- the downloaded file is a ZIP-file **`and needs to be extracted first`**
+- the downloaded file is a ZIP-file **` and needs to be extracted first `**
 
-  - open the file, and you'll see a folder `Exile-UI-main` inside
+  - open the file, and you'll see a folder **` Exile-UI-main `** inside
 
-  - drag the folder onto your desktop, rename it to just `Exile-UI`
+  - drag the folder onto your desktop, rename it to just **` Exile-UI `**
 
   - move the folder somewhere else (your games/apps/etc. folder): **`some people have reported issues with having the tool on the C-drive and/or having it cloud-synched via Google Drive, OneDrive, etc.`**
 ***
 - GeForce Now users: make sure you're in game and the client-window is in the correct position
 ***
-- launch `Exile UI.ahk` inside the tool folder, then ALT-TAB into the game
+- launch the **` Exile UI.ahk `** file inside the tool folder: this ![img](https://github.com/user-attachments/assets/3835d4da-bbe5-45cc-bd48-9aee368bfc93) icon should appear in the system-tray
 
-- a toolbar will appear in the top-left corner of the client  
-  ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/e65289b8-78a3-438f-8a0a-b07b7af111e9)
+- switch to the game-client, then hold down ESC to open the **` menu-widget `**:
 
-  - `cogwheel icon`: click = settings menu, long-click = drag/move the toolbar, right-click = rotate the toolbar
+  <img width="65" height="62" alt="image" src="https://github.com/user-attachments/assets/662432d4-8285-4447-a8c0-db2b0d1b65e3" />
 
-  - long-click the green button to restart the tool, long-click the red button to close it
+  - this is where you access the settings menu (cogwheel icon), and various features
+
+  - pressing ESC or moving the cursor away will close the widget again
+
+- clicking icons will open features, long-clicking them will open a sub-menu with additional options:
+
+  - example: long-clicking the cogwheel gives you the options to restart or close the tool
+
+  <img width="91" height="177" alt="image" src="https://github.com/user-attachments/assets/6861c222-4a0c-4dae-ba7a-3c6e8393cef8" />
+
+  - hover over a sub-icon and release the left mouse-button to activate the sub-option
 ***
-- in the `general` section of the settings menu, there are options to modify the client window with regards to resolution and/or window-mode
+- click the cogwheel icon to open the settings menu
 
-  - these settings will be automatically applied whenever the script is launched, or whenever the game-client is (re)started while the script is already running
+- in the **` general `** section, there are options to modify the client window with regards to resolution and/or window-mode
 
-  - it's important to set these up at the very beginning and not change them
+  - these settings will be automatically applied whenever the tool is launched, or whenever the game-client is (re)started while the tool is already running
+
+  - it's important to set these up at the very beginning and never change them
 ***
-- open the `screen-checks` section of the settings menu and go through the help tooltips on the book icon and the buttons in order to familiarize yourself with the concept of screen-checks (the script uses them here and there)
-
-  - set up the `infopanel` (PoE1 only) and `inventory` pixel-checks by following the instructions
-
 - open the `hotkeys` section of the settings menu and go through the necessary steps (depending on your in-game settings)
 
-  - in the broadest sense, the script only requires two hotkeys (default: middle mouse-button, TAB) by making use of advanced context-sensitivity
+- in the broadest sense, the tool only requires two hotkeys: the **` omni-key `** (default: CAPSLOCK) and the **` widget-key `** (default: TAB)
 <br>
 
 ## General Usage
@@ -54,10 +59,12 @@
 
 - read the help tooltips in each section to get a rough idea of how to access and set up features
 
-  - for more detailed information about the feature, use the wiki-links at the top of the section
+- for more detailed information about the feature, use the wiki-links at the top of the section
 ***
-- many features are activated via the ["omni-key"](https://github.com/Lailloken/Lailloken-UI/wiki/Omni-key) (default: middle mouse-button) and screen-checking
+- many features are activated via the ["omni-key"](https://github.com/Lailloken/Lailloken-UI/wiki/Omni-key) (default: CAPSLOCK) and screen-checking
 
-  - it is a context-sensitive hotkey that you calibrate for different situations -- instead of memorizing multiple individual hotkeys
+  - it is a context-sensitive hotkey that you calibrate for different situations, rather than memorizing multiple individual hotkeys
 
-- some features are accessed via specific buttons on the toolbar, e.g. ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/8dc7b19e-6564-43bd-9353-35d10e47ae9b)
+- some features are accessed via specific buttons on the menu-widget, for example:
+
+  <img width="183" height="129" alt="image" src="https://github.com/user-attachments/assets/eac02772-c89b-43e5-a6cc-57e5a4fbfa20" />
