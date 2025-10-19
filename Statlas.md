@@ -19,21 +19,21 @@
 <br>
 
 ## Initial Setup
-- open the settings menu by clicking the cogwheel icon on the toolbar and go to the `statlas` section
+- open the settings menu by clicking the cogwheel icon on the menu-widget and go to the `statlas` section
 
 - after enabling the feature, the ` atlas ` image-check becomes active in the `screen-checks` section
 
   - calibrate this check correctly to be able to use the Statlas feature
 
-- open the in-game atlas, hover over a map, and hold TAB to activate the overlay
+- open the in-game atlas, hover over a map, and hold down the omni-key to activate the overlay
 <br>
 
 ## General Usage
-- hover over maps on the atlas and hold ` TAB `
+- hover over maps on the atlas and hold down the ` omni-key `
 
 - scroll the mouse-wheel to adjust the zoom
 
-- hold ` D ` prior to holding ` TAB ` to open a separate window with OCR results
+- hold ` D ` prior to holding down the ` omni-key ` to open a separate window with OCR results
 
   - this can be used in case the feature misreads the text on the atlas
 
