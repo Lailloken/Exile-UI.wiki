@@ -32,15 +32,15 @@ advanced layouts currently implemented:
 <br>
 
 ## Initial Setup
-- open the settings menu by clicking the cogwheel icon on the toolbar and go to the `act-decoder` section
+- open the settings menu by clicking the cogwheel icon on the menu-widget and go to the `act-decoder` section
 
-- after enabling the feature, enter a campaign zone outside of towns and hold TAB to activate the overlay
+- after enabling the feature, enter a campaign zone outside of towns and hold down the `widget-key` to activate the overlay
 
-- press SPACE (while holding TAB) to lock the overlay so it doesn't hide when releasing TAB
+- press `SPACE` (while holding down the `widget-key`) to lock the overlay so it doesn't hide when releasing the `widget-key`
 
 - there are transparency and zoom options specifically for locked mode: adjust them to your liking
 
-  - this lets you have a small, transparent version on screen permanently and a zoomed version while holding TAB
+  - this lets you have a small, transparent version on screen permanently and a zoomed version while holding down the `widget-key`
 <br>
 
 ## General Usage
@@ -76,15 +76,15 @@ advanced layouts currently implemented:
 
 - enable the option `only show generic layouts` in the settings menu
 
-- exit town, hold TAB and then press SPACE to lock the overlay
+- exit town, hold down the `widget-key` and then press `SPACE` to lock the overlay
 ***
 **on demand:**
-- if you don't want to have the overlay on screen all the time, simply hold TAB when entering a new zone or when you don't know where to go
+- if you don't want to have the overlay on screen all the time, simply hold down the `widget-key` when entering a new zone or when you don't know where to go
 
 - can be used with either generic layouts or accurate sub-layout selection
 <br>
 
 ## General Usage: Mirroring & Rotating
-- while holding TAB, you have the option to mirror and rotate individual images to make it easier to compare and follow the layouts depicted on them
+- while holding down the `widget-key`, you have the option to mirror and rotate individual images to make it easier to compare and follow the displayed layouts
 
 - this is especially important when using the overlay in the default "sub-layout" mode, where you have to compare and match specific mini-map clues
