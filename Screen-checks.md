@@ -22,9 +22,12 @@
 
 ## Usage
 - this is where screen-checks have to be calibrated before using certain features
+
   - red highlighting indicates that setup by the user is required
 
   - this section will only show screen-checks of features that are actually enabled at the time
+
+- the help tooltips in each feature's settings section will tell you whether a certain check is required
 
 - each screen-check has an `info`, `cal`, and `test` button
 
