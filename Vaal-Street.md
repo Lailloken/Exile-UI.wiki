@@ -1,13 +1,11 @@
 
 ## Feature Overview
-- this feature is currently PoE1-exclusive
-
-| Features | PoE1 |
-|---|---|
-| quick-access calculator for custom ratios | ✔️ |
-| minor UX improvements: type-free/mouse-only usage | ✔️ |
-| optional trade logging | ✔️ |
-| optional balance tracking | ✔️ |
+| Features | PoE1 | PoE2 |
+|---|---|---|
+| quick-access calculator for custom ratios | ✔️ | ✔️ |
+| minor UX improvements: type-free/mouse-only usage | ✔️ | ✔️ |
+| optional trade logging | ✔️ | ✔️ |
+| optional balance tracking | ✔️ | ✔️ |
 <br>
 
 ## Requirements
@@ -27,11 +25,11 @@
 
 - go to the `screen-checks` section and calibrate the new `currency exchange` screen-check
 
-- in your hideout, hold ` TAB ` while the currency exchange is on screen to activate the overlay
+- in your hideout, hold down the ` omni-key ` while the currency exchange is on screen to activate the overlay
 
 - the overlay will automatically track the position of the exchange window (it moves depending on whether the inventory is open or not)
 
-  - this requires the `inventory` pixel-check to be set up correctly
+  - this requires the `inventory` pixel-check to be set up correctly in the `screen-checks` settings
 
 - hold `ALT` to temporarily hide the overlay so it doesn't block stuff (e.g. when selecting currencies)
 
