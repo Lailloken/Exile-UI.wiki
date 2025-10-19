@@ -12,30 +12,29 @@
 
 | main UI-elements and `user interaction` | screenshot |
 |---|---|
-| **list of materials & amounts:**<br>- hover over icons and `scroll` to adjust amounts<br>- hover over in-game stacks and `hold ALT` to load amounts | ![image](https://github.com/user-attachments/assets/8efbd022-9c8c-4d61-a0e4-9220a1112c18) |
+| **list of materials & amounts:**<br>- hover over icons and `scroll` to adjust amounts<br>- hover over in-game stacks and `press the omni-key` to load amounts | ![image](https://github.com/user-attachments/assets/8efbd022-9c8c-4d61-a0e4-9220a1112c18) |
 | **list of keywords in available nodes (optional):**<br>- `click`: add keyword(s) to "and" group<br>- `long-click`: add keyword(s) to "count" group<br>- `right-click`: add keyword(s) to "not" group | ![image](https://github.com/user-attachments/assets/cd2ce44f-7839-48dd-ab6c-9eea0da89102) |
 | **list of matches/results:**<br>- `click` a node to highlight it on the in-game passive tree (make sure it's open)<br>- `right-click` a node to remove it from the list | ![image](https://github.com/user-attachments/assets/d3467803-15d0-45b1-9161-5aa699829f26) |
-
-## Requirements
-- the `inventory` pixel-check has to be set up properly in the `screen-checks` section of the settings
 <br>
 
 ## Initial Setup
-- open the settings menu by clicking the cogwheel icon on the toolbar and go to the `enchant finder` section
+- open the settings menu by clicking the cogwheel icon on the menu-widget and go to the `enchant finder` section
 <br>
 
 ## General Usage
 - access your stash and open a tab containing blight oils / distilled emotions
 
-- hover over an item and hold ALT to open the interface, or click the oil/emotion button on the main toolbar
+- hover over an item and press the omni-key to open the context-menu, then click `enchant finder`
 
   ![image](https://github.com/user-attachments/assets/225d967d-bf86-47f1-a206-42c42867db75)
 
+- GeForce Now users: the feature is accessible via the menu-widget
+
 - to load/adjust the available amounts of materials:
 
-  - hover over stacks in game and hold ALT
+  - hover over stacks in game and press the omni-key while the overlay is open
 
-  - OR hover over the icons in the interface and scroll the mouse-wheel
+  - OR hover over the icons in the overlay and scroll the mouse-wheel
 
 - adjust the `upgrading/reforging` toggle to your preference
 
