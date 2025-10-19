@@ -16,7 +16,8 @@
 
 | main UI-elements & `user interaction` | screenshot | PoE2 |
 |---|---|---|
-| **toggle button on the main toolbar:**<br>- `click` to toggle the main guide-overlay<br>- `right-click` to toggle the gear tracker | ![img](https://github.com/Lailloken/Lailloken-UI/blob/main/img/GUI/leveltracker.png) | ❌ gear tracker |
+| **toggle button on the main toolbar:**<br>- `click` to toggle the main guide-overlay<br>- `right-click` to toggle the gear tracker | 
+![img](https://github.com/user-attachments/assets/e9414d77-509e-4428-92f3-808d926d7076) | ❌ gear tracker |
 | **guide panel:**<br>- step-by-step campaign instructions<br>- additional hints to navigate zones more efficiently | ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/d140d3bd-e956-45c2-a5c8-9c8278c7e1fb) | ✔️ |
 | **campaign timer (optional):**<br>- shows total time \| act # \| act time<br>- `click act #` to pause/resume<br>- `long-right-click act #` to reset the timer & guide | ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/e7b4aace-e6db-443c-a548-969a9842e6b7) | ✔️ |
 | **navigation bar:**<br>- `click < and >` to switch pages<br>- `long-click <` to reset the guide<br>- `long-click >` to fast-forward the guide to the current area<br>- `drag the white square` (top-left) to move the overlay<br>- `right-click the white square` to reset the position<br>- `long-click` the "?" to see an explanation | ![image](https://github.com/user-attachments/assets/dc16b35c-fad1-4319-9843-aa96f95301fe) | ✔️ |
@@ -32,11 +33,11 @@
 <br>
 
 ## Initial Setup
-- open the settings menu by clicking the cogwheel icon on the toolbar and go to the `act-tracker` section
+- open the settings menu by clicking the cogwheel icon on the menu-widget and go to the `act-tracker` section
 
-- after enabling the feature, this toggle button will appear in the tool's main toolbar:
+- after enabling the feature, this toggle button will appear on the menu-widget:
 
-  ![img](https://github.com/Lailloken/Lailloken-UI/blob/main/img/GUI/leveltracker.png)
+  ![img](https://github.com/user-attachments/assets/e9414d77-509e-4428-92f3-808d926d7076)
 
 - UI settings (text-size, transparency) can be changed once a guide has been imported and the guide overlay is on screen
 <br>
@@ -56,11 +57,11 @@
 
   - ` league-start `: this toggle changes the routing of the guide with regards to quests/objectives that only have to be done once per league
 
-  - ` optionals `: this toggle shows/hides optional quests/bosses/loot
+  - ` optionals `: this toggle shows/hides optional quests/bosses/loot in the guide
 
   - ` bandit ` (PoE1): this drop-down list changes the routing of the guide with regards to the act 2 bandit-quest
 
-  - ` gems ` (PoE1): this toggle shows/hides gem-quests (turn it off if you prefer buying gems before starting campaign)
+  - ` gems ` (PoE1): this toggle shows/hides gem-quests in the guide (turn it off if you prefer buying gems before starting campaign)
 
   - ` char ` (optional): enter the name of the character you will play while using this guide -- this enables level-tracking and e-exp calculations
 
@@ -98,7 +99,7 @@
 <br>
 
 ## Leveling Guide: Usage
-- after enabling and selecting a guide-slot, you can left-click the toggle-button on the main toolbar to hide/show the overlay:
+- after enabling and selecting a guide-slot, you can left-click the toggle-button on the menu-widget to hide/show the overlay:
 
   ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/e8ab6407-151c-40db-a968-2ea57cedef94)
 
@@ -118,7 +119,7 @@
 
 - each line has one or more steps that need to be completed before going to the next line
 
-  - ` PoE2 `: some steps start with "X tasks:", which means these sub-tasks can be completed simultaneously / in random order
+  - ` PoE2 `: some steps start with "X tasks:", which means these sub-tasks can be completed simultaneously or in random order
 
 - indented lines have a smaller font and they provide additional information/hints
 
@@ -128,7 +129,7 @@
 
   ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/247f4318-08e2-41fb-93d1-a1fe0bc33648)
 
-- text may sometimes be highlighted in teal, which means additional illustrations are available (viewable by holding TAB)
+- text may sometimes be highlighted in teal, which means additional illustrations are available (viewable by holding down the `widget-key`)
 
   ![image](https://github.com/user-attachments/assets/4cf6b4cc-8444-46b1-913a-3564c875c649)
 <br>
@@ -142,11 +143,11 @@
 - how to (re)start a run
   - enter the first zone or first town `(this step is important for correct CSV-logging)`
 
-  - long-right-click `act #` to reset the timer **and** the guide progress
+  - long-right-click `A#` to reset the timer **and** the guide progress
 
-  - click `act 1` to start the timer
+  - click `A1` to start the timer
 
-- there's basic CSV-logging to a `campaign runs.csv` file in the `export` folder of the script
+- there's basic CSV-logging to a `campaign runs.csv` file in the `export` folder of the tool
 
   - times are added as you transition between acts
 
@@ -154,19 +155,19 @@
 <br>
 
 ## Timer: Behavior
-- the timer runs independently of the guide or its progress, and instead uses your current location to transition between acts
+- the timer runs independently of the guide or its progress, and instead uses your current location to measure act completion
 
   - **`NOTE: the timer has to be running/ticking in order to track the current act`**
 
-  - `act #` will change to `act # + 1` whenever you enter any zone of act # + 1 (not when skipping through the guide by using the ` > ` button
+  - the act-counter in the middle will increase whenever you enter the next act for the first time (not when skipping through the guide by using the ` > ` button
 
 - there is an option to automatically pause the timer while in hideout (for trades, etc.) and resume it upon leaving again
 
-- the timer pauses while neither the PoE client nor an LLK-UI window/overlay are focused, which means ALT-TAB time will not be logged
+- the timer pauses while neither the PoE client nor an Exile UI windoware focused, which means ALT-TAB time will not be logged
 
-- it will also pause if you are AFK for 10 seconds, and it will automatically resume with the next keyboard/mouse input
+- it will also pause if you are AFK for more than 10 seconds, and it will automatically resume with the next keyboard/mouse input
 
-- starting a new session / restarting the tool will put the timer into pause-mode (grayed out), requiring you to click `act #` whenever you wish to continue
+- starting a new session / restarting the tool will put the timer into pause-mode (grayed out), requiring you to click `A#` whenever you wish to continue
 
 - the timer sees a run as completed upon entering the epilogue: the timers will pause and turn green
 <br>
@@ -192,33 +193,37 @@
 
 - it is primarily designed around twink-leveling but can be used in different ways
 
-- you can add items to this UI, and it will notify you once you have reached their level requirements: the toggle button in the toolbar will show a green number
+- you can add items to this UI, and it will notify you once you have reached their level requirements:
+
+  - the bottom-left panel of the guide overlay will show ` gear rdy `
+
+  - you can click the panel to open the gear tracker
 
 - importing a PoB will automatically add all the gems in that build to the tracker, so you don't have to do it manually
 
 - it can also be used on its own, without importing a guide/PoB-build
 
-- right-click the toggle-button to show/hide the gear-tracker panel:
+- right-click the toggle-button in the menu-widget to show/hide the gear-tracker panel:
+
   - this panel will be positioned in the center of the client-window
 
-- while the gear tracker is open, omni-clicking items will add them to the tracker
+- while the gear tracker is open, pressing the omni-key over items will add them to the tracker
+
   - equippable items will be highlighted in green
 
-  - left-click an item to highlight it in game (for vendors or stash)
+  - left-click an item to highlight it in the in-game stash (make sure it's open)
 
-  - hold right-click to remove it from the tracker
+  - long-right-click an item to remove it from the list
 
-- the tracker can be closed again by pressing ESC or right-clicking the toggle button
+- the tracker can be closed again by pressing ESC
 <br>
 
 ## PoB Gem Setups/Links
-- you have to generate a build-code in PoB and import it into one of the guide-slots by clicking the ` import ` button in the ` act-tracker ` settings
+- you have to generate a build-code in PoB or get a pobb.in-link and import it into one of the guide-slots by clicking the ` import ` button in the ` act-tracker ` settings
 
-- hold the omni-key while hovering over a gem to display an overlay that shows every skill-set from the PoB that contains that specific gem
+- hold down the omni-key over a gem to display an overlay that shows every skill-set from the PoB that contains that specific gem
 
   ![image](https://github.com/user-attachments/assets/490f5b00-ef30-4b95-ad53-7d6f4c2e5b07)
-
-  - the inventory pixel-check has to be set up correctly
 
   - ` PoE2 `: this overlay can also be accessed via uncut gems, and it will show every gem of that type included in the PoB (skill, spirit, uncut)
 
@@ -226,7 +231,7 @@
 
   - in this mode, you can drag the overlay by long-clicking a gem name (not skill-set) and you can click gem names to start an in-game search
 
-- you can hover over the individual skill-sets or press Q and E to switch back and forth and compare the gem-setups
+- you can scroll the mouse-wheel to switch back and forth between skill sets and compare the gem-setups
 
 - ` PoE1 `: use this overlay to check how to link the gems that the guide tells you to buy/take and whether the build uses specific gems more than once
 
@@ -234,7 +239,7 @@
 <br>
 
 ## (PoE2) Gem-Cutting Overlay
-- omni-clicking an uncut gem will open the in-game gem-cutting menu and a PoB gem-setup overlay
+- pressing the omni-key over an uncut gem will open the in-game gem-cutting menu and a PoB gem-setup overlay
 
   ![image](https://github.com/user-attachments/assets/934746a6-5700-4bf8-b4e0-b3b5598195b8)
 
@@ -250,52 +255,51 @@
 ## (PoE1) Notepad Gem Reminder
 - you can create a notepad tab called `gems` and quickly add gems that you cannot afford during early league-start (as a reminder to buy them later)
 
-- while that tab is open, omni-click gems to add them to the list
+- while that tab is open, press the omni-key over gems to add them to the list
 <br>
 
 ## (PoE1) Gem search-strings
-- when importing a PoB-code that contains gems, a string for the [search-strings](https://github.com/Lailloken/Lailloken-UI/wiki/Search-strings) feature will be generated and saved
+- when importing a PoB that contains gems, a string for the [search-strings](https://github.com/Lailloken/Lailloken-UI/wiki/Search-strings) feature will be generated and saved
 
   - this string highlights every gem from an imported build in the vendor window
 
-  - this is meant to be used for bulk-purchasing gems when starting a new character
+  - this is meant to be used for bulk-purchasing gems when starting a new twink-character
 
 - the `search-strings` section of the settings menu will have a new search entry for `hideout Lilly` which has to be calibrated and tested first
-<br>
-
+***
 - pressing the omni-key when Lilly's gem window is open will paste the search-string into the search-field
 
 - this search-string will highlight as many gems as possible, starting with the first vendor-tab
 
-  - if the string is longer than 250 characters, you can scroll the mouse-wheel to switch to the next string(s)
+- if the string is longer than 250 characters, you can scroll the mouse-wheel to switch to the next string(s)
 <br>
 
 ## Skill-Tree Overlay (PoB schematics)
-- importing a PoB-code enables the act-tracker to render skill-tree schematics
+- importing a PoB enables rendering passive tree schematics and overlaying them on top of the in-game tree
 
-- after setting up the ` skilltree ` image check in the ` screen-checks ` section of the settings, you can press TAB to toggle the overlay when the in-game skill-tree is on screen
+- after setting up the ` skilltree ` image check in the ` screen-checks ` section of the settings, you can press the omni-key to toggle the overlay when the in-game skill-tree is on screen
 
   ![image](https://github.com/user-attachments/assets/4ac36ac1-d501-4715-b306-63b7fba1d067)
 
   - for the time being, the overlay has to be used while the in-game tree is fully zoomed out
 
-  - pressing TAB or ESC will close it
+  - pressing the omni-key again or ESC will close it
 ***
 - hold right-click and drag the overlay across the screen and align it with the in-game tree
 
   ![image](https://github.com/user-attachments/assets/0912e6fd-faa0-4733-8171-a0c9b11f2b1f)
 
-  - after aligning, you can hold left- and right-click to drag both trees at the same time
+- after aligning, you can hold left- and right-click to drag both trees at the same time
 ***
-- press ` Q ` and ` E ` to switch between the individual skill-trees (if the PoB has more than one)
+- press ` Q ` and ` E ` (or equivalent keys on alternative layouts) to switch between the individual skill-trees (if the PoB has more than one)
 
   ![image](https://github.com/user-attachments/assets/25853f84-1d91-4b78-84df-9dfacbcd86a7)
 
-  - new nodes will be highlighted in green, respecs in red
+- new nodes will be highlighted in green, respecs in red
 
-  - the name of the current tree is displayed at the top edge of the client-area
+- the name of the current tree is displayed at the top edge of the client-area
 
-    ![image](https://github.com/user-attachments/assets/b78a5ea8-1dad-465b-8e69-14a0813da500)
+  ![image](https://github.com/user-attachments/assets/b78a5ea8-1dad-465b-8e69-14a0813da500)
 ***
 - hold number-keys ` 1 ` through ` 4 ` to show the individual ascendancy-trees
 
@@ -303,21 +307,21 @@
   |---|---|---|---|
   | ![image](https://github.com/user-attachments/assets/4eb51d84-42be-4dfb-9a12-ed531ff82fa2) | ![image](https://github.com/user-attachments/assets/ea0e1e67-0e24-4222-b80b-90bb78865b3b) | ![image](https://github.com/user-attachments/assets/43e42498-ed3e-499f-b6a1-c95276530e9b) | ![image](https://github.com/user-attachments/assets/f3ac9182-8381-48de-8e7f-58f86166ca9e) |
 
-  - the ascendancy-trees will be displayed (and the rest of the tree will be hidden) for the duration of the keypress only
+- the ascendancy-trees will be displayed (and the rest of the tree will be hidden) for the duration of the keypress only
 ***
-- hold ` W ` to display an overview-schematic of the whole tree for the duration of the keypress
+- hold ` W ` (or equivalent keys on alternative layouts) to display an overview-schematic of the whole tree for the duration of the keypress
 
   ![image](https://github.com/user-attachments/assets/23524d2c-d656-4533-a2cf-73bdb38a9d6d)
 ***
 - **`the in-game skill-tree resets its position on every relog, so the overlay has to be re-aligned every time`**
 
-  - to circumvent this inconvenience, you can press ` Middle Mouse-Button ` to center the tree's starting point (white/yellow circle) around the cursor's current position:
+- to circumvent this inconvenience, you can press ` Middle Mouse-Button ` to center the tree's starting point (white/yellow circle) around the cursor's current position:
 
-    | PoE 1 | PoE 2 |
-    |---|---|
-    | ![image](https://github.com/user-attachments/assets/3bcf77cb-bd7f-4358-8ba5-dea45ed4fdea) | ![image](https://github.com/user-attachments/assets/5a08e396-da81-4b1f-9682-77f5988f45fa) |
+  | PoE 1 | PoE 2 |
+  |---|---|
+  | ![image](https://github.com/user-attachments/assets/3bcf77cb-bd7f-4358-8ba5-dea45ed4fdea) | ![image](https://github.com/user-attachments/assets/5a08e396-da81-4b1f-9682-77f5988f45fa) |
 
-  - when opening the skill-tree after relogging, simply move the cursor to the center of the starting-circle and press ` Middle Mouse-Button `
+- when opening the skill-tree after relogging, simply move the cursor to the center of the starting-circle and press ` Middle Mouse-Button `
 <br>
 
 ## Skill-Tree Overlay (manual screen-caps): Setup
@@ -339,13 +343,18 @@
 <br>
 
 ## Skilltree Overlay (manual screen-caps): Usage
-- holding the omni-key while the in-game skilltree is open will overlay screenshots onto the client, as well as an icon-group with lab icons to the right of it  
-![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/08c61428-97b4-470e-b2ab-140c9543cb42)
-  - underneath the screenshot, there's the caption that you can add during import and a gray bar that represents how close this image is to the end of the sequence
+- holding the omni-key while the in-game skilltree is open will overlay screenshots onto the client, as well as an icon-group with lab icons to the right of it
+
+  ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/08c61428-97b4-470e-b2ab-140c9543cb42)
+
+- underneath the screenshot, there's the caption that you can add during import and a gray bar that represents how close this image is to the end of the sequence
 
   - releasing the omni-key will hide the overlay again
-  - right-clicks switch to the next image, long right-clicks to the previous one
+
+  - scroll the mouse-wheel to switch between images
+
   - the overlay will always open the image that was last viewed, and this also carries over between sessions
+
   - hovering over the lab-icons will display the corresponding ascendancy skilltree
 <br>
 
@@ -362,7 +371,7 @@
 
   - if you delete the guide-slot, the custom guide in it will also be deleted
 
-  - to re-import a custom guide, simply copy the export into clipboard and click ` import ` (the same way you'd import a PoB)
+  - to re-import a custom guide, simply copy its raw text into clipboard and click ` import ` (the same way you'd import a PoB)
 
 - the guide editor's text area is divided into multiple input-fields, and these represent the pages of the guide-overlay that will be on screen while playing:
 
@@ -386,7 +395,7 @@
 
   - the guide-overlay uses the last areaID of a page `that is not placed in an indented/hint line`
 
-- text can be highlighted by selecting a string in the editor and then clicking one of the highlight-button in the bottom-right
+- text can be highlighted by selecting a string in the editor and then clicking one of the highlight-buttons in the bottom-left
 
   - the guide-overlay automatically highlights strings orange after "kill ", e.g. "kill the_dweller_of_the_deep"
 
