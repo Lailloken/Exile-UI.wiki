@@ -12,6 +12,8 @@
 
 - the feature's accuracy depends on your calibration, so do it properly and follow the instructions if you want the feature to work properly
 
+- requires the `sanctum/sekhema floor map` screen-check to be set up properly in the `screen-checks` settings
+
 - the optional relic management requires the `inventory` pixel-check to be set up correctly in the `screen-checks` settings
 <br>
 
@@ -20,14 +22,14 @@
 
 | main UI-elements & `user interaction` | screenshot |
 |---|---|
-| **relic-management overlay:**<br>- `hold TAB` to activate it<br><br>- `right-click` relics to load/copy them<br><br>- `click` up to 2 mods on the list to highlight corresponding relics<br><br>- `right-click` mods on the list to highlight them in the locker | ![image](https://github.com/user-attachments/assets/56e6a383-8e72-4a40-aa0c-1c86bdb39968) |
-| **floor-schematic overlay:**<br>- `hold TAB` to activate it (hides on release)<br><br>- `press SPACE` to "lock" it and make it stay until ESC is pressed<br><br>- `left-click` a room to mark it as "target" and highlight available pathing<br><br>- `right-click` a room to mark it as "avoid" and highlight potential funnels<br><br>- `middle-click` a room to only show those rooms that can be reached from there (can be held down to hover back and forth between rooms) | ![image](https://github.com/user-attachments/assets/8a5dee38-ce9e-4902-850a-3e2ae4e602d8) |
+| **relic-management overlay:**<br>- `long-press the omni-key` over relics to activate it<br><br>- `right-click` relics to load/copy them<br><br>- `click` up to 2 mods on the list to highlight corresponding relics<br><br>- `right-click` mods on the list to highlight them in the locker | ![image](https://github.com/user-attachments/assets/56e6a383-8e72-4a40-aa0c-1c86bdb39968) |
+| **floor-schematic overlay:**<br>- `hold down the omni-key` to activate it (hides on release)<br><br>- `press SPACE` to "lock" it and make it stay until ESC is pressed<br><br>- `left-click` a room to mark it as "target" and highlight available pathing<br><br>- `right-click` a room to mark it as "avoid" and highlight potential funnels<br><br>- `middle-click` a room to only show those rooms that can be reached from there (can be held down to hover back and forth between rooms) | ![image](https://github.com/user-attachments/assets/8a5dee38-ce9e-4902-850a-3e2ae4e602d8) |
 | **scan & calibrate buttons:**<br>- available once the overlay is "locked"<br><br>- `left-click scan` to scan the map<br><br>- `hold right-click on scan` to display how the tool analyzed the floor-map<br><br>- `left-click calibrate XYZ` to calibrate the pixel-checks<br><br>- `hold right-click on calibrate XYZ` to delete pixel-data and start over | ![image](https://github.com/user-attachments/assets/8eb08af0-827d-4d5d-bd56-c09fa42d8d20) |
 | **optional cheat-sheet panel (PoE1):**<br>- shows room objectives on the current floor<br><br>- shows specific information for special fountains | ![image](https://github.com/user-attachments/assets/ef580105-6b53-4bee-98c7-3dde1b60d727) |
 <br>
 
 ## General Usage: Relic Management
-- whenever you start a new run and have the relic altar open, hold TAB to activate the relic overlay
+- whenever you start a new run and have the relic altar open, long-press the omni-key over relics to activate the overlay
 
 - right-click relics to load/copy them into the overlay: **`the cursor needs to be in the top-/left-most square within the relic`**
 
@@ -35,7 +37,7 @@
   |---|---|---|
   | ![image](https://github.com/user-attachments/assets/989313dd-e5c0-4a28-a2ad-e7fd5c30aee8) | ![image](https://github.com/user-attachments/assets/bd26d0ba-86eb-403f-95fa-2c59a4817240) | ![image](https://github.com/user-attachments/assets/918de484-56c8-43e6-9faa-d5a9b52bef7c) |
 
-  - relics are stored locally and carry over to future runs
+- relics are stored locally and carry over to future runs
 
 - if you replace individual relics, make sure to reload/rescan them
 
@@ -68,7 +70,7 @@
 
 - enter a **`fresh Sanctum/Trial floor`** (i.e. every single room is still accessible)
 
-- the overlay is accessed by holding TAB, and hides again on release
+- the overlay is accessed by holding down the omni-key, and hides again on release
 
   - it only works within actual Sanctum/Trial content (the entrance with Divinia/Balbala, waypoint, and stash doesn't count)
 
@@ -79,7 +81,7 @@
   | ![image](https://github.com/user-attachments/assets/0119b8b1-ca66-42bc-a25d-12d571dc3ca9) | ![image](https://github.com/user-attachments/assets/e2e3293c-6140-458c-ab49-f41fd2466088) |
 ***
 
-- the overlay can be "locked" by pressing SPACE, i.e. it won't hide when releasing TAB
+- the overlay can be "locked" by pressing SPACE, i.e. it won't hide when releasing the omni-key
 
   - pressing ESC will unlock and hide it again
 
@@ -130,7 +132,7 @@
 - **`in either case, it's good practice to do additional calibration passes to make scanning more accurate, so keep reading`**
 ***
 
-- you can hold right-click on the ` scan ` button to view how the tool analyzed the floor-map (from now on referred to as analysis-image):
+- you can long-right-click the ` scan ` button to view how the tool analyzed the floor-map (from now on referred to as analysis-image):
 
   | PoE1 | PoE2 |
   |---|---|
@@ -146,7 +148,7 @@
 - (PoE2) it's nearly impossible to get solid coloring for every path, so just try to get "as many pixels as possible"
 ***
 
-- look for paths that are "spotty" in comparison and do another calibration-pass **`on that specific path`**:
+- look for paths that are "spotty" in comparison and do another calibration-pass by snipping **`that specific path`**:
 
   ![image](https://github.com/user-attachments/assets/b1649f05-1a3e-4c1f-8c15-d03fcdbb10a6)
 
@@ -178,7 +180,7 @@
 <br>
 
 ## General Usage: Floor Planner
-- whenever you look at the Sanctum floor-map in game, hold TAB to activate the overlay
+- whenever you look at the Sanctum floor-map in game, hold down the omni-key to activate the overlay
 
   - when entering a new floor, lock the overlay by pressing SPACE so that scanning is made available
 
