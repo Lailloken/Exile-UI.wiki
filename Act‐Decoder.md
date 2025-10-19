@@ -26,7 +26,7 @@ advanced layouts currently implemented:
 
 | main UI-elements & `user interaction`  | screenshot |
 |---|---|
-| `hold TAB` in supported areas to activate the overlay | ![image](https://github.com/user-attachments/assets/809025b4-d6fb-4d11-85ef-b26ddc6ea2c2) |
+| `hold down the widget-key` in supported areas to activate the overlay | ![image](https://github.com/user-attachments/assets/809025b4-d6fb-4d11-85ef-b26ddc6ea2c2) |
 | `right-click` images to hide them and free up space<br>(e.g. layouts that don't match, or the info box at the end) | |
 | hover over the help-icon to see more options | ![image](https://github.com/Lailloken/Exile-UI/blob/main/img/GUI/help.png)
 <br>
