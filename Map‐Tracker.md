@@ -18,29 +18,27 @@
 
 | main UI-elements & `user interaction` | screenshot |
 |---|---|
-| **toggle button on the main toolbar:**<br>- `click` to open the log-viewer<br>- `right-click` to pause tracking | ![img](https://github.com/Lailloken/Lailloken-UI/blob/main/img/GUI/maptracker.png) |
-| **tracker panel:**<br>- hidden while mapping, `hold TAB` to view<br><br>1. in hideout: `drag` to move the panel, `right-click` to reset position to default<br><br>2. map-name, (tier), run-time<br>- `click` when it flashes red to update kill-tracker (optional)<br>- `long-click` when in hideout to manually log the run and "clear" the panel<br><br>3. side-content encountered in the map (optional)<br><br>4. custom notes (optional)<br>- `click` to add notes that will be logged along with the runs<br><br>5. character/build tracking (optional)<br>- `click` to see the current settings | ![image](https://github.com/user-attachments/assets/5e50ecc2-11ee-4eea-948d-d3f6aab5a4e2) |
+| **toggle button on the main toolbar:**<br>- `click` to open the log-viewer<br>- `right-click` to pause tracking | ![img](https://github.com/user-attachments/assets/430051cf-1cbb-428f-93b2-b5dd79104dfb) |
+| **tracker panel:**<br>- hidden while mapping, `hold down the widget-key` to view<br><br>1. in hideout: `drag` to move the panel, `right-click` to reset position to default<br><br>2. map-name, (tier), run-time<br>- `click` when it flashes red to update kill-tracker (optional)<br>- `long-click` when in hideout to manually log the run and "clear" the panel<br><br>3. side-content encountered in the map (optional)<br><br>4. custom notes (optional)<br>- `click` to add notes that will be logged along with the runs<br><br>5. character/build tracking (optional)<br>- `click` to see the current settings | ![image](https://github.com/user-attachments/assets/5e50ecc2-11ee-4eea-948d-d3f6aab5a4e2) |
 <br>
 
 ## Requirements
 - local client (streaming clients such as GeForce Now don't have an accessible log-file)
 
-- optional loot tracking (PoE1): `stash` image-check has to be set up correctly in the `screen-checks` section of the settings menu
+- optional loot tracking (PoE1): the `stash` image-check has to be set up correctly in the `screen-checks` section of the settings menu
 
 - optional mechanic tracking:
   - some mechanics can be tracked via dialog-lines in the client.txt, which requires the in-game option `output dialogue to chat` to be enabled (bottom of the UI tab)
 
   - other mechanics can only be tracked visually via screen-reading, which requires manual calibration for each of those mechanics
 
-- optional character/build tracking:
-
-  - specify your character's name in the `general` tab of the settings menu
+- optional character/build tracking: specify your character's name in the `general` tab of the settings menu
 <br>
 
 ## Initial Setup
 - go the `map-tracker` section of the settings menu and enable the feature
 
-- the toggle button will appear in the main toolbar, and the tracker panel on the bottom edge of the client
+- the toggle button will appear in the menu-widget, and the tracker panel on the bottom edge of the client
 <br>
 
 ## General Usage
@@ -56,7 +54,7 @@
 
 - entering a new instance will save the logged data of the previous run, and the panel will be updated with the new name, tier, and timer
 
-- the logged data will also be saved automatically when the script closes, e.g. when you close the client at the end of a session
+- the logged data will also be saved automatically when the tool closes, e.g. when you close the client at the end of a session
 
 - you can manually log the map-run and "clear" the panel by long-clicking the map-name while in a hideout
 
@@ -68,8 +66,11 @@
 <br>
 
 ## (PoE1) Loot Tracking
-- if loot tracking is enabled, ctrl-clicked items will be listed in the tracker panel when stashing items  
+- if loot tracking is enabled, ctrl-clicked items will be listed in the tracker panel when stashing items
+
   ![image](https://user-images.githubusercontent.com/61888437/198690318-48e9bdc2-05b1-4b5c-9d22-86516d02a953.png)
+
+- this feature requires the `stash` screen-check to be set up correctly in the `screen-checks` section of the settings
 
 - ctrl-clicking will track loot if these criteria are met:
 
@@ -122,26 +123,35 @@
 - you can toggle tracking for each mechanic individually by clicking their buttons in the settings menu
 
 - some mechanics can only be tracked via screen-reading, which requires manual calibration
+
   - find the specific content/mechanic in a map and open the `map-tracker` section of the settings menu
 
-  - right-click the button of said mechanic to open the snipping tool, then screen-cap a unique ui-element  
-  ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/206a6280-4baf-4514-bba5-94778e02bc75)  
+  - right-click the button of said mechanic to open the snipping tool, then screen-cap a unique ui-element
+
+  ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/206a6280-4baf-4514-bba5-94778e02bc75)
+
   ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/d2b16325-544b-4f00-bb18-24f76a1449c8)
 
   - left-click the button to enable tracking for it (it will be highlighted green)
 
-  - whenever you encounter this mechanic while mapping, hold TAB to activate screen-reading
-  - if the script finds the ui-element, the map-tracker panel will show a small icon to indicate successful tracking of the content/mechanic  
-![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/923879cd-6130-4449-a3d7-2831186e77a5)
+  - whenever you encounter this mechanic while mapping, hold down the widget-key to activate screen-reading
 
-  - **`do not use the buttons in some mechanics for calibration`** because they don't render correctly and are hard to track  
+  - if the tool finds the ui-element, the map-tracker panel will show a small icon to indicate successful tracking of the content/mechanic
+
+  ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/923879cd-6130-4449-a3d7-2831186e77a5)
+
+  - **`do not use the buttons in some mechanics for calibration`** because they don't render correctly and are hard to track
+
   ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/bcc8e27c-d2f3-4c9d-a0af-761d9e6d2e33)
 
-  - some examples of alternative ui-elements:  
-  ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/505d0abe-36cc-4b19-b22d-18dd1a2ede9f)  
+  - some examples of alternative ui-elements:
+
+  ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/505d0abe-36cc-4b19-b22d-18dd1a2ede9f)
+
   ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/ba9c99fa-666f-446a-8ef6-abc6e7deb40e)
 
 - there's also an option to show a reminder whenever you activate portal scrolls in the map
+
   - this only works when activating portals via the in-game hotkey
 
   - you also have to go to the `map-tracker` section of the settings and specify which key portal scrolls are bound to
@@ -164,7 +174,7 @@
 
   - personal notes (e.g. `RIP: didn't know boss mechanics`, kirac mod used, etc.): click into the edit-field, type in a note and press `ENTER`
 
-  - drops worth logging (e.g. div-cards, high-tier currency, etc.): omni-click (default: middle mouse-button) an item while the note panel is open to add it to the notes
+  - drops worth logging (e.g. div-cards, high-tier currency, etc.): press the omni-key over an item while the note panel is open to add it to the notes
 
   - map-device items used (fragments, scarabs, etc.): same as drops (see above), but these will be highlighted and limited according to maximum map-device slots
 
@@ -198,11 +208,11 @@
 
   - so if you have recently (re)specced your ascendancy and have not leveled up yet, the status will be out of date
 
-  - you can click the ` ascendancy (XYZ) ` label to activate the "/whois" in-game command and force the game to log your ascendancy again
+  - you can click the refresh-button to activate the "/whois" in-game command and force the game to log your ascendancy again
 
-    ![image](https://github.com/user-attachments/assets/1c461c1d-280a-43a2-a7ce-3f16fdf8f9a6)
+    <img width="374" height="26" alt="image" src="https://github.com/user-attachments/assets/585c2a63-e8c6-43c1-af87-db026b0e1723" />
 
-    ![image](https://github.com/user-attachments/assets/c9390443-f730-4f91-8fae-1a295e07ac81)
+    <img width="374" height="38" alt="image" src="https://github.com/user-attachments/assets/d8c2423b-7fb2-4e5a-9bde-a4abd6748c01" />
 ***
 - this data-set also has its own column and search-bar in the log-viewer
 
@@ -236,7 +246,7 @@
 
 - you can export logged data into csv-files: long-click `export` to save the runs that are currently loaded into the log-viewer
 
-  - the csv-files will be stored in the `export` folder within the script's install folder
+  - the csv-files will be stored in the `export` folder within the tool's install folder
 
 - some columns don't have text but simply highlighted cells to indicate stored data: click these cells to view it in a tooltip
 
