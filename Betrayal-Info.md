@@ -12,7 +12,7 @@
 | main UI-elements & `user interaction` | example |
 |---|---|
 | **syndicate overview:**<br><br>- `hover` over a name to show the reward overview<br><br>- `hold right-click` over a name to kick them out<br><br>- `hold right-click` over a division-name to kick everyone out<br><br>- `hold right-click` over "unassigned" to set everyone to unassigned | ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/b84e6bc6-5571-4a82-b1f9-597ee2c2daf8) |
-| **reward overview:**<br><br>- `hover` over a reward and press 1-3 to add highlighting, or space to reset to white<br><br>- `hold right-click` over the name to set the member to unassigned | ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/c2b18fc8-0fb6-47ce-8246-8e4fa35d2e95) |
+| **reward overview:**<br><br>- `hover` over a reward and press 1-3 to add highlighting, or space to reset to white<br><br>- `long-right-click` the name to set the member to unassigned | ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/c2b18fc8-0fb6-47ce-8246-8e4fa35d2e95) |
 <br>
 
 ## Requirements
@@ -20,7 +20,7 @@
 <br>
 
 ## General Usage
-- the syndicate overview is accessed by holding the omni-key (default: middle mouse) when the syndicate board is on screen
+- the syndicate overview is accessed by holding the omni-key when the syndicate board is on screen
 <br>
 
 ## Usage with calibration
