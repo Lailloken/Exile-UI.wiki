@@ -3,7 +3,7 @@
 
   - displays poe.ninja prices by default to help you find high/low-value items at a glance
 
-  - (PoE1) lets you fetch current exchange-prices to help you list items at appropriate prices
+  - (PoE1) lets you fetch current exchange-prices (trade site) to help you list items at appropriate prices
 
 - seamless switching between up to 5 customizable price-range filters
 
@@ -12,23 +12,18 @@
 - (PoE1) optional: shows an item's price history
 
 - (PoE1) optional: offers (bulk-)sale management to facilitate listing items
-
-- press TAB while the overlay is active to toggle highlighting for currently-listed items
 <br>
 
 ## GeForce Now Differences
 - the omni-key can't access clipboard data, so the feature is activated via a dedicated hotkey (default: F2)
 
-  - pressing the hotkey will open a selection menu of the supported stash tabs  
+  - pressing the hotkey will open a selection menu of the supported stash tabs
+
   ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/09dafa0f-23eb-425c-8639-ff580e3d5970)
 
   - click an entry to open the overlay for a specific tab
 
 - bulk-sale management can't read your stock, so it can't check if your listing is valid
-<br>
-
-## Requirements
-- the ` inventory ` pixel-check has to be set up correctly in the screen-checks section of the settings menu
 <br>
 
 ## User Interface & Settings
@@ -48,24 +43,27 @@
 
   - you can simply put a random tab (e.g. dump tab) into a folder
 
-- open the settings menu by clicking the cogwheel-icon on the main toolbar
+- open the settings menu by clicking the cogwheel-icon on the menu-widget
 
 - select `stash-ninja` on the left, then click the enable-checkbox on the right
 
-- within the game, open the tab you want to set up and long-press the omni-key (default: middle mouse-button) while hovering over an item in the tab
+- within the game, open the tab you want to set up and long-press the omni-key over an item in the tab
 
-  - as soon as the overlay is active, the settings menu should detect which tab is active  
+  - as soon as the overlay is active, the settings menu should detect which tab is active
+
   ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/693f53f7-9fd3-42b0-89f1-9e4ec0369196)
 
-  - if you want to use this features for tabs within a stash folder, you'll have to check the box shown below (the overlay has to be offset in order to align correctly)  
+  - if you want to use this features for tabs within a stash folder, you'll have to check the box shown below (the overlay has to be offset in order to align correctly)
+
   ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/b389a1f6-4512-4f66-9451-7c98f85ec724)
 
   - fine-tune the ` gap ` value on the right until all the price-tags more or less align with the in-game stash
 <br>
 
 ## Setting Up Price-Range Limits
-- near the bottom of the settings window, there are five groups of text-boxes  
-![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/50d90a51-3d12-4213-af8d-b1dce294b2fc)
+- near the bottom of the settings window, there are five groups of text-boxes
+
+  ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/50d90a51-3d12-4213-af8d-b1dce294b2fc)
 
 - the top-left box shows the profile-number (and hence the hotkey to activate the profile)
 
@@ -89,11 +87,13 @@
 ## General Usage
 - open a stash tab in game and then long-press the omni-key (default: middle mouse-button) while hovering over an item inside the stash
 
-- the overlay will open and display the profile panel below the stash  
-![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/8a951477-b0b0-43cc-ba6d-5124575560a9)
+- the overlay will open and display the profile panel below the stash
 
-  - if the tab is divided into sub-tabs, their selection-boxes will be highlighted by additional overlay-buttons  
-  ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/52c4062c-ed96-4fec-964a-b21b39cdc6dc)
+  ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/8a951477-b0b0-43cc-ba6d-5124575560a9)
+
+  - if the tab is divided into sub-tabs, their selection-boxes will be highlighted by additional overlay-buttons
+
+    ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/52c4062c-ed96-4fec-964a-b21b39cdc6dc)
 
   - if you click a button to switch sub-tabs in game, the stash-ninja overlay will also switch accordingly
 
@@ -179,6 +179,7 @@
   - the second stock-column can be used to identify how individuals with large stock are pricing their items and what kind of "bulk-tax" they take (if any)
 ***
 - you can hover over the confirm-button or the X and Y values in the `sell X for Y` columns and scroll the mouse-wheel to adjust stack-size and final price according to the price-point
+
   | ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/0ce7254b-1516-410b-8b9b-3df6e9165b92) | ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/f66ef543-1447-450d-9b55-8e1d60ae6763) |
   |---|---|
 
@@ -225,6 +226,7 @@
   ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/c6e92ce9-7eeb-4ff6-ba83-c0727d67aa69)
 
 - when scrolling to adjust bulk-size, the market value column might turn yellow to indicate that the final price will be rounded (if the chosen price multiplied by the bulk-size doesn't equal an even number)
+
   | ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/f24c0ad5-607d-4f04-915f-e31341b48ae8) | ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/0e2f5aab-7bdc-4f50-96a6-bc51b12ec551) | ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/d5d65336-330c-476d-9938-fbce4bee912f) |
   |---|---|---|
 
