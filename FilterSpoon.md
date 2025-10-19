@@ -1,3 +1,4 @@
+# Currently disabled
 ## Feature Overview
 - experimental interface to modify a FilterBlade lootfilter and apply changes on the fly
 
