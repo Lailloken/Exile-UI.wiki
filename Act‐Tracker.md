@@ -16,8 +16,7 @@
 
 | main UI-elements & `user interaction` | screenshot | PoE2 |
 |---|---|---|
-| **toggle button on the main toolbar:**<br>- `click` to toggle the main guide-overlay<br>- `right-click` to toggle the gear tracker | 
-![img](https://github.com/user-attachments/assets/e9414d77-509e-4428-92f3-808d926d7076) | ❌ gear tracker |
+| **toggle button on the main toolbar:**<br>- `click` to toggle the main guide-overlay<br>- `right-click` to toggle the gear tracker | ![img](https://github.com/user-attachments/assets/e9414d77-509e-4428-92f3-808d926d7076) | ❌ gear tracker |
 | **guide panel:**<br>- step-by-step campaign instructions<br>- additional hints to navigate zones more efficiently | ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/d140d3bd-e956-45c2-a5c8-9c8278c7e1fb) | ✔️ |
 | **campaign timer (optional):**<br>- shows total time \| act # \| act time<br>- `click act #` to pause/resume<br>- `long-right-click act #` to reset the timer & guide | ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/e7b4aace-e6db-443c-a548-969a9842e6b7) | ✔️ |
 | **navigation bar:**<br>- `click < and >` to switch pages<br>- `long-click <` to reset the guide<br>- `long-click >` to fast-forward the guide to the current area<br>- `drag the white square` (top-left) to move the overlay<br>- `right-click the white square` to reset the position<br>- `long-click` the "?" to see an explanation | ![image](https://github.com/user-attachments/assets/dc16b35c-fad1-4319-9843-aa96f95301fe) | ✔️ |
