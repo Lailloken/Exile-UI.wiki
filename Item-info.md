@@ -14,8 +14,6 @@
 <br>
 
 ## Requirements
-- the ` inventory ` pixel-check has to be set up correctly in the screen-checks section of the settings menu
-
 - for users with non-standard in-game keybinds: go to the ` hotkeys ` section in the settings menu and do the required configuration
 <br>
 
@@ -38,15 +36,13 @@
 <br>
 
 ## General Usage
-- hover over a supported item and long-press the omni-key (default: middle mouse-button) to open the item-info tooltip
+- hover over a supported item and long-press the omni-key to open the item-info tooltip
 
-  - there is an alternative option to activate it by holding ALT over an item
-
-- pressing ESC or clicking into the game will close the tooltip
-
-  - in ALT-mode: releasing ALT will automatically close the tooltip
+- pressing ESC or clicking into the game will close the tooltip 
 
 - if the tooltip is already open, a normal press of the omni-key is enough to open the tooltip for the next item (to make it easier to cycle between multiple items)
+
+- optional ` hold ` setting: alternatively, the tooltip can be set to only show for the duration of the keypress (i.e. close automatically on key release)
 <br>
 
 ## Colors
@@ -104,6 +100,8 @@
 
 ## Shift-click Activation
 - the settings menu has an option to automatically refresh the tooltip while applying currency/crafting items
+
+- this requires the ` inventory ` pixel-check to be set up correctly in the ` screen-checks ` section of the settings
 
 - how to use:
 
