@@ -23,7 +23,7 @@
 ***
 - launch the **` Exile UI.ahk `** file inside the tool folder: this ![img](https://github.com/user-attachments/assets/3835d4da-bbe5-45cc-bd48-9aee368bfc93) icon should appear in the system-tray
 
-- switch to the game-client, then hold down ESC to open the **` menu-widget `**:
+- switch to the game-client, then hold down ESC or tap F2 (v1.60.3+) to open the **` menu-widget `**:
 
   <img width="65" height="62" alt="image" src="https://github.com/user-attachments/assets/662432d4-8285-4447-a8c0-db2b0d1b65e3" />
 
