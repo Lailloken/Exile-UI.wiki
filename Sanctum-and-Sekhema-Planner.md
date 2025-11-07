@@ -101,6 +101,8 @@
     |---|---|
     | ![image](https://github.com/user-attachments/assets/6fb892d9-b7ee-4d59-97fe-63750a22038e) | ![image](https://github.com/user-attachments/assets/5b0b3603-e414-437d-a93a-1de217f1a18b) |
 
+- confirm the snippet by pressing ` SPACE `
+
 - if successful, the `calibrate paths` button should no longer be highlighted red
 ***
 
