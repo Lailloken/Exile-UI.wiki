@@ -1,4 +1,3 @@
-
 ## Feature Overview
 | Features | PoE1 | PoE2 |
 |---|---|---|
