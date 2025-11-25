@@ -72,7 +72,7 @@
 
 - the guide will skip gem-quests that don't have relevant rewards for the imported build
 
-  - this removes a few cases of backtracking to town and reduces unnecessary NPC-interactions, e.g. early A1 (`league-start off`):
+  - this removes a few cases of backtracking to town and reduces unnecessary NPC-interactions, e.g. early A1 (`league-start on`):
 
     | before | after |
     |---|---|
