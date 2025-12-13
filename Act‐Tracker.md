@@ -180,6 +180,8 @@
 
   - ` PoE2 `: the exact exp-formula is currently unknown, so it will only show whether you're over/under-leveled
 
+    - `green`: 100% exp, `yellow`: right on the edge of receiving a penalty, `orange`: under/overleveled by 1, `red`: under/overleveled by 2
+
   - you have to specify your character's name in the specific guide-slot first
 
   - keep an eye on this if you want to avoid over-leveling/pacing
