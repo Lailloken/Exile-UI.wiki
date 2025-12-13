@@ -3,20 +3,8 @@
 |---|---|---|
 | customizable overlay with basic campaign layouts | ✔️ | ✔️ |
 | support for layout mirroring and rotating | ✔️ | ✔️ |
-| advanced, flow-chart based overlay with more accurate layouts | ✔️ | ✔️ |
-
-advanced layouts currently implemented:  
-- PoE1
-
-  - act 1: the coast, mud flats, flooded depths, the climb, lower & upper prison, ship graveyard
-
-  - act 2: crypt level 1, chamber of sins level 2
-
-- PoE2
-
-  - act 1: clearfell, the red vale, mausoleum of the praetor, ogham village, manor ramparts, ogham manor
-
-  - act 3: apex of filth
+| advanced, flow-chart based overlay with more accurate layouts (for specific zones) | ✔️ | ✔️ |
+| sample layouts for every zone | ❌ | ✔️ |
 
 **`NOTE: accuracy of layout images can vary from patch to patch, so use them as rough guides -- not mini-map replacements`**
 <br>
@@ -34,6 +22,8 @@ advanced layouts currently implemented:
 ## Initial Setup
 - open the settings menu by clicking the cogwheel icon on the menu-widget and go to the `act-decoder` section
 
+- `PoE2`: to improve WASD-compatibility, it is recommended to bind the feature to an alternative hotkey, e.g. a thumb-button on the mouse
+
 - after enabling the feature, enter a campaign zone outside of towns and hold down the `widget-key` to activate the overlay
 
 - press `SPACE` (while holding down the `widget-key`) to lock the overlay so it doesn't hide when releasing the `widget-key`
@@ -46,13 +36,13 @@ advanced layouts currently implemented:
 ## General Usage
 - the overlay can be used in different ways:
 
-  - sub-layouts (default, only in supported areas): use very accurate layout images, compare the mini-map with different possible layouts and pick matching ones
+  - decoded layouts (default, only in supported areas): use very accurate layout images, compare the mini-map with different possible layouts and pick matching ones
 
   - zero input: only use generic/basic layout images, have the overlay on screen permanently
 
-  - on demand: only activate the overlay when you need to, either with generic or accurate layouts
+  - on demand: only activate the overlay when you need to, either with generic or decoded layouts
 ***
-**sub-layouts (default, only works in supported areas):**  
+**decoded layouts (default, only works in supported areas):**  
 ![image](https://github.com/user-attachments/assets/2d5296cc-cb56-48e6-bca4-2da78f3cafb0)
 
 - the overlay will show you images with white borders, which indicates that you can pick specific sub-layouts
