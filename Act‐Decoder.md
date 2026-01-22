@@ -8,14 +8,14 @@
 
 **`NOTE: accuracy of layout images can vary from patch to patch, so use them as rough guides -- not mini-map replacements`**
 <br>
+<br>
 
 ## User Interface & Settings
 - this feature has its own section in the settings menu, with UI and sub-feature settings
 
 | main UI-elements & `user interaction`  | screenshot |
 |---|---|
-| `hold down the widget-key` in supported areas to activate the overlay | ![image](https://github.com/user-attachments/assets/809025b4-d6fb-4d11-85ef-b26ddc6ea2c2) |
-| `right-click` images to hide them and free up space<br>(e.g. layouts that don't match, or the info box at the end) | |
+| `hold down the widget-key` in supported areas to activate the overlay | ![img](https://github.com/user-attachments/assets/5698a4ed-51a9-4445-b8e5-31dc687266cf) |
 | hover over the help-icon to see more options | ![image](https://github.com/Lailloken/Exile-UI/blob/main/img/GUI/help.png)
 <br>
 
@@ -43,7 +43,7 @@
   - on demand: only activate the overlay when you need to, either with generic or decoded layouts
 ***
 **decoded layouts (default, only works in supported areas):**  
-![image](https://github.com/user-attachments/assets/2d5296cc-cb56-48e6-bca4-2da78f3cafb0)
+![img](https://github.com/user-attachments/assets/5698a4ed-51a9-4445-b8e5-31dc687266cf)
 
 - the overlay will show you images with white borders, which indicates that you can pick specific sub-layouts
 
@@ -51,11 +51,11 @@
 
 - compare the current mini-map with those images and find whichever layout matches your area
 
-  - right-click images that don't match in order to discard and hide them (process of elimination): only two picks will be displayed at a time, so make sure to discard in order to see all of them
+  - if there aren't any matches, press 3 to show the next set of clues (process of elimination): only two picks will be displayed at a time, so make sure to discard in order to see all of them
 
-  - click images that match in order to display the full layout image
+  - click images that match (or press the corresponding number-key) in order to display the full layout image
 
-- clicking a matching sub-layout will load the full layout, discarding every sub-layout will load generic/basic layouts as a fallback (or fully reset the selection if none are available):
+- selecting a matching sub-layout will load the full layout, discarding every sub-layout will load generic/basic layouts as a fallback (or fully reset the selection if none are available):
 
   | full layout | generic fallback |
   |---|---|
