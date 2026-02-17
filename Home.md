@@ -23,13 +23,15 @@
 ***
 - launch the **` Exile UI.ahk `** file inside the tool folder: this ![img](https://github.com/user-attachments/assets/3835d4da-bbe5-45cc-bd48-9aee368bfc93) icon should appear in the system-tray
 
-- switch to the game-client, then hold down ESC or tap F2 (v1.60.3+) to open the **` menu-widget `**:
+- switch to the game-client, then hold down ESC to open the **` menu-widget `**:
 
   <img width="65" height="62" alt="image" src="https://github.com/user-attachments/assets/662432d4-8285-4447-a8c0-db2b0d1b65e3" />
 
   - this is where you access the settings menu (cogwheel icon), and various features
 
   - pressing ESC or moving the cursor away will close the widget again
+
+  - **`there is an incompatibility that causes long-presses of ESC to not work correctly: in that case, right-click the tray icon, click "settings" and bind the "menu widget (alt. key)" in the "hotkeys" section`**
 
 - clicking icons will open features, long-clicking them will open a sub-menu with additional options:
 
