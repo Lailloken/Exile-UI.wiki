@@ -65,7 +65,7 @@
 ***
 - many features are activated via the ["omni-key"](https://github.com/Lailloken/Lailloken-UI/wiki/Omni-key) (default: CAPSLOCK) and screen-checking
 
-  - it is a context-sensitive hotkey that you calibrate for different situations, rather than memorizing multiple individual hotkeys
+  - it is a context-sensitive hotkey that you calibrate for different situations, rather than binding and memorizing multiple individual hotkeys
 
 - some features are accessed via specific buttons on the menu-widget, for example:
 
