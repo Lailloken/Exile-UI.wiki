@@ -15,7 +15,8 @@
 
 | main UI-elements & `user interaction`  | screenshot |
 |---|---|
-| `hold down the widget-key` in supported areas to activate the overlay | ![img](https://github.com/user-attachments/assets/5698a4ed-51a9-4445-b8e5-31dc687266cf) |
+| - `hold down the widget-key` in supported areas to activate the overlay<br><br>- press ` SPACE ` to lock the overlay so it doesn't hide when releasing the widget-key | ![img](https://github.com/user-attachments/assets/5698a4ed-51a9-4445-b8e5-31dc687266cf) |
+| `hold down ALT` to temporarily hide the locked overlay | |
 | hover over the help-icon to see more information | ![image](https://github.com/Lailloken/Exile-UI/blob/main/img/GUI/help.png)
 <br>
 
