@@ -31,7 +31,11 @@
 
   - pressing ESC or moving the cursor away will close the widget again
 
-  - **`there is an incompatibility that causes long-presses of ESC to not work correctly: in that case, right-click the tray icon, click "settings" and bind the "menu widget (alt. key)" in the "hotkeys" section`**
+- **`there is an incompatibility that causes long-presses of ESC to not work correctly`**
+
+  - for some users, running the tool as administrator fixes this
+
+  - otherwise, right-click the tray icon, click "settings" and bind the "menu widget (alt. key)" in the "hotkeys" section
 
 - clicking icons will open features, long-clicking them will open a sub-menu with additional options:
 
