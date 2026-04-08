@@ -6,7 +6,7 @@
 | advanced, flow-chart based overlay with more accurate layouts (for specific zones) | ✔️ | ✔️ |
 | sample layouts for every zone | ✔️ | ✔️ |
 
-**`NOTE: accuracy of PoE2 layout images can vary from patch to patch, so use them as rough guides -- not mini-map replacements`**
+**`NOTE: PoE2 league-launches sometimes introduce new layouts, so keep that in mind when you cannot match indicators the overlay is displaying`**
 <br>
 <br>
 
@@ -15,7 +15,7 @@
 
 | main UI-elements & `user interaction`  | screenshot |
 |---|---|
-| - `hold down the widget-key` in supported areas to activate the overlay<br><br>- press ` SPACE ` to lock the overlay so it doesn't hide when releasing the widget-key | ![img](https://github.com/user-attachments/assets/5698a4ed-51a9-4445-b8e5-31dc687266cf) |
+| - `hold down the widget-key` in supported areas to activate the overlay<br><br>- press ` ALT ` to lock the overlay so it doesn't hide when you release the widget-key | ![img](https://github.com/user-attachments/assets/5698a4ed-51a9-4445-b8e5-31dc687266cf) |
 | `hold down ALT` to temporarily hide the locked overlay | |
 | hover over the help-icon to see more information | ![image](https://github.com/Lailloken/Exile-UI/blob/main/img/GUI/help.png)
 <br>
@@ -27,7 +27,7 @@
 
 - after enabling the feature, enter a campaign zone outside of towns and hold down the `widget-key` to activate the overlay
 
-- press `SPACE` (while holding down the `widget-key`) to lock the overlay so it doesn't hide when releasing the `widget-key`
+- press `ALT` (while holding down the `widget-key`) to lock the overlay so it doesn't hide when you release the `widget-key`
 
 - there are transparency and zoom options specifically for locked mode: adjust them to your liking
 
@@ -35,22 +35,22 @@
 <br>
 
 ## General Usage
-- enter the first/next campaign zone that is not a town, hold down the `widget key` to activate the overlay, then press `SPACE` to lock it
+- enter the first/next campaign zone that is not a town, hold down the `widget key` to activate the overlay, then press `ALT` to lock it
 
 - when entering a new zone, the overlay will show one of three types of layouts: `decoded` (white borders), `sample` (orange borders), `divided`
-
+***
 - if the shown images have `white borders`, that means you have to find and match specific mini-map clues/indicators
 
   - compare the current mini-map with those images and find whichever layout matches your area
 
-  - if there aren't any matches, press 3 to show the next set of clues (process of elimination): only two picks will be displayed at a time, so make sure to discard in order to see all of them
+  - if there aren't any matches, `press 3` to show the next set of clues (process of elimination): only two picks will be displayed at a time, so make sure to discard in order to see all of them
 
   - click images that match (or press the corresponding number-key) in order to display the full layout image(s)
 
   | layout clues/indicators | full layouts |
   |---|---|
   | ![img](https://github.com/user-attachments/assets/ab27c4ca-bc3c-49f3-a20e-b96dba2ef9da) | ![img](https://github.com/user-attachments/assets/a2f4bc38-442e-403d-ba6e-0781e6888f0b) |
-
+***
 - if the shown images have `orange borders`, that means they are non-conclusive examples of what the zone may look like
 
   - these are mostly hand-picked to highlight different possible shapes, orientations, or quest-item placements
@@ -58,7 +58,7 @@
   - it's possible that one of these images matches the zone you're currently in, in which case you can follow it 1:1
 
   - otherwise, you'll have to deduce certain characteristics yourself, e.g. whether exits/quest-items always appear along the edge
-
+***
 - in certain zones, the info box might contain instructions to "(re)select the layout when you reach XYZ"
 
   - this means the zone is too large to be displayed properly and instead is `divided` into multiple parts
