@@ -4,7 +4,7 @@
 - create context-menus for every single search-field in the game
 - simple search-strings: simply paste a saved string into the search-field
 - advanced search-strings: switch between multiple sub-strings via scrolling
-- comes with strings for beast-crafting flasks by default
+- PoE1: includes strings for beast-crafting flasks by default
 <br>
 
 ## User Interface & Settings
@@ -16,6 +16,14 @@
   - scroll-wheel: switches between sub-strings, or modifies a number (if a search has been set up this way)
 
 - this feature has its own section in the settings menu where all searches are listed and new ones can be added
+<br>
+
+## Setup: Single Use-Case
+- if you only use one type of string (e.g. vendor), you can skip screen-checks calibration by using the "universal search-strings" feature
+
+- instead of using the omni-key and letting the tool figure out the use-case, you use a separate hotkey that always uses the same string(s)
+
+- setting up the string(s) is explained in the sections below (just skip the steps that involve calibrations)
 <br>
 
 ## Setup: Simple Searches
