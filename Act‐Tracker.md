@@ -38,7 +38,7 @@
 
   ![img](https://github.com/user-attachments/assets/e9414d77-509e-4428-92f3-808d926d7076)
 
-- UI settings (text-size, transparency) can be changed once a guide has been imported and the guide overlay is on screen
+- UI settings (text-size, transparency) can be changed once a guide has been set up and the guide overlay is on screen
 <br>
 
 ## Setting up the Guide
@@ -60,11 +60,11 @@
 
   - ` bandit ` (PoE1): this drop-down list changes the routing of the guide with regards to the act 2 bandit-quest
 
-  - ` gems ` (PoE1): this toggle shows/hides gem-quests in the guide (turn it off if you prefer buying gems before starting campaign)
+  - ` gem-quests ` (PoE1): this toggle shows/hides gem-quests in the guide (turn it off if you prefer buying gems before starting campaign)
 
   - ` char ` (optional): enter the name of the character you will play while using this guide -- this enables level-tracking and e-exp calculations
 
-  - ` build ` (optional): enter the name/description of the build you will play -- this makes it easier to manage multiple guide slots
+  - ` info ` (optional): enter the name/description of the build you will play -- this makes it easier to manage multiple guide slots
 <br>
 
 ## (PoE1) Leveling Guide: Routing
@@ -78,7 +78,9 @@
     |---|---|
     | ![image](https://github.com/user-attachments/assets/7effe385-3f18-4d70-829b-fb8f1d55dedd) | ![image](https://github.com/user-attachments/assets/6478d4ee-e186-4716-bb0d-46c976509c19) |
 
-- if the ` gems ` toggle is set to OFF, the guide will skip gem-quests altogether, even if they have relevant rewards for the imported build
+  - if you still want to hand in these quests, enable the `gem-quests` toggle (without imported PoB) or ` all ` toggle (with imported PoB)
+
+- if the ` gem-quests ` toggle is set to OFF, the guide will skip gem-quests altogether, even if they have relevant rewards for the imported build
 
 - if an NPC has multiple quests and only later ones are relevant for your build, one or more ⏩ icons will be displayed when handing in relevant quests (to avoid confusion about mismatched rewards)
 
@@ -86,27 +88,31 @@
 <br>
 
 ## (PoE1) Leveling Guide: Gem-Pickup Configurator
-- right-clicking the ` gems ` toggle in the settings menu will open a gem-pickup configurator
+- right-clicking the ` gem-quests ` toggle in the settings menu will open a gem-pickup configurator
 
-  ![image](https://github.com/user-attachments/assets/214ee931-986b-4c08-b76a-cd0b899603df)
+  ![img](https://github.com/user-attachments/assets/0f4527e5-691b-4af5-92d4-e9fc80f5bb6a)
 
 - this can be used to adjust when and/or whether certain gems from the imported build should be picked up during campaign
 
 - use this to move specific gems that you only need later on so that you don't waste early currency
 
+- gems are underlined if their first pickup is the A3 library quest
+
+  - if you want to skip the quest, you have to move these gems to a later act
+
 - this can also be used to skip specific gems altogether (if you are already muling them with a different character, or buying high-quality/alternate versions beforehand)
 <br>
 
 ## Leveling Guide: Usage
-- after enabling and selecting a guide-slot, you can left-click the toggle-button on the menu-widget to hide/show the overlay:
+- after enabling and selecting a guide-slot, open the menu-widget and click the guide-button to hide/show the overlay:
 
   ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/e8ab6407-151c-40db-a968-2ea57cedef94)
 
 - by default, it will be placed at the bottom edge of the client
 
-  - you can reposition it by dragging the small white square, or reset it by right-clicking the square
+- you can reposition it by dragging the small white square, or reset it by right-clicking the square
 
-    ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/72574253-29c0-4871-a7bc-3d886cacc76f)
+  ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/72574253-29c0-4871-a7bc-3d886cacc76f)
 
 - it generally does not block clicks, except for the `<` and `>` buttons
 ***
@@ -160,9 +166,9 @@
 
   - the act-counter in the middle will increase whenever you enter the next act for the first time (not when skipping through the guide by using the ` > ` button
 
-- there is an option to automatically pause the timer while in hideout (for trades, etc.) and resume it upon leaving again
+- there is an option to automatically pause the timer while in hideout and resume it upon leaving again
 
-- the timer pauses while neither the PoE client nor an Exile UI windoware focused, which means ALT-TAB time will not be logged
+- the timer pauses while neither the PoE client nor an Exile UI window are focused, which means ALT-TAB time will not be logged
 
 - it will also pause if you are AFK for more than 10 seconds, and it will automatically resume with the next keyboard/mouse input
 
