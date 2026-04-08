@@ -124,9 +124,9 @@
 
 - click item-names on the list to highlight the corresponding item in game, long-click them to mark them as ` sold ` and hide them, long-right-click them to remove them (e.g. if you want to vendor it because it hasn't sold)
 
-  - **`marking an item as "sold" doesn't currently have any further use other than hiding it on the list and saving the item-info. A more elaborate log-viewer is planned for the (near) future`**
+  - marking an item as "sold" removes it from the list and adds it to the permanent trade log
 
-  - it's possible to automate marking as "sold" via the API, but this is something for the (near) future
+  - if there are any items in the trade log, an `open logs` button will appear in the top-right corner
 <br>
 
 ## Vaal Street: Async Trade (Buying Items)
@@ -140,4 +140,4 @@
 
 - you can long-right-click items on the list to permanently remove them
 
-- **`this part of async trading doesn't have any more functionality yet. A more elaborate log-viewer is planned for the (near) future`**
+- this list serves as a short overview of sold items -- for more detailed information, click the `open logs` button in the top-right corner
