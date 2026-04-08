@@ -9,8 +9,7 @@
 | optional: shows quality and iron rune scaling<br>for weapons and defense items | ❌ | ✔️ |
 | optional: additional base info | ✔️ | ✔️ |
 | optional: compares found item to equipped ones | ✔️ | ❌ |
-| optional: required ilvl of each mod | ✔️ | ✔️ |
-| optional: rebindable to ALT to behave like the in-game tooltip | ✔️ | ✔️ |
+| optional: required ilvl of each mod | temporarily disabled | ✔️ |
 <br>
 
 ## Requirements
