@@ -122,6 +122,10 @@
 
 - if you use "quick repricing" on an item you're currently tracking, the panel will also show its price history
 
+  ![img](https://github.com/user-attachments/assets/4c313ac7-b227-4e6d-87f5-b4a4cc27f920)
+
+  - it shows how much the price has changed, how long the item has been listed, and how it was listed at specific prices
+
 - click item-names on the list to highlight the corresponding item in game, long-click them to mark them as ` sold ` and hide them, long-right-click them to remove them (e.g. if you want to vendor it because it hasn't sold)
 
   - marking an item as "sold" removes it from the list and adds it to the permanent trade log
