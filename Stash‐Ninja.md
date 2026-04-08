@@ -1,27 +1,21 @@
 ## Feature Overview
-- overlays item-prices onto the grid of every fixed-structure stash tab
-
-  - displays poe.ninja prices by default to help you find high/low-value items at a glance
-
-  - (PoE1) lets you fetch current exchange-prices (trade site) to help you list items at appropriate prices
+- overlays poe.ninja prices onto the grid of every fixed-structure stash tab to help you find high/low-value items at a glance
 
 - seamless switching between up to 5 customizable price-range filters
 
 - optional: lets you bookmark specific (sets of) items that you frequently access
 
-- (PoE1) optional: shows an item's price history
+- optional: shows an item's price history for the past week
 <br>
 
 ## GeForce Now Differences
 - the omni-key can't access clipboard data, so the feature is activated via a dedicated hotkey (default: F2)
 
-  - pressing the hotkey will open a selection menu of the supported stash tabs
+- pressing the hotkey will open a selection menu of the supported stash tabs
 
   ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/09dafa0f-23eb-425c-8639-ff580e3d5970)
 
-  - click an entry to open the overlay for a specific tab
-
-- bulk-sale management can't read your stock, so it can't check if your listing is valid
+- click an entry to open the overlay for a specific tab
 <br>
 
 ## User Interface & Settings
@@ -58,13 +52,19 @@
 <br>
 
 ## Setting Up Price-Range Limits
-- near the bottom of the settings window, there are five groups of text-boxes
+- while the overlay is active, there are five groups of text-boxes near the bottom of the settings
 
   ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/50d90a51-3d12-4213-af8d-b1dce294b2fc)
 
+  - this is where you can set up price profiles for each type of stash tab
+
+- there's also an option to use a single set of profiles/limits that applies to every type of stash tab instead
+
+  ![img](https://github.com/user-attachments/assets/3e70bfd5-dc0f-47fb-8970-e3b44eae09af)
+
 - the top-left box shows the profile-number (and hence the hotkey to activate the profile)
 
-- the bot-left box specifies which values to show (` C `, ` E `, ` D `, ` % `), i.e. chaos, exalt, divine, or last week's price-change
+- the bot-left box specifies which price/unit to show (` C `, ` E `, ` D `, ` % `), i.e. chaos, exalt, divine, or last week's price-change
 
   - leaving this blank will disable the profile entirely
 
@@ -103,10 +103,6 @@
 - hovering over an item that is highlighted by the overlay will display a panel with currency-equivalent prices
 
   ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/663b426c-7e00-469f-bb87-31bb44ebb552)
-
-- shift/right-clicking stacks to split/price them will temporarily hide the overlay **`until you press ENTER or ESC`**
-
-  - **`it is important to avoid using the in-game cancel/confirm buttons when splitting/pricing`**
 <br>
 
 ## Bookmarking
