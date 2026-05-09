@@ -3,11 +3,11 @@
 ## Feature Overview
 | Features | PoE1 | PoE2 |
 |---|---|---|
-| quick-access "in-client" lootfilter editor* | ✔️ | soon™ |
-| rule-matching on hovering over items | ✔️ | soon™ |
-| built-in "browser" to navigate the whole filter | ✔️ | soon™ |
-| various style and economy features | ✔️ | soon™ |
-| uses the online filters on your account (teal filters in-game) | ✔️ | soon™ |
+| quick-access "in-client" lootfilter editor* | ✔️ | ✔️ |
+| rule-matching on hovering over items | ✔️ | ✔️ |
+| built-in "browser" to navigate the whole filter | ✔️ | ✔️ |
+| various style and economy features | ✔️ | ✔️ |
+| uses the online filters on your account (teal filters in-game) | ✔️ | ✔️ |
 
 *specifically built for NeverSink/FilterBlade filters, may (not) work with different filters
 <br>
