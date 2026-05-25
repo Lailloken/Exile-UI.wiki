@@ -21,7 +21,10 @@
 ***
 - GeForce Now users: make sure you're in game and the client-window is in the correct position
 ***
-- launch the **` Exile UI.ahk `** file inside the tool folder: this ![img](https://github.com/user-attachments/assets/3835d4da-bbe5-45cc-bd48-9aee368bfc93) icon should appear in the system-tray
+- launch the **` Exile UI.ahk `** file inside the tool folder: this icon should appear in the system-tray
+
+  ![img](https://github.com/user-attachments/assets/4031c975-7a96-4f72-9299-60d1054c9251)
+
 
 - switch to the game-client, then hold down ESC to open the **` menu-widget `**:
 
