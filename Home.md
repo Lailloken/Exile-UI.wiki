@@ -25,6 +25,7 @@
 
   ![img](https://github.com/user-attachments/assets/4031c975-7a96-4f72-9299-60d1054c9251)
 
+- **`if you're in the queue during league-start, skip the part about pressing ESC`**
 
 - switch to the game-client, then hold down ESC to open the **` menu-widget `**:
 
