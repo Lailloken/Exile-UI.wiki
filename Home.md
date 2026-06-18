@@ -39,7 +39,7 @@
 
   - for some users, running the tool as administrator fixes this
 
-  - otherwise, right-click the tray icon, click "settings" and bind the "menu widget (alt. key)" in the "hotkeys" section
+  - otherwise, right-click the tray icon, click "settings" and bind the "menu widget" in the "hotkeys" section
 
 - clicking icons will open features, long-clicking them will open a sub-menu with additional options:
 
