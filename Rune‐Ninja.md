@@ -26,7 +26,7 @@
 ## General Setup
 - open the settings menu, go to the `rune-ninja` section, and enable the feature
 
-- make sure the correct league and input-method are selected
+- make sure the correct league is selected, and also select your input-method in the `game-client` tab of the settings menu
 
 - go to the `screen-checks` section and calibrate the new `runeshaping` screen-check
 
