@@ -10,7 +10,7 @@
 <br>
 
 ## Requirements
-- this feature uses screen-reading built into Windows and requires English being installed as a (secondary) language
+- this feature uses screen-reading built into Windows and requires English as a (secondary) system language
 
 - you have to specify which key `toggle highlighting` is bound to in game (default: Z)
 
