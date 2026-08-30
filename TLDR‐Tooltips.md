@@ -26,57 +26,52 @@
 
 | main UI-elements & `user interaction` | screenshot |
 |---|---|
-| **scan area:**<br>- `hold the hotkey` to see a visualization of the screen-area that will be scanned<br><br>- `scroll the mouse-wheel` to resize it | ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/a81778f7-3faa-4503-aef8-ae7ecfb5af27) |
-| **main tooltip:**<br>- `hover over` individual lines and press `number-keys 1-5` or `SPACE` to apply customizable color patterns<br><br>- `hold shift` to hide the tooltip for the duration of the key-press<br><br>- `click` the tooltip, or press `ESC or the hotkey` to close it | ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/f1dfc0ac-69b6-4898-af69-54a6274dcb0d) |
+| **scan area:**<br>- `hold the hotkey` to see a visualization of the screen-area that will be scanned<br><br>- optional: `scroll the mouse-wheel` to resize it<br><br>- `release the hotkey` to start the scan | ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/a81778f7-3faa-4503-aef8-ae7ecfb5af27) |
+| **main tooltip:**<br>- `hover over` individual lines and press `number-keys 1-5` or `SPACE` to apply customizable color patterns<br><br>- `hold shift` to hide the tooltip for the duration of the key-press<br><br>- press `ESC or the hotkey` to close it | ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/f1dfc0ac-69b6-4898-af69-54a6274dcb0d) |
 <br>
 
 ## Initial Setup
-- this is an OCR-based feature that requires a compatibility test first
-  - OCR-features share this test, so if you have already completed it for a different feature, you can skip this section
+- open the settings menu and go to the `TLDR-Tooltips` section
 
-- open the character-stats screen in game (default: C)
+- enable the feature
 
-  ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/302ae495-3476-43be-a1d9-a5bbb4d21e31)
+- decide how you want to activate the feature, and enter the required hotkey(s) into the edit-field
 
-- open the settings menu by clicking the cogwheel icon on the toolbar and go to the `TLDR-tooltips` section
+  - ` shared `: hold down the in-game hotkey for ` toggle highlighting ` (default: Z)
 
-- the checkbox to enable the feature will be highlighted in red because a compatibility test has to be done first
-
-  - click the checkbox to open the snipping tool
-
-  - use it to screen-cap 4 to 7 lines of text from the character-stats screen
-
-    ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/7ec22702-9bf9-45f2-acd5-ff795d937c3b)
-
-  - a new window will open, asking you to transcribe a certain number of unique words on the image
-
-  - if this compatibility test succeeds, the checkbox can be ticked to enable the feature
-
-- if you have moved the in-game action `toggle highlighting` (default: Z) to a different key, you'll have specify it in the settings
-
-- this feature requires its own hotkey that needs to be specified in the settings
-
-  - there is an option to block the key's native function: pressing the hotkey will only activate this specific script feature and nothing else on the system
-
-  - click `apply & restart` to set the hotkey and restart the script
+  - ` separate `: specify a separate hotkey
 <br>
 
 ## General Usage
-- whenever you find a supported mechanic, move the cursor into the center of the text-box (altars: center of the circle) and tap the hotkey
+- whenever you find a supported mechanic...
 
-  - **`first-time usage:`** instead of tapping the hotkey, hold it in order to check if the scan area is visible and correctly follows the cursor (the cursor should be right in the center of the square and rectangle)
+  - ... position your character so the text-box(es) is/are near the center of the screen
 
-  - try to position the camera in a way that puts the text-box near the center of the screen (in order to avoid scanning game-UI as well)
+  - ... make sure the HP/Mana bars above your character don't block the text
 
-  - make sure the HP/Mana bars above your character don't block the text
+  - ... move the cursor into the center of the text-box(es), then activate the feature
+***
+- "shared" hotkey activation:
 
+  - after holding down the hotkey, a white rectangle will appear underneath the cursor
+
+  - **`first-time usage`**: double-check whether the rectangle is centered underneath the cursor and whether it's large enough for the text-box(es). If not, scroll the mouse-wheel to adjust its size (it will keep the size until the tool is restarted)
+
+  - as soon as you see the white rectangle, you can release the hotkey to start the scan
+
+- "separate" hotkey activation:
+
+  - **`first-time usage:`** hold down the hotkey in order to check whether the white rectangle is centered underneath the cursor and whether it's large enough for the text-box(es). If not, scroll the mouse-wheel to adjust its size (it will keep the size until the tool is restarted)
+
+  - tap the hotkey to start the scan
+***
 - if the scan was successful and the text was clear, the tooltip will open near the cursor
 
   - hover over individual lines and press number-keys 1-5 or SPACE to apply customizable color patterns
 
   - hold shift to hide the tooltip for the duration of the key-press
 
-  - click the tooltip, or press ESC or the hotkey to close it
+  - press ESC or the activation-hotkey to close it
 
 - if the scan was not successful, an error message will appear `inside the tooltip`
 
@@ -84,8 +79,8 @@
 <br>
 
 ## Finding out why Scans Fail
-- there is a debug option in the settings menu which forces this feature to display the screen-cap and the text it was able to read from it
+- there is a `trouble-shoot` option in the settings menu that can be used to display the screen-cap and the text that was read from it
 
-- if enabled, hold **`the right`** CTRL-key before tapping the hotkey to scan the screen
+- if enabled, hold down the ALT-key before activating the feature
 
 - use this to check if there is something wrong with screen-capping or text-recognition
