@@ -7,7 +7,7 @@
 <br>
 
 ## Requirements
-- this feature uses screen-reading built into Windows and requires English being installed as a (secondary) system language
+- this feature uses screen-reading built into Windows and requires English as a (secondary) system language
 
 - KB + mouse: the `runeshaping` screen-check has to be set up correctly in the `screen-checks` section of the settings menu
 
