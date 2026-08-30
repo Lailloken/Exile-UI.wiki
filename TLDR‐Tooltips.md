@@ -35,7 +35,7 @@
 
 - enable the feature
 
-- decide how you want to activate the feature, and enter the required hotkey(s) into the edit-field
+- decide how you want to activate the feature, and enter the required hotkey(s) into the edit-field(s)
 
   - ` shared `: hold down the in-game hotkey for ` toggle highlighting ` (default: Z)
 
