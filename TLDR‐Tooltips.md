@@ -1,7 +1,7 @@
 ## Feature Overview
-- **`important: this feature is currently still in its experimental stages`**
-
-- scans part of the screen for specific text and displays a summary in a customizable tooltip overlay
+| | PoE1 | PoE2 |
+|---|---|---|
+| scans specific UIs and displays a summary in a customizable tooltip | ✔️ | ❌ |
 
 | currently supported: | default | TLDR |
 |---|---|---|
@@ -10,9 +10,15 @@
 <br>
 
 ## Requirements
-- this feature requires its own hotkey
+- this feature uses screen-reading built into Windows and requires English being installed as a (secondary) language
 
-- you also have to specify which key `toggle highlighting` is bound to in game (default: Z)
+- you have to specify which key `toggle highlighting` is bound to in game (default: Z)
+
+- two different modes of activation (has to be set up in the settings):
+
+  - ` shared `: hold down the in-game hotkey for `toggle highlighting`
+
+  - ` separate `: press a separate hotkey
 <br>
 
 ## User Interface & Settings
