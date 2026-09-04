@@ -35,7 +35,7 @@
 
   - pressing ESC or moving the cursor away will close the widget again
 
-- **`there is an incompatibility that causes long-presses of ESC to not work correctly`**
+- ESC alternative/fix: **`there is an incompatibility that causes long-presses of ESC to not work correctly`**
 
   - for some users, running the tool as administrator fixes this
 
