@@ -31,7 +31,7 @@
 
   <img width="65" height="62" alt="image" src="https://github.com/user-attachments/assets/662432d4-8285-4447-a8c0-db2b0d1b65e3" />
 
-  - this is where you access the settings menu (cogwheel icon), and various features
+  - this is where you access the settings menu (cogwheel icon) and various features
 
   - pressing ESC or moving the cursor away will close the widget again
 
