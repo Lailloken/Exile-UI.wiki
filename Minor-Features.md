@@ -185,20 +185,48 @@
     ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/fed578d5-ffdd-4cfd-b9c7-1f14ce16507d)
 <br>
 
-## Orb of Horizons Tooltips
-- holding down the omni-key over a map will show a small panel with a list of natural maps of this tier
+## Quick PoB
+- feature to copy/import items into a background PoB window and create movable widgets of the calculations
 
-  - if you specify your character's name in the `general` section of the settings, it will also show the effective exp you'll get from that tier of map
+  ![img](https://github.com/user-attachments/assets/5da41054-9c8b-423d-a519-cd9c2a1fcc68)
+***
+- this feature has to be enabled in `minor qol tools` first and requires a dedicated hotkey (combination), e.g. ALT+Q
 
-    ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/ba640883-6ff0-4e1b-a2d2-11f1288450b1)
+- you also have to "calibrate" it once because it scans the PoB window for visual information and then copies the item frame
 
-- holding down the omni-key over an orb of horizons (or pressing a letter-key after opening the map-tooltip mentioned above) will show a small panel with an alphabetical list of maps and their natural tier
+  - launch PoB, then switch back to the game
 
-  - press a letter-key to show the list of maps with that initial letter
+  - in the settings, long-click the `calibrate` button: a teal square will follow your mouse cursor, and a zoom-panel will magnify what's around it
 
-    ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/ee5d3a39-3f17-4b7e-b971-719b5aaf5a8b)
+    ![img](https://github.com/user-attachments/assets/4eddb827-aecd-418f-8073-f3fdd9a33d1c)
 
-  - **`if the Stash-Ninja feature is enabled, this tooltip can only be accessed via maps, not orbs of horizons`**
+  - align the top-left corner of the teal square with the top-left corner of the `craft item...` button in PoB, then release the left mouse-button
+***
+- you can now hover over items and press the hotkey (combination) to create one or more movable widgets with PoB calculations
+
+- you can also hold down the hotkey (combination) to switch to PoB and import the item, instead of creating a widget
+***
+![img](https://github.com/user-attachments/assets/877c6b1b-a709-41fb-9ac0-727f72b4cc7e)
+
+- this also works for trade listings, but you have to calibrate the `trade search` screen-check first
+
+- the screen-check is required because the feature has to send an additional click when hovering over the `copy item` button
+***
+- if only one widget is on screen, you can close it by pressing `ESC` or by right-clicking the widget
+
+- if multiple widgets are on screen, you have to right-click them individually
+
+- you can click the top part of a widget to toggle between `full` and `compact` mode
+
+  - there is a setting that lets you choose the preferred default behavior
+
+  - if you create multiple widgets, the new widget will use the same mode as the previous one
+
+  | full | compact |
+  |---|---|
+  | ![img](https://github.com/user-attachments/assets/df6ca293-dd27-41cb-921e-6d954c103790) | ![img](https://github.com/user-attachments/assets/089e77c5-6fdf-4e95-8c1e-dfd7472575c0) |
+
+- you can drag widgets by long-clicking anything that isn't the top part used for toggling
 <br>
 
 ## Essence Tooltips
