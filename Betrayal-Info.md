@@ -1,3 +1,17 @@
+## Update (Nov 12):
+- GGG has updated their tool policies with regards to screen reading
+
+- tools must not scan the screen more than once per manual keypress
+
+- for this feature, this means:
+
+  - you have to hover over a syndicate member, then hold down the omni-key (unchanged)
+
+  - release the omni-key, hover over the next syndicate member, then hold down the omni-key again to see their rewards
+
+- I will update this feature at some point in the near future (depends on how good the mechanic is after the changes)
+<br>
+
 ## Feature Overview
 - single-click overlay to quickly check syndicate rewards
 
