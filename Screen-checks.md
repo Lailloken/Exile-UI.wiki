@@ -9,7 +9,7 @@
 
 - screen-checks provide this kind of information and expand the feature-set a tool can offer, while also improving user-experience:
 
-  - they allow the tool to automatically toggle/move its overlays by adapting to what's happening on screen, removing the need for manual toggling/management by the user
+  - ~~they allow the tool to automatically toggle/move its overlays by adapting to what's happening on screen, removing the need for manual toggling/management by the user~~ **`(removed after GGG updated their tool policies)`**
 
   - they make a context-sensitive hotkey possible, i.e. accessing a multitude of features with a single hotkey (see [omni-key](https://github.com/Lailloken/Lailloken-UI/wiki/Omni-key))
 <br>
