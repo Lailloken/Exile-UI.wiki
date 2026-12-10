@@ -4,9 +4,9 @@
 | campaign tracker and automated guide overlay | default guide originally derived from [exile-leveling](https://heartofphos.github.io/exile-leveling/) | default guide originally derived from [u/xebtria's guide](https://www.reddit.com/r/PathOfExile2/comments/1hy70wg/poe2_campaign_walkthrough_guide/) |
 | quick-toggles to adapt guides for league-start and/or optional quests/loot| ✔️ | ✔️ |
 | guide editor to tweak the default guide, or create new ones | ✔️ | ✔️ |
-| skilltree overlays from imported PoB | ✔️ | ✔️ |
-| quick-access tooltips with PoB gem setups/links | ✔️ | ✔️ |
-| quick-access search-strings for gems | vendors | gem-cutting UI |
+| skilltree overlays from imported PoB | ✔️ | ❌ (retired in 1.67.0) |
+| quick-access tooltips with PoB gem setups/links | ✔️ | ❌ (retired in 1.67.0) |
+| quick-access search-strings for gems | vendors | ❌ (retired in 1.67.0) |
 | campaign timer | ✔️ | ✔️ |
 | twink-leveling features | ✔️ | coming soon™ |
 <br>
@@ -20,7 +20,7 @@
 | **guide panel:**<br>- step-by-step campaign instructions<br>- additional hints to navigate zones more efficiently | ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/d140d3bd-e956-45c2-a5c8-9c8278c7e1fb) | ✔️ |
 | **campaign timer (optional):**<br>- shows total time \| act # \| act time<br>- `click act #` to pause/resume<br>- `long-right-click act #` to reset the timer & guide | ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/e7b4aace-e6db-443c-a548-969a9842e6b7) | ✔️ |
 | **navigation bar:**<br>- `click < and >` to switch pages<br>- `long-click <` to reset the guide<br>- `long-click >` to fast-forward the guide to the current area<br>- `drag the white square` (top-left) to move the overlay<br>- `right-click the white square` to reset the position<br>- `long-click` the "?" to see an explanation | ![image](https://github.com/user-attachments/assets/dc16b35c-fad1-4319-9843-aa96f95301fe) | ✔️ |
-| **effective exp in current area (optional):**<br>- when green: shows "min \| current \| max" area-level to receive 100% exp<br>- when red: number in parentheses shows whether the area is too low/high | ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/254040c6-4cff-4ea8-a57a-84d286ad9b15)<br>![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/9652d37a-22ab-4769-81c6-44b90f457b95) | exact formula currently unknown, only shows lvl difference |
+| **effective exp in current area (optional):**<br>- when green: shows "min \| current \| max" area-level to receive 100% exp<br>- when red: number in parentheses shows whether the area is too low/high | ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/254040c6-4cff-4ea8-a57a-84d286ad9b15)<br>![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/9652d37a-22ab-4769-81c6-44b90f457b95) | ✔️ |
 <br>
 
 ## GeForce Now Differences
@@ -52,9 +52,11 @@
 
   - ` import `: imports pobb.in-links, PoB-codes, or custom guides from clipboard into this guide-slot
 
+    - PoE2: PoB functionality retired after v1.67.0 (in-game build files are superior in every way)
+
   - ` edit `: opens the guide editor for this guide-slot
 
-  - ` league-start `: this toggle changes the routing of the guide with regards to quests/objectives that only have to be done once per league
+  - ` new league `: this toggle changes the routing of the guide with regards to quests/objectives that only have to be done once per league
 
   - ` optionals `: this toggle shows/hides optional quests/bosses/loot in the guide
 
@@ -184,10 +186,6 @@
   |---|---|
   | ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/254040c6-4cff-4ea8-a57a-84d286ad9b15) | ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/9652d37a-22ab-4769-81c6-44b90f457b95) |
 
-  - ` PoE2 `: the exact exp-formula is currently unknown, so it will only show whether you're over/under-leveled
-
-    - `green`: 100% exp, `yellow`: right on the edge of receiving a penalty, `orange`: under/overleveled by 1, `red`: under/overleveled by 2
-
   - you have to specify your character's name in the specific guide-slot first
 
   - keep an eye on this if you want to avoid over-leveling/pacing
@@ -225,14 +223,12 @@
 - the tracker can be closed again by pressing ESC
 <br>
 
-## PoB Gem Setups/Links
+## (PoE1) PoB Gem Setups/Links
 - you have to generate a build-code in PoB or get a pobb.in-link and import it into one of the guide-slots by clicking the ` import ` button in the ` act-tracker ` settings
 
 - hold down the omni-key over a gem to display an overlay that shows every skill-set from the PoB that contains that specific gem
 
   ![image](https://github.com/user-attachments/assets/490f5b00-ef30-4b95-ad53-7d6f4c2e5b07)
-
-  - ` PoE2 `: this overlay can also be accessed via uncut gems, and it will show every gem of that type included in the PoB (skill, spirit, uncut)
 
 - there is an optional setting to set this overlay to toggle instead of hold, i.e. it stays open when you release the omni-key, until you press ESC
 
@@ -240,12 +236,14 @@
 
 - you can scroll the mouse-wheel to switch back and forth between skill sets and compare the gem-setups
 
-- ` PoE1 `: use this overlay to check how to link the gems that the guide tells you to buy/take and whether the build uses specific gems more than once
-
-- ` PoE2 `: whenever you find a lvl-X uncut gem, you can check the overlay for the optimal usage
+- use this overlay to check how to link the gems that the guide tells you to buy/take and whether the build uses specific gems more than once
 <br>
 
 ## (PoE2) Gem-Cutting Overlay
+- **`feature retired in v1.67.0`**
+
+  - in-game build files are superior in every way
+
 - pressing the omni-key over an uncut gem will open the in-game gem-cutting menu and a PoB gem-setup overlay
 
   ![image](https://github.com/user-attachments/assets/934746a6-5700-4bf8-b4e0-b3b5598195b8)
@@ -281,7 +279,7 @@
 - if the string is longer than 250 characters, you can scroll the mouse-wheel to switch to the next string(s)
 <br>
 
-## Skill-Tree Overlay (PoB schematics)
+## (PoE1) Skill-Tree Overlay (PoB schematics)
 - importing a PoB enables rendering passive tree schematics and overlaying them on top of the in-game tree
 
 - after setting up the ` skilltree ` image check in the ` screen-checks ` section of the settings, you can press the omni-key to toggle the overlay when the in-game skill-tree is on screen
@@ -324,14 +322,12 @@
 
 - to circumvent this inconvenience, you can press ` Middle Mouse-Button ` to center the tree's starting point (white/yellow circle) around the cursor's current position:
 
-  | PoE 1 | PoE 2 |
-  |---|---|
-  | ![image](https://github.com/user-attachments/assets/3bcf77cb-bd7f-4358-8ba5-dea45ed4fdea) | ![image](https://github.com/user-attachments/assets/5a08e396-da81-4b1f-9682-77f5988f45fa) |
+  ![image](https://github.com/user-attachments/assets/3bcf77cb-bd7f-4358-8ba5-dea45ed4fdea)
 
 - when opening the skill-tree after relogging, simply move the cursor to the center of the starting-circle and press ` Middle Mouse-Button `
 <br>
 
-## Skill-Tree Overlay (manual screen-caps): Setup
+## (PoE1) Skill-Tree Overlay (manual screen-caps): Setup
 - requires the `skilltree` image-check to be set up correctly in the `screen-checks` section of the settings menu
 
 - go to the `act-tracker` section in the settings menu
@@ -349,7 +345,7 @@
     ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/875b4cbb-674a-4d2a-8e0a-a9477978a249)
 <br>
 
-## Skilltree Overlay (manual screen-caps): Usage
+## (PoE1) Skilltree Overlay (manual screen-caps): Usage
 - holding the omni-key while the in-game skilltree is open will overlay screenshots onto the client, as well as an icon-group with lab icons to the right of it
 
   ![image](https://github.com/Lailloken/Lailloken-UI/assets/61888437/08c61428-97b4-470e-b2ab-140c9543cb42)
